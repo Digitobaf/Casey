@@ -1,0 +1,18 @@
+{
+  "suppliedVideoSha256": "9bcc35635e9dbf3f1ed431e51e6b705406b63329261b33086ce867f0b43b5a15",
+  "suppliedWavSha256": "8b2f765ae022c3e9f69d0fd79bbe83d87c0d27263b71916456cdf7907b1869ad",
+  "sourceBytesUnchanged": true,
+  "nativeFrames": 17,
+  "observedPoses": 16,
+  "feetFixedOutsideCropBeds": [
+    118,
+    151
+  ],
+  "lateDropletsOnVisibleTomatoPlant": 29,
+  "lateDropletCount": 35,
+  "plantOverlapFraction": 0.8285714285714286,
+  "recordedDropletsReachTomatoes": true,
+  "wateringCueCount": 3,
+  "fullWavAtOriginalPitch": true,
+  "noPageErrors": true
+}

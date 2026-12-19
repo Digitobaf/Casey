@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "path": "assets/apps/corkboard.js",
+      "bytes": 30181,
+      "sha256": "00cf1511ac3ec26fcc017f93b0226205990c203445ae6f90017e8dd5e3c85884",
+      "allowed": [
+        "807c9e63bd62e63a6d1ee88e60b6325f9fe8664dbb1cea89638c5ae1240115bd"
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.css",
+      "bytes": 7977,
+      "sha256": "c535f617d940456465fb84ef2b3bed2c465b4c06afe124d959359bddccb6184e",
+      "allowed": [
+        "4e3cdc78ee476d08ac6616b785bfcfc9c3105a1528ab151a6b1c3d1ee9dc8e50"
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.json",
+      "bytes": 12730,
+      "sha256": "ad81d107ecd0708af796322c31b2036af1c8ea9c9b7ab3a34fc3dd19ceede2f5",
+      "allowed": [
+        "16b164e46c51d5773fad91f548cbf6e0ba8cb041d3ca7cac23c8c6ab0a349fcd"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "path": "assets/corkboard/audio/279e741c839ea23903192d4d.mp3",
+      "sha256": "279e741c839ea23903192d4d4874f4b426972d6cca35f190bf342ebb893c8e0c",
+      "bytes": 13293,
+      "mime": "audio/mpeg"
+    },
+    {
+      "path": "assets/corkboard/audio/68bf63f894673533e192ec14.mp3",
+      "sha256": "68bf63f894673533e192ec148d2dcc010fc3a05b51b7c4e711fdb394f9cbaa47",
+      "bytes": 13056,
+      "mime": "audio/mpeg"
+    }
+  ]
+}

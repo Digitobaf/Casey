@@ -1,0 +1,11 @@
+{
+  "selectiveInstallBackupRepeatRollbackCrLfLocalAdditions": true,
+  "fontsDecodeAndRender": true,
+  "fontCyclingPreservesFocusSelectionTextAndGeometry": true,
+  "perNoteFontPersists": true,
+  "independentNotes": true,
+  "legacyNotesKeepDefault": true,
+  "keyboardFontSwitch": true,
+  "aaOnlyDuringEditing": true,
+  "noPageErrors": true
+}

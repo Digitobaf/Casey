@@ -1,0 +1,20 @@
+[
+  {
+    "path": "assets/apps/gratitude-farm-host.js",
+    "bytes": 5250,
+    "sha256": "798a43f83fddcaabd68d53d4006962611885b150f698ab7660c5ebf2a9b1359b",
+    "mime": "text/javascript"
+  },
+  {
+    "path": "assets/apps/gratitude-farm-host.css",
+    "bytes": 1204,
+    "sha256": "9d3d94e22e2242bc6354c07e623b41fc77d493d790f7010169a857a3b8b2aadf",
+    "mime": "text/css"
+  },
+  {
+    "path": "assets/apps/gratitude-farm/icon.json",
+    "bytes": 916,
+    "sha256": "ee0745b3ee0bf01a0dfe2c23300748cd46abb24b507a71935978097424c0829e",
+    "mime": "application/json"
+  }
+]

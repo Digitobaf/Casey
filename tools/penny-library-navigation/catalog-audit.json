@@ -1,0 +1,82 @@
+{
+  "catalogTitles": 1001,
+  "initialCheckedOutPool": 48,
+  "notInCatalogPool": 334,
+  "milestones": [
+    {
+      "days": 10,
+      "requests": 123,
+      "distinctTitles": 123
+    },
+    {
+      "days": 25,
+      "requests": 311,
+      "distinctTitles": 311
+    },
+    {
+      "days": 50,
+      "requests": 621,
+      "distinctTitles": 599
+    },
+    {
+      "days": 75,
+      "requests": 933,
+      "distinctTitles": 883
+    }
+  ],
+  "distinctApprovedTitles": 750,
+  "repeatApprovals": [],
+  "repeatsBySlot": {
+    "checkedOut": 50
+  },
+  "repeatedTitles": [
+    [
+      "The Mandarins",
+      3
+    ],
+    [
+      "The Great Indian Novel",
+      2
+    ],
+    [
+      "The Lives of a Cell",
+      2
+    ],
+    [
+      "The Year of Magical Thinking",
+      2
+    ],
+    [
+      "Cancer Ward",
+      2
+    ],
+    [
+      "When Breath Becomes Air",
+      2
+    ],
+    [
+      "I’m Not Stiller",
+      2
+    ],
+    [
+      "Joseph Andrews",
+      4
+    ],
+    [
+      "The Singapore Grip",
+      2
+    ],
+    [
+      "The Order of Time",
+      2
+    ],
+    [
+      "Watt",
+      2
+    ],
+    [
+      "Antic Hay",
+      2
+    ]
+  ]
+}

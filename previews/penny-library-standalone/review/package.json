@@ -1,0 +1,9 @@
+{
+  "artifact": "previews/The-Penny-Library-Standalone.zip",
+  "bytes": 216289,
+  "sha256": "0865432b42460c485f910d7634251b8ad738805ee3cb9b27109b23ca3733bb07",
+  "productionFiles": 21,
+  "caseyIntegration": false,
+  "existingCaseyFilesChanged": false,
+  "newFolderOnly": true
+}

@@ -1,0 +1,20 @@
+{
+  "version": "artwork-ui-v9",
+  "baseInstalledCommit": "5fc71c4f5c96bfca0b4d542a4f525bf3a0f6e47a",
+  "objects": 127,
+  "media": 2646,
+  "newMedia": 95,
+  "modeActions": {
+    "Live": "start",
+    "Buy": "catalog",
+    "Build": "settings"
+  },
+  "music": "Local selected directory; File URLs only; no copied or persisted library",
+  "recordingProgrammes": 15,
+  "recordingClips": 93,
+  "losslessNewAudioPCMCompared": 90,
+  "tvVectorContours": true,
+  "foodProcessorNativeScale": 2,
+  "smoothieMotorEvent": "foodproc_srun",
+  "storageKey": "sims-pomodoro-mockup:v3"
+}

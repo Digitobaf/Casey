@@ -1,0 +1,12 @@
+"""Smoke-open Casey programs with the additive board module loaded; no messages are sent."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import argparse,atexit,json,shutil,subprocess
+repo=Path(__file__).resolve().parents[2];parser=argparse.ArgumentParser();parser.add_argument('--report-dir',type=Path,required=True);out=parser.parse_args().report_dir.resolve();out.mkdir(parents=True,exist_ok=True)
+server=subprocess.Popen(['node',str(repo/'tools/simpom-casey/test-server.mjs'),str(repo)],stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True);port=server.stdout.readline().strip();assert port;atexit.register(lambda:(server.terminate(),server.wait()))
+with sync_playwright()as p:
+ b=p.chromium.launch(executable_path=shutil.which('chromium'),args=['--no-sandbox']);pg=b.new_page(viewport={'width':1450,'height':1050});errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));pg.goto('http://127.0.0.1:'+port);pg.wait_for_function('!!window.CaseyCorkBoard');assert pg.locator('#caseyCrystalIcon,#caseyCrystalBall,#caseyCrystalTask').count()==0;pg.locator('#caseyCorkBoardIcon').dblclick();pg.wait_for_function('CaseyCorkBoard.status().loaded&&!CaseyCorkBoard.status().busy');result=[]
+ for title in ['Dog-Eared','Lamplight Write','My First Digital Diary','AOL Instant Messenger','Bonbons','Ruskin','Mood Ring','JellyFM','Automaton','mGBA','Fridge Poetry','Elsewhere','Typewriter','TamaScape','SimPom','Lara']:
+  icon=pg.locator('#icons .icon').filter(has_text=title);assert icon.count()==1,title;before=pg.evaluate("[...document.querySelector('#screen').children].filter(n=>n.id&&n.id!=='icons'&&n.getClientRects().length&&getComputedStyle(n).display!=='none'&&!n.hidden).map(n=>n.id)")
+  icon.dispatch_event('dblclick');pg.wait_for_timeout(550);after=pg.evaluate("[...document.querySelector('#screen').children].filter(n=>n.id&&n.id!=='icons'&&n.getClientRects().length&&getComputedStyle(n).display!=='none'&&!n.hidden).map(n=>n.id)");new=[n for n in after if n not in before];assert new,(title,before,after);result.append(dict(program=title,openedRoots=new))
+ pg.locator('#caseyCorkBoardIcon').dispatch_event('dblclick');pg.wait_for_function('!CaseyCorkBoard.status().hidden');assert not errors,errors;report=dict(programs=result,corkBoardReopens=True,pageErrors=errors,noMessagesSent=True);(out/'other-programs.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report));b.close()

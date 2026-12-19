@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "source": "gfarm_pete_dog_animals.zip",
+  "frames": {
+    "1": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_001-(4bp).png",
+      "bytes": 571,
+      "sha256": "6d0ac8bc1381f0cf507219d2acf952574d4f8a455bfcde705e05a3fc8bbc3606",
+      "size": [
+        24,
+        23
+      ],
+      "anchor": [
+        14,
+        21
+      ]
+    },
+    "2": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_002-(4bp).png",
+      "bytes": 505,
+      "sha256": "f77476fe1edfa3bedbcb6ace53c4a5ee978544c0b6fdd77597f2ad83599b88d0",
+      "size": [
+        24,
+        26
+      ],
+      "anchor": [
+        11,
+        24
+      ]
+    },
+    "3": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_003-(4bp).png",
+      "bytes": 670,
+      "sha256": "321407fecd96197d9097f71e3b56a8e955d30bf25429b4de9de55e2da1829f89",
+      "size": [
+        28,
+        25
+      ],
+      "anchor": [
+        14,
+        23
+      ]
+    },
+    "4": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_004-(4bp).png",
+      "bytes": 632,
+      "sha256": "d61f28cac1c880f6b5597ae0cd9dab3ae9cae3146c123dda4c7957edd36a951b",
+      "size": [
+        24,
+        24
+      ],
+      "anchor": [
+        14,
+        22
+      ]
+    },
+    "5": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_005-(4bp).png",
+      "bytes": 587,
+      "sha256": "676937128ce03e8a8366322e48ccf6fdeca89850f932573ad852d2f1bad5225c",
+      "size": [
+        24,
+        24
+      ],
+      "anchor": [
+        14,
+        22
+      ]
+    },
+    "6": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_006-(4bp).png",
+      "bytes": 544,
+      "sha256": "fcb373999263c0a30654e98acecd64c32fe486b08bee42f08f995c28ad3dd7e1",
+      "size": [
+        28,
+        25
+      ],
+      "anchor": [
+        11,
+        23
+      ]
+    },
+    "7": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_007-(4bp).png",
+      "bytes": 521,
+      "sha256": "3a22bd3313a93685b1b021088c3e423f4106a10d45935a910cd30e704db38d40",
+      "size": [
+        24,
+        26
+      ],
+      "anchor": [
+        11,
+        24
+      ]
+    },
+    "8": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_008-(4bp).png",
+      "bytes": 479,
+      "sha256": "89f6ac2ac0b6bbc6400f2fddd499c6ae5a68056df1a388e434024b6ac4c08366",
+      "size": [
+        24,
+        26
+      ],
+      "anchor": [
+        11,
+        24
+      ]
+    },
+    "15": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_015-(4bp).png",
+      "bytes": 544,
+      "sha256": "00d65a9924207a968ee4f9022e4674aea55b695db0b911e33a03d5b4598b6078",
+      "size": [
+        24,
+        25
+      ],
+      "anchor": [
+        14,
+        23
+      ]
+    },
+    "16": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_016-(4bp).png",
+      "bytes": 551,
+      "sha256": "aad2cd9518f75f7d2cb42d9e72e15af47b9c8689f0ecd8f57e6e2ce6c517914e",
+      "size": [
+        20,
+        27
+      ],
+      "anchor": [
+        14,
+        25
+      ]
+    },
+    "17": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_017-(4bp).png",
+      "bytes": 543,
+      "sha256": "a8f984a4562db15faa4d858af52062f10b5d59c272aad522daba7bc20c33399e",
+      "size": [
+        20,
+        28
+      ],
+      "anchor": [
+        14,
+        26
+      ]
+    },
+    "18": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_018-(4bp).png",
+      "bytes": 515,
+      "sha256": "8f1945f26fd692c875dbced1abda02e7f3e6b6948882e37dc9fac62eba7f4377",
+      "size": [
+        24,
+        27
+      ],
+      "anchor": [
+        11,
+        25
+      ]
+    },
+    "19": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_019-(4bp).png",
+      "bytes": 501,
+      "sha256": "d28a66baa039203837755813610f79ead7aef4d9c8346049e9a4cae2351abb7d",
+      "size": [
+        20,
+        27
+      ],
+      "anchor": [
+        11,
+        25
+      ]
+    },
+    "20": {
+      "path": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_020-(4bp).png",
+      "bytes": 522,
+      "sha256": "48e97bfc10f21a9b0208eab2d4b76794358be2278422af0718bf7057a81f4d27",
+      "size": [
+        20,
+        27
+      ],
+      "anchor": [
+        11,
+        25
+      ]
+    }
+  },
+  "cycles": {
+    "front": {
+      "idle": [
+        1
+      ],
+      "walk": [
+        3,
+        4,
+        5,
+        4
+      ],
+      "peck": [
+        15,
+        16,
+        17,
+        16,
+        15
+      ]
+    },
+    "back": {
+      "idle": [
+        2
+      ],
+      "walk": [
+        6,
+        7,
+        8,
+        7
+      ],
+      "peck": [
+        18,
+        19,
+        20,
+        19,
+        18
+      ]
+    }
+  },
+  "motion": {
+    "pixelsPerPose": 2.23606797749979,
+    "posesPerSecond": 7.5
+  },
+  "reference": {
+    "name": "btn_feeding_chicken_short.mp4",
+    "bytes": 5734631,
+    "sha256": "1a1d44da66b9acca27c775468051d7734cbc8ebab6b0d8ebdada59cede6729b4",
+    "start": 5.9,
+    "end": 6.8
+  },
+  "review": {
+    "status": "Candidate calm walking sequences; exact game cadence still requires visual comparison.",
+    "excluded": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "approvedPeteWalkingRetained": true,
+    "noFarmIntegration": true
+  }
+}

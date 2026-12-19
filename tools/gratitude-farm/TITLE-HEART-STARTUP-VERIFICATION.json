@@ -1,0 +1,13 @@
+{
+  "chromeWaitsOnlyForItsHeart": true,
+  "firstVisibleTitleBarHasHeart": true,
+  "heartAppearsWhileAnimalLoadingIsBlocked": true,
+  "unclippedGlossyHeartPixels": {
+    "red": 138,
+    "edge": 0,
+    "left": 47,
+    "right": 48
+  },
+  "heartRemainsOnEnteringFarm": true,
+  "noPageErrors": true
+}

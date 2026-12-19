@@ -1,0 +1,119 @@
+{
+  "baseCommit": "9516db03685c757a4321b6fb8dc32c7be5759471",
+  "independentRegeneratedTexture": true,
+  "sourceDimensions": [
+    1254,
+    1254
+  ],
+  "oldCropDimensions": [
+    219,
+    215
+  ],
+  "shelfGeometryUnchanged": true,
+  "printedPixelsPreservedAcrossColors": true,
+  "onlyPostItCanvasOverridesCrispEdges": true,
+  "protectedSourceFilesByteIdentical": [
+    "Caseys-Room-with-Mood-Ring.html",
+    "assets/runtime/asset-loader.js",
+    "assets/apps/corkboard.css",
+    "assets/apps/lara-pet.js",
+    "assets/apps/lara-pet.css",
+    "assets/apps/lara-manifest.json",
+    "assets/apps/simpom/player.js",
+    "assets/apps/simpom/objects.js",
+    "assets/apps/simpom/behaviors.js",
+    "assets/apps/tamascape.html",
+    "assets/apps/automaton.js",
+    "aim-local/server.mjs"
+  ],
+  "onlyTwoConfigFieldsAndOneManifestRecordAdded": true,
+  "visualChecks": {
+    "comparison": [
+      {
+        "before": true,
+        "dimensions": {
+          "source": [
+            219,
+            215
+          ],
+          "display": [
+            415.30322265625,
+            407.84124755859375
+          ],
+          "rendering": "crisp-edges"
+        },
+        "pageErrors": []
+      },
+      {
+        "before": false,
+        "dimensions": {
+          "source": [
+            1254,
+            1254
+          ],
+          "display": [
+            415.30322265625,
+            407.84124755859375
+          ],
+          "rendering": "auto"
+        },
+        "pageErrors": []
+      }
+    ],
+    "fiveColors": true,
+    "printedWhiteBandPixelsUnchangedBetweenColors": true,
+    "exactPreferencesSurviveReload": true
+  },
+  "controls": {
+    "previousVersionBoardPreservedExactly": true,
+    "originalPostItArtworkRestored": true,
+    "onlyPackagePaperChangesColor": true,
+    "allThreePhotoPinsCopiedFromArtwork": true,
+    "photoPinsTransparent": true,
+    "topControlsHaveNoVisibleLabelsOutlinesHighlightsOrTooltips": true,
+    "minimizeAndReopen": true,
+    "maximizeAndRestoreGeometry": true,
+    "closeAndReopen": true,
+    "randomHousePullsWithoutPopup": true,
+    "suppliedHouseAndPaperClipsPlayOnClick": true,
+    "dropPopRetained": true,
+    "muteSilencesAllThreeClips": true,
+    "bothNewClipsDecode": true,
+    "existingDesignsDeprioritized": {
+      "repeats": 18,
+      "samples": 1200,
+      "occupiedDesigns": 4
+    },
+    "newBoardPngExact": true,
+    "largerPackCanvasMatchesSuppliedArtwork": true,
+    "pageErrors": []
+  },
+  "noteEditing": {
+    "desktopScale": 1,
+    "nativeDoubleClickEditsSavedNote": true,
+    "editorReceivesKeyboardFocus": true,
+    "editedTextSurvivesReload": true,
+    "normalClickAndDragRetained": true,
+    "editAfterDragging": true,
+    "blurSavesText": true,
+    "eggManClearsImmediately": true,
+    "frameMenuClearsImmediately": true,
+    "clearSurvivesReload": true,
+    "pageErrors": []
+  },
+  "installer": {
+    "onlyPostItRendererPatched": true,
+    "unrelatedNewerLocalCodePreserved": true,
+    "onlyTwoConfigFieldsAndOneMediaRecordAdded": true,
+    "artworkFontsCssHtmlLoaderLaraPrivateFilesPreserved": true,
+    "corruptPayloadRejectedBeforeWrites": true,
+    "unknownRendererPreserved": true,
+    "rollback": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 9516db03685c757a4321b6fb8dc32c7be5759471 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 1241550,
+    "sha256": "d622158c96612cd3cc2b5a889ff9ecdc63dd8289ea0ab4d1f5b8d43e59934611"
+  }
+}

@@ -1,0 +1,88 @@
+/* All rules belong to Cork Board; other Casey programs remain independent. */
+@font-face{font-family:"TheScore";src:url("/assets/corkboard/fonts/6107b152db2d653b2116fa1f.woff2") format("woff2");font-display:block}
+@font-face{font-family:"SilenceBear";src:url("/assets/corkboard/fonts/049e63527112ed68c13c9bd8.woff2") format("woff2");font-display:block}
+#caseyCorkBoard{position:absolute;display:block;box-sizing:border-box;min-width:0;min-height:0;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;color:#241725;font:13px/1.3 Arial,sans-serif;isolation:isolate;z-index:14750}
+#caseyCorkBoard[hidden],#caseyCorkBoard [hidden]{display:none!important}
+#caseyCorkBoard *{box-sizing:border-box}
+#caseyCorkBoard .cb-dialog button{font:inherit;border:1px solid #77666e;padding:4px 9px;background:#f9f1df;color:#3e2540;box-shadow:inset 1px 1px #fff;cursor:pointer}
+#caseyCorkBoard .cb-viewport{position:absolute;inset:0;display:block;min-height:0;background:transparent;width:100%;height:100%;overflow:hidden}
+#caseyCorkBoard .cb-stage{position:absolute;transform-origin:0 0;width:1530px;height:1030px;touch-action:none;user-select:none;background:#b5803e}
+#caseyCorkBoard .cb-board-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#caseyCorkBoard .cb-placeholder{position:absolute;inset:0;border:38px ridge #c17d35;background:radial-gradient(ellipse at 30% 40%,#cd9959,#ad753b);pointer-events:none}
+#caseyCorkBoard .cb-placeholder:after{content:'';position:absolute;left:75%;top:0;bottom:0;width:25%;border-left:22px ridge #d6964c;background:repeating-linear-gradient(#ae682e 0 29%,#e6a553 30%,#9a5727 32%,#ae682e 33%)}
+#caseyCorkBoard .cb-items{position:absolute;inset:0;pointer-events:none}
+#caseyCorkBoard .cb-item{position:absolute;transform:translate(-50%,-50%) rotate(var(--angle,0deg));transform-origin:center;pointer-events:auto;cursor:grab;touch-action:none;outline:none}
+#caseyCorkBoard .cb-content{position:absolute;inset:0;transition:filter .12s,scale .12s,translate .12s;filter:drop-shadow(2px 4px 2px #25170e55)}
+#caseyCorkBoard .cb-item.cb-lift .cb-content{scale:1.07;translate:0 -4px;filter:drop-shadow(6px 12px 8px #22141566)}
+#caseyCorkBoard .cb-item.cb-lift{cursor:grabbing!important}
+#caseyCorkBoard .cb-item.cb-settle .cb-content{animation:cb-clack .18s ease-out}
+@keyframes cb-clack{0%{translate:0 -3px;scale:1.06}55%{translate:0 0;scale:.97}100%{translate:0 0;scale:1}}
+#caseyCorkBoard .cb-item.cb-selected{outline:1px dashed #4a343e;outline-offset:5px}
+#caseyCorkBoard .cb-photo img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none}
+#caseyCorkBoard .cb-pin{position:absolute;left:50%;top:0;transform:translate(-50%,-30%);width:var(--pin-size,40px);height:auto;background:none;border:0;box-shadow:none;filter:drop-shadow(1px 3px 1.5px #28170988);pointer-events:none}
+#caseyCorkBoard .cb-note .cb-content{background:linear-gradient(#fff1,#00000009),var(--paper,#fff28b);box-shadow:1px 3px 4px #2e211c35;border:0;border-radius:0}
+#caseyCorkBoard .cb-note .cb-content:before{content:'';position:absolute;left:0;right:0;top:0;height:16%;background:#ffffff10;border-bottom:1px solid #00000005}
+#caseyCorkBoard .cb-note-text,#caseyCorkBoard .cb-note-editor{position:absolute;inset:13% 8% 8%;width:84%;height:79%;margin:0;padding:0;resize:none;border:0;outline:none;background:none;color:#253025;font:var(--note-font-size,27px)/1.2 var(--note-font-family,'Corkboard Webcomic'),'Comic Sans MS',cursive;white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden;text-align:left;user-select:text}
+#caseyCorkBoard .cb-note-text{pointer-events:none;user-select:none}
+#caseyCorkBoard .cb-note-editor{cursor:text;touch-action:auto}
+#caseyCorkBoard .cb-font-cycle{position:absolute;top:4px;right:4px;width:30px;height:21px;margin:0;padding:0;border:1px solid #6a604755;border-radius:3px;background:#fff8;color:#253025;font:bold 14px/19px Arial,sans-serif;z-index:4;cursor:pointer;touch-action:manipulation}
+#caseyCorkBoard .cb-font-cycle:focus-visible{outline:2px solid #775b37;outline-offset:1px}
+#caseyCorkBoard .cb-decoration canvas{display:block;width:100%;height:100%;pointer-events:none}
+#caseyCorkBoard .cb-handle{position:absolute;display:none;width:26px;height:26px;padding:0;border:2px solid #705663;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fff,#e7ddca);box-shadow:0 1px 3px #0004;z-index:3;touch-action:none;font:18px/20px Arial;color:#493648}
+#caseyCorkBoard .cb-item.cb-selected .cb-handle,#caseyCorkBoard .cb-item:hover .cb-handle{display:block}
+#caseyCorkBoard .cb-rotate{left:50%;top:-34px;transform:translateX(-50%);cursor:grab}
+#caseyCorkBoard .cb-rotate:after{content:'';position:absolute;left:10px;top:23px;height:10px;border-left:1px solid #705663}
+#caseyCorkBoard .cb-resize{right:-14px;bottom:-14px;border-radius:3px;cursor:nwse-resize}
+#caseyCorkBoard .cb-hotspot{position:absolute;background:none;border:0;padding:0;cursor:pointer;touch-action:none;outline-offset:4px}
+#caseyCorkBoard .cb-hotspot:focus-visible{outline:3px dashed #fff;box-shadow:0 0 0 5px #4f2847}
+#caseyCorkBoard .cb-disk{left:78.3%;top:6.8%;width:16.3%;height:25.4%}
+#caseyCorkBoard .cb-note-source{position:absolute;left:80.7063%;top:44.5092%;width:11.9032%;height:17.3955%;padding:0;border:0;background:transparent;box-shadow:none;transform:none;cursor:grab;touch-action:none}
+#caseyCorkBoard .cb-house{left:83.4%;top:66.6%;width:11.7%;height:28.9%;border-radius:32px 32px 12px 12px}
+#caseyCorkBoard .cb-house,#caseyCorkBoard .cb-house:hover,#caseyCorkBoard .cb-house:active,#caseyCorkBoard .cb-house:focus,#caseyCorkBoard .cb-house:focus-visible,#caseyCorkBoard .cb-house.cb-return-hot{appearance:none;outline:none!important;box-shadow:none!important;border:0!important;background:transparent!important}
+#caseyCorkBoard .cb-pin-choice{top:5.5%;width:3.2%;height:5.4%;border-radius:50%}
+#caseyCorkBoard .cb-context{position:absolute;z-index:210000;background:#f3e8d6;border:2px outset #c5b3a7;box-shadow:3px 4px 8px #0005;padding:3px}
+#caseyCorkBoard .cb-context button{display:block;font:20px Arial;min-width:130px;padding:9px 14px;text-align:left;background:transparent;border:0;color:#44243b;cursor:pointer}
+#caseyCorkBoard .cb-context button:hover,#caseyCorkBoard .cb-context button:focus{background:#61324d;color:#fff}
+#caseyCorkBoard .cb-dialog-shade{position:absolute;inset:0;z-index:220000;background:#160b2344;display:flex;align-items:center;justify-content:center}
+#caseyCorkBoard .cb-dialog{background:#f2e6d0;border:3px ridge #987482;box-shadow:6px 8px 12px #0006;padding:20px;max-width:90%;color:#40283d}
+#caseyCorkBoard .cb-dialog p{margin:0 0 16px;font-size:15px}
+#caseyCorkBoard .cb-dialog-actions{display:flex;justify-content:flex-end;gap:10px}
+#caseyCorkBoard .cb-window-grip{position:absolute;right:0;bottom:0;width:26px;height:26px;cursor:nwse-resize;touch-action:none;background:none}
+#caseyCorkBoard.cb-busy .cb-stage{pointer-events:none;opacity:.8}
+#caseyCorkBoard button:focus-visible,#caseyCorkBoard .cb-handle:focus-visible{outline:2px dashed #4a2445;outline-offset:3px}
+#caseyCorkBoardIcon canvas{display:block;margin:0 auto 3px;width:32px;height:32px}
+#caseyCorkBoardTask canvas{width:18px;height:18px;margin-right:5px;vertical-align:middle}
+@media(prefers-reduced-motion:reduce){#caseyCorkBoard .cb-content{transition:none}#caseyCorkBoard .cb-item.cb-settle .cb-content{animation:none}}
+
+#caseyCorkBoardIcon{appearance:none;background:transparent;border:0;box-shadow:none;color:#fff;font:13px/14px Arial,sans-serif;text-shadow:1px 1px #000;padding:2px;cursor:default}
+#caseyCorkBoardIcon span{background:transparent;color:inherit}
+#caseyCorkBoardIcon.sel span,#caseyCorkBoardIcon:focus-visible span{background:#000080;color:#fff;outline:1px dotted #ddd}
+
+#caseyCorkBoard[data-load-error=true] .cb-stage{pointer-events:none;opacity:.6}
+#caseyCorkBoardTask[hidden]{display:none!important}
+
+/* The supplied wooden board is the entire widget. No title bar, toolbar, footer or window border. */
+#caseyCorkBoard .cb-widget-menu{min-width:200px}
+#caseyCorkBoard .cb-toast{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);max-width:85%;padding:6px 10px;border-radius:5px;background:#3d263de6;color:#fff;pointer-events:none;opacity:0;transition:opacity .15s;font:12px/1.3 Arial,sans-serif}
+#caseyCorkBoard .cb-toast-visible{opacity:1}
+#caseyCorkBoard .cb-note-source canvas{display:block;width:100%;height:100%;pointer-events:none}
+#caseyCorkBoard .cb-egg-man{left:78.2%;top:81.7%;width:4.7%;height:13.8%}
+#caseyCorkBoard .cb-pin-choice,#caseyCorkBoard .cb-pin-choice:hover,#caseyCorkBoard .cb-pin-choice:active,#caseyCorkBoard .cb-pin-choice:focus,#caseyCorkBoard .cb-pin-choice:focus-visible{appearance:none;outline:none!important;box-shadow:none!important;border:0!important;background:transparent!important}
+
+#caseyCorkBoard .cb-pin-tray{position:absolute;left:210px;top:135px;width:720px;height:720px;z-index:200000;background:transparent;border:0;padding:0;outline:none}
+#caseyCorkBoard .cb-picker-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:auto}
+#caseyCorkBoard .cb-pin-grid{position:absolute;left:8.13%;top:9.01%;width:80.06%;height:83.49%;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr)}
+#caseyCorkBoard .cb-pin-slot{appearance:none;display:grid;place-items:center;width:100%;height:100%;margin:0;padding:0;background:none;border:0;box-shadow:none;cursor:grab;touch-action:none}
+#caseyCorkBoard .cb-pin-slot canvas{width:90%;height:90%;object-fit:contain;pointer-events:none;image-rendering:auto}
+#caseyCorkBoard .cb-pin-slot:disabled{cursor:default;opacity:1}
+#caseyCorkBoard .cb-picker-up,#caseyCorkBoard .cb-picker-down,#caseyCorkBoard .cb-picker-thumb{appearance:none;position:absolute;padding:0;background:none;border:0;box-shadow:none;cursor:pointer;touch-action:none}
+#caseyCorkBoard .cb-picker-up{left:89.3%;top:10%;width:5%;height:4.5%}
+#caseyCorkBoard .cb-picker-down{left:89.3%;top:85.8%;width:5%;height:4.5%}
+#caseyCorkBoard .cb-picker-rail{position:absolute;left:88.5167%;top:15.15%;width:6.6986%;height:70.33%;touch-action:none}
+#caseyCorkBoard .cb-picker-thumb{left:0;width:100%;cursor:grab}
+#caseyCorkBoard .cb-picker-thumb canvas{display:block;position:absolute;left:9.5238%;top:0;width:80.9524%;height:100%;pointer-events:none;image-rendering:auto;filter:drop-shadow(0 2px 1.5px #665f5138)}
+
+/* Duck Hunt dog breathing (TV on the top shelf). The dog+duck are cut into their own overlay, aligned
+   to the board art; it only ever grows upward from the grass line, so the static art underneath is never uncovered. */
+#caseyCorkBoard .cb-items::before{content:'';position:absolute;left:85.6115%;top:16.9096%;width:2.4853%;height:2.5267%;background:url(/assets/corkboard/images/dog-breath-3e248969d2dd.png) 0 0/100% 100% no-repeat;transform-origin:50% 100%;pointer-events:none;will-change:transform;animation:cb-dog-breathe 2.8s ease-in-out infinite}
+@keyframes cb-dog-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,1.08)}}

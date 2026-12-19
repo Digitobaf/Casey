@@ -1,0 +1,1107 @@
+{
+  "version": 1,
+  "sourceCommit": "10388c0434676c397113ea4fd33c499f7e292c5c",
+  "downloadBase": "https://raw.githubusercontent.com/Digitobaf/RandomProjects/10388c0434676c397113ea4fd33c499f7e292c5c/previews/penny-library-standalone/",
+  "loaderSha256": "b1349eb12ec8c8864a91a821ef0ba699d01a9b3b86ef051366835f8dc03035ec",
+  "files": [
+    {
+      "path": "assets/apps/penny-library/Penny-Library-Window.html",
+      "source": "Penny-Library-Window.html",
+      "sha256": "bc640ba09bdc8b97c5add56f98535771daf9382fc4d0e39cc6f7c6916ca57d2e",
+      "bytes": 1326,
+      "mime": "text/html",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "f80b503c2195b42cd6973cc49279841543613a9bd172f9c9e0d27c7a725b2390",
+          "bytes": 1326,
+          "mime": "text/html"
+        },
+        {
+          "sha256": "20cc00f66c53087cd1dc8c60afb4190b3c8df2edea0077b940e0e1932e600e84",
+          "bytes": 1326,
+          "mime": "text/html"
+        },
+        {
+          "sha256": "05e934d58363384f01ca3e9456e1bb2f471e3ed6335be710152ac2625cabce88",
+          "bytes": 1035,
+          "mime": "text/html"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/The-Penny-Library.html",
+      "source": "The-Penny-Library.html",
+      "sha256": "13e4e5a7244a35363362d5f71272d232770803032ad06e491f8e24b3baa64fb0",
+      "bytes": 31085,
+      "mime": "text/html",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/approval-original/Approved.png",
+      "source": "assets/art/approval-original/Approved.png",
+      "sha256": "37c8b2fffe189d2e0895b7d6dd623f1cb6e75e4a2a8a2f673c781cfc7e64e061",
+      "bytes": 1535601,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/booth-original/tamp (4).png",
+      "source": "assets/art/booth-original/tamp (4).png",
+      "sha256": "50d34b823c15a442abe89cdf127be3722d0ed1bf350ac31e62efc49aff24e757",
+      "bytes": 2428054,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/brick-frame-original/brick frame.png",
+      "source": "assets/art/brick-frame-original/brick frame.png",
+      "sha256": "5acaa2e73c52fe8f10e480be31a5b0d9dab4983c4faa16ea6a4b8de8c11c7483",
+      "bytes": 1266264,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/card-revised/card.png",
+      "source": "assets/art/card-revised/card.png",
+      "sha256": "3314849beeb9c95b2eed48863a22407a16d310a381955c089d7936c947b10cfb",
+      "bytes": 2329827,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/closing-doors/doors-handles.png",
+      "source": "assets/art/closing-doors/doors-handles.png",
+      "sha256": "0d8b7b27ee610a15a23a62d4d55b5c291eb6a06c0ad14cd75a27f257aff1083e",
+      "bytes": 1490473,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/counter.svg",
+      "source": "assets/art/counter.svg",
+      "sha256": "dcdbf7682264cf6a9f43367cabdb7c3a689d95dc9e45c464ec91110b227eddb4",
+      "bytes": 582,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/end-of-day/tea.png",
+      "source": "assets/art/end-of-day/tea.png",
+      "sha256": "c57fe91a9b1719a915fbbfd6ff3e35b28e1330cfd8890bcf78447999bddaf2e6",
+      "bytes": 2173231,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/loan-books/book-cutouts.png",
+      "source": "assets/art/loan-books/book-cutouts.png",
+      "sha256": "a0fc072db8f3c803b10a1f6d6736ec147706af9636cbefa4534b83fba91684f4",
+      "bytes": 2771393,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/outside-labeled/AFTERNOON.png",
+      "source": "assets/art/outside-labeled/AFTERNOON.png",
+      "sha256": "6ac8a8e2ce358fa197c6e9d5467d56ebd4a3a01dc4ce5a9d13f03a695fb402a0",
+      "bytes": 3087205,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/outside-labeled/EARLY MORNING.png",
+      "source": "assets/art/outside-labeled/EARLY MORNING.png",
+      "sha256": "214ead8ebe74363013d71d78eb242a180417457896de407e229028a50c06d3b7",
+      "bytes": 3042862,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/outside-labeled/EVENING.png",
+      "source": "assets/art/outside-labeled/EVENING.png",
+      "sha256": "116fdde8b93dff413a43415e10f9bec668419c0957ef1fbfb71ca6c323f6486a",
+      "bytes": 2697943,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/outside-labeled/NOON.png",
+      "source": "assets/art/outside-labeled/NOON.png",
+      "sha256": "9edbcdb47c774b2580461fb4d138f146d8a0a16150b60f17ab58a6dca4580086",
+      "bytes": 3182240,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Angus Moorhouse.svg",
+      "source": "assets/art/patrons-extended/Angus Moorhouse.svg",
+      "sha256": "c9fbd67db0a93c8e29a3a67ed596abb7f390cec6706987a244fa7069369665a6",
+      "bytes": 4877895,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Bernard Caldwell.svg",
+      "source": "assets/art/patrons-extended/Bernard Caldwell.svg",
+      "sha256": "d8f9f85d7a993d3464cf49aee80e59d81d0fc9cac0e38d100b0fc683037c5309",
+      "bytes": 5573074,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Gabrielle Faber.svg",
+      "source": "assets/art/patrons-extended/Gabrielle Faber.svg",
+      "sha256": "e4de0c63440190f49ec1d0926efb786b667944ab0ad2084788af7515f659d0e9",
+      "bytes": 5278794,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Madeline Albrecht.svg",
+      "source": "assets/art/patrons-extended/Madeline Albrecht.svg",
+      "sha256": "fc7aeb8617afced3656dc111a2f7b644bdee9b8e4cb434f21045c8741ac0d471",
+      "bytes": 4885536,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Matteo Russo.svg",
+      "source": "assets/art/patrons-extended/Matteo Russo.svg",
+      "sha256": "25b1aaadfd403f4ccda22d7e50a457489c85db9f1a925fdde9d232b106af4343",
+      "bytes": 5067100,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Sadie Meriweather.svg",
+      "source": "assets/art/patrons-extended/Sadie Meriweather.svg",
+      "sha256": "0f6d09b2347f08005328fcd78b653f35a80b7a29f489858f4d9487eb56d5f6f7",
+      "bytes": 5095499,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Sophia Paget.svg",
+      "source": "assets/art/patrons-extended/Sophia Paget.svg",
+      "sha256": "8d51d0b2a92258d0ab0db6f1e1dd490f4023dbbafe736516fb2eeb34d0043ad8",
+      "bytes": 4898692,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Stella Glasco.svg",
+      "source": "assets/art/patrons-extended/Stella Glasco.svg",
+      "sha256": "12aaa106ae5e3c904b4e5896412ea700a769bd7c6d149108f0f6a34f4ba750a8",
+      "bytes": 4666895,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-extended/Vivienne Towry.svg",
+      "source": "assets/art/patrons-extended/Vivienne Towry.svg",
+      "sha256": "a21f17e61511629b47bd44b6216d6f4d1fd62d8dd62b340625da52e6a4767cd1",
+      "bytes": 5576643,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Abigail Lovell.png",
+      "source": "assets/art/patrons-original/Character Sprites/Abigail Lovell.png",
+      "sha256": "33b684e382504d67a2445087443910804da8f747ac9b4fbb95080485dafd1343",
+      "bytes": 1576629,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Alex Foster.png",
+      "source": "assets/art/patrons-original/Character Sprites/Alex Foster.png",
+      "sha256": "6aaa4c973fd26c44a4d64f6128e268bbc8519ca6465112a0a9886f9891eafa77",
+      "bytes": 1565840,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Alice Gilliam.png",
+      "source": "assets/art/patrons-original/Character Sprites/Alice Gilliam.png",
+      "sha256": "1e009f66abb0e3ff8feecb8206a7f39d00507454a6210f24502c0dd4779a0619",
+      "bytes": 1734720,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Arthur Sudworth.png",
+      "source": "assets/art/patrons-original/Character Sprites/Arthur Sudworth.png",
+      "sha256": "56501b02970b229892641523126be9c965c5928597c2737648f9d9816bd34d67",
+      "bytes": 1849239,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Audrey Ramirez.png",
+      "source": "assets/art/patrons-original/Character Sprites/Audrey Ramirez.png",
+      "sha256": "ca2bcdc6dcec24f8dd3dbc3cee894f599ae6bd99d0340e8670d58961783fd29b",
+      "bytes": 1250504,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Caroline Radcliff.png",
+      "source": "assets/art/patrons-original/Character Sprites/Caroline Radcliff.png",
+      "sha256": "188a8df40ce3b0538b18d53c3336bea8c156ca295f1e1c2069a66ca2dde345cf",
+      "bytes": 1314240,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Charlotte Wainwright.png",
+      "source": "assets/art/patrons-original/Character Sprites/Charlotte Wainwright.png",
+      "sha256": "2eb0e9c1b7d9af960726fc43ed45cbb7d4a3ef7d0e32dadcce6e153255cbedbd",
+      "bytes": 574876,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Curtis Thatch.png",
+      "source": "assets/art/patrons-original/Character Sprites/Curtis Thatch.png",
+      "sha256": "e78d188993ceac0d1eb40f29cef320558cd277d5e306101d96f84f654c854a72",
+      "bytes": 1323688,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Elizabeth Heikens.png",
+      "source": "assets/art/patrons-original/Character Sprites/Elizabeth Heikens.png",
+      "sha256": "afab13b3b0feebd9b424799f7b117fac1bdfd6afb08e9c3a5b26e6ebb65c7eef",
+      "bytes": 1131873,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Emma Powell.png",
+      "source": "assets/art/patrons-original/Character Sprites/Emma Powell.png",
+      "sha256": "318aa81a1c9e06c992c313c498bd1191093698571af5f8933c9ebc0d946951a7",
+      "bytes": 1149853,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Evangeline Warren.png",
+      "source": "assets/art/patrons-original/Character Sprites/Evangeline Warren.png",
+      "sha256": "1599362aef202102cc67f878f093145b667f3214a3dc0c943f94f79806cb65da",
+      "bytes": 1563546,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Grace Collins.png",
+      "source": "assets/art/patrons-original/Character Sprites/Grace Collins.png",
+      "sha256": "509c31a650cbdc7d9028eb50d52b77858d52f26cae555584e6b3f002b43c304f",
+      "bytes": 1060776,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Harry Gable.png",
+      "source": "assets/art/patrons-original/Character Sprites/Harry Gable.png",
+      "sha256": "6325c2297946d64616b3e4a57a697441dd822e7d92df7268cbef41b049ee4db5",
+      "bytes": 1760855,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Liam York.png",
+      "source": "assets/art/patrons-original/Character Sprites/Liam York.png",
+      "sha256": "16814a928b71d9fe6249ae183a73e32cba7fe9c56af964b4fc7375b6d5babc0f",
+      "bytes": 1368600,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Lian Zhang.png",
+      "source": "assets/art/patrons-original/Character Sprites/Lian Zhang.png",
+      "sha256": "c705fed879130f2c095229ca21eebefb26d19965b5b3194d6f05b46c29292554",
+      "bytes": 1408353,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Libby Talbot.png",
+      "source": "assets/art/patrons-original/Character Sprites/Libby Talbot.png",
+      "sha256": "48970b3fa88496fd137d31b7bf310cb523bffc8b99f636e1809b57d8e395440f",
+      "bytes": 1582754,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Oliver Dunn.png",
+      "source": "assets/art/patrons-original/Character Sprites/Oliver Dunn.png",
+      "sha256": "5237000886b3ff762d474f7e5fc2a9c3a37f8cc9951ca6a394eb3219e387c0e4",
+      "bytes": 1434576,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Quinn Abbott.png",
+      "source": "assets/art/patrons-original/Character Sprites/Quinn Abbott.png",
+      "sha256": "4077ed9a62927f48b1339484371ca663d91c62550d48337e38bfaaf127662280",
+      "bytes": 1413994,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Rosie Dawkins.png",
+      "source": "assets/art/patrons-original/Character Sprites/Rosie Dawkins.png",
+      "sha256": "96b765edc09fe827e94e2e67a9563097a6eb4a6b97e5caa995a3a43a713cf94e",
+      "bytes": 1568179,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Ruby Bartlett.png",
+      "source": "assets/art/patrons-original/Character Sprites/Ruby Bartlett.png",
+      "sha256": "05958d67e66aa6f03f67e5a467ff017e23fcb07a8688d3d9218f542c4e2a9f63",
+      "bytes": 1432303,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Rufus Abney.png",
+      "source": "assets/art/patrons-original/Character Sprites/Rufus Abney.png",
+      "sha256": "7211563d7c631be23c598d3321a8b4313ea2be95b063073ba7db5720cd230ce0",
+      "bytes": 1680113,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Sitara Noakes.png",
+      "source": "assets/art/patrons-original/Character Sprites/Sitara Noakes.png",
+      "sha256": "90d82c54ad6fa53074812287767b0aeec6fdd59bd8783f7d55a25d9f71dbd2b7",
+      "bytes": 1208597,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Thomas Cavendish.png",
+      "source": "assets/art/patrons-original/Character Sprites/Thomas Cavendish.png",
+      "sha256": "97ec479ea6498f2238f169af91257b70c8184a31a0530f30e030bd9446ea94fe",
+      "bytes": 1500480,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Veronica Teasley.png",
+      "source": "assets/art/patrons-original/Character Sprites/Veronica Teasley.png",
+      "sha256": "439722415c9d3aa52a6d37325b2b3d8bbaa9887a9934b482f5d163ded377f180",
+      "bytes": 1388654,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-original/Character Sprites/Winnie Hansard.png",
+      "source": "assets/art/patrons-original/Character Sprites/Winnie Hansard.png",
+      "sha256": "13536a602241544593627f04b73a65aa028eed213dea8aed13fe939cf30d8fef",
+      "bytes": 1122862,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Adam Nealey.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Adam Nealey.png",
+      "sha256": "ffebe83ede73a1556fdac8179ebb46025ded3e95afa7fbc239369ce7fb2ce2d6",
+      "bytes": 1461937,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Anthony Lampkin.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Anthony Lampkin.png",
+      "sha256": "80b8613e7ff4cca16ed9874e6a3bdd05d18754dd566843b8bf26b67a9d60989d",
+      "bytes": 1847942,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Celeste Campbell.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Celeste Campbell.png",
+      "sha256": "8a39dceff2629c4e237b207cec5f79f1498b182544e5319b75227e361440a234",
+      "bytes": 1536050,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Graham Irving.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Graham Irving.png",
+      "sha256": "0c8b4afe4c96963c89d762a631df1b9fc6093deae33e3a0fa050f50f73159139",
+      "bytes": 1705554,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Jane Exton.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Jane Exton.png",
+      "sha256": "e1a028d2d70b14e7913a72617c40f5f8a7abc1cab74551cee34aa472ea50ed14",
+      "bytes": 1661878,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Louis Mayhew.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Louis Mayhew.png",
+      "sha256": "e94d3eeca9dfa7cb0c74b132376401bc3d12a7edc39e34122cbc861047372ed9",
+      "bytes": 1357828,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Margaret Digby.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Margaret Digby.png",
+      "sha256": "64f1cfb8edfe6fce9829e6801467941e0eab39351333dfcd3fba55124c746ae1",
+      "bytes": 1589422,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 1/Neville Greene.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 1/Neville Greene.png",
+      "sha256": "a23ac30e35f28933253d340a04d4ce29d8159ef6f7dc4fd4c9409d712c2c2fd9",
+      "bytes": 1647441,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Olive Mortimer.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Olive Mortimer.png",
+      "sha256": "660b8b57814f88d61c8938718a7e5f27fe56b741bf262d8d3411347a2277d535",
+      "bytes": 1646261,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Oscar Watkins.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Oscar Watkins.png",
+      "sha256": "106aa29089c10b3b16d133ab23966624dea77679d14a04ec18f2e276ce0e8d10",
+      "bytes": 1235426,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Pepper Dodd.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Pepper Dodd.png",
+      "sha256": "10f1bd87bba03e1126a820698d885d91877ce129af0b2e30ff27038236c983bd",
+      "bytes": 1351941,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Phoebe Ogilvy.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Phoebe Ogilvy.png",
+      "sha256": "cfd0113f5dd41cf1640777443febe63f9831e25363a948a5f1b75cd2a3f22e7a",
+      "bytes": 1609056,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Poppy Vernon.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Poppy Vernon.png",
+      "sha256": "a1c23478f4d044e2dcc560b0e79343a94bd546475aab059176d53760c4b8e002",
+      "bytes": 1625053,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Silvina Palacios.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Silvina Palacios.png",
+      "sha256": "088d07f788a9b1acd2fa8d7bbf74b1a6ee8b0606b2ceed61b3d66c5a4636699e",
+      "bytes": 1602036,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Victoria Herbert.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Victoria Herbert.png",
+      "sha256": "c608b5db3f5c0ee6eb311a32bcc5ac9effb3cd4c1625a1c4176978b6914c4878",
+      "bytes": 1312493,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/patrons-second-batch/Next Character Sprites 2/Walter Chu.png",
+      "source": "assets/art/patrons-second-batch/Next Character Sprites 2/Walter Chu.png",
+      "sha256": "2a64266ffc6e5d59aaa302a21b6b03613da508d2fb3379e52ee1738a9cd00590",
+      "bytes": 1646617,
+      "mime": "image/png",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/penny-tin.svg",
+      "source": "assets/art/penny-tin.svg",
+      "sha256": "1273ea99cfc7781c86d0dd5bc2ee356c2a77be3ed56549fdacb87b780f06842a",
+      "bytes": 788,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/penny.svg",
+      "source": "assets/art/penny.svg",
+      "sha256": "d37ed851445ab3b0e8a0a67ada98b5bdc219cdb1b90cef88adb7402fb489f841",
+      "bytes": 476,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/stamp.svg",
+      "source": "assets/art/stamp.svg",
+      "sha256": "3955a1e82a6c7552eb4ea67cab4300541f8f748d686251e76291ba66d56bfd22",
+      "bytes": 734,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/terminal-frame.svg",
+      "source": "assets/art/terminal-frame.svg",
+      "sha256": "5875d1054a23e7a98f8f5c4702aa4a46c1780c3718d8156deaa0ff73e76f516a",
+      "bytes": 661,
+      "mime": "image/svg+xml",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/catalog/CC0-1.0.txt",
+      "source": "assets/catalog/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/catalog/README.md",
+      "source": "assets/catalog/README.md",
+      "sha256": "5a0202c2d0a32116834881a7f7f87f8c15e4ce4bf7de13eb72feb749e2bfe1ff",
+      "bytes": 3025,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/catalog/catalog-provenance.json",
+      "source": "assets/catalog/catalog-provenance.json",
+      "sha256": "f0312a6e3d593585c0c5360db259b3d25bfcc175e2a32c7ce11404fe616def64",
+      "bytes": 652,
+      "mime": "application/json",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/config.js",
+      "source": "assets/config.js",
+      "sha256": "0f68cb8be380436c50537a347537001a7669701edbaaa085d1808452593bf869",
+      "bytes": 23508,
+      "mime": "text/javascript",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/data.js",
+      "source": "assets/data.js",
+      "sha256": "4706bcd16cfd4b61b56791a1d34b690ba870d5209d58435a45ee7bd1ace9f886",
+      "bytes": 12611,
+      "mime": "text/javascript",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/Caveat[wght].ttf",
+      "source": "assets/fonts/Caveat[wght].ttf",
+      "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+      "bytes": 403648,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/Handlee-Regular.ttf",
+      "source": "assets/fonts/Handlee-Regular.ttf",
+      "sha256": "7b99c0f291b5d52e06c66498a1d0dd6dff45a32e32d13be089c60d2d8dc00445",
+      "bytes": 39132,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/IndieFlower-Regular.ttf",
+      "source": "assets/fonts/IndieFlower-Regular.ttf",
+      "sha256": "ccc94b22b156e9c5dfe50fd051f01b097600b252c24473e624bb43a143140a94",
+      "bytes": 108196,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/Kalam-OFL.txt",
+      "source": "assets/fonts/Kalam-OFL.txt",
+      "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+      "bytes": 4373,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/Kalam-Regular.ttf",
+      "source": "assets/fonts/Kalam-Regular.ttf",
+      "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+      "bytes": 427360,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/PatrickHand-Regular.ttf",
+      "source": "assets/fonts/PatrickHand-Regular.ttf",
+      "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "bytes": 214772,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/README.md",
+      "source": "assets/fonts/README.md",
+      "sha256": "33ee435ec306f7260a8352e7e61dc739cf7e489bbeb3dc5fd6c00773435b6feb",
+      "bytes": 437,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/ShadowsIntoLight.ttf",
+      "source": "assets/fonts/ShadowsIntoLight.ttf",
+      "sha256": "1347863151acdc00fa281daaba1a3543dbce5870b55f9cf7479a15bb84007681",
+      "bytes": 54304,
+      "mime": "font/ttf",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/caveat-OFL.txt",
+      "source": "assets/fonts/caveat-OFL.txt",
+      "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+      "bytes": 4385,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/handlee-OFL.txt",
+      "source": "assets/fonts/handlee-OFL.txt",
+      "sha256": "5f1f5510eff7922864bf326ffa1d4a62f01add5193e9367b542378e5a808b500",
+      "bytes": 4418,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/indieflower-OFL.txt",
+      "source": "assets/fonts/indieflower-OFL.txt",
+      "sha256": "d9cdb075679d15a99bab2a8541b9c4fdc71347502111fbe9affd1d462219d96b",
+      "bytes": 4366,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/patrickhand-OFL.txt",
+      "source": "assets/fonts/patrickhand-OFL.txt",
+      "sha256": "377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1",
+      "bytes": 4376,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/fonts/shadowsintolight-OFL.txt",
+      "source": "assets/fonts/shadowsintolight-OFL.txt",
+      "sha256": "0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485",
+      "bytes": 4362,
+      "mime": "text/plain",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/game.js",
+      "source": "assets/game.js",
+      "sha256": "233258f75d768e31af7f096e35fe7b4624456d91690061f40f5f627aaf549698",
+      "bytes": 53392,
+      "mime": "text/javascript",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/host/penny-library-host.css",
+      "source": "assets/host/penny-library-host.css",
+      "sha256": "fc440fe257250bd23938c01fd35a0b79b098e5b3a24b2386dcbcd408f33e15b9",
+      "bytes": 2365,
+      "mime": "text/css",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "db647832085b881d9536136b70ad71335d85e7b355b1e051c9d0f296debbfa35",
+          "bytes": 2040,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "9b0d6198c5c9829c0d701142584c8abac52d5298d2f38058976ce3c78bbf99e1",
+          "bytes": 1025,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "c4585a9ae639b4bad12b919b1b740106075fc73d01d68924d1c97b3b8f6f17a0",
+          "bytes": 807,
+          "mime": "text/css"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/host/penny-library-host.js",
+      "source": "assets/host/penny-library-host.js",
+      "sha256": "734f25f7911c5261ab953b9a7c44ba196d7528b713828bde2a0403179e9fefd8",
+      "bytes": 10193,
+      "mime": "text/javascript",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "9759418ae911b72f68e8743c3bc4d57e8696dcf4bb57dcc8651c4de69753eba6",
+          "bytes": 9622,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "505ad85c4e5a265bdcb4d190172e89a671e2b14159bace5a69b59ef22a9738ba",
+          "bytes": 7939,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "5ffde758a1824b357cfb18893a6098d7b0186389e5ec634160eea6089c9e9caa",
+          "bytes": 5593,
+          "mime": "text/javascript"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/real-books.js",
+      "source": "assets/real-books.js",
+      "sha256": "ac9500a2e79d0d9f801bc9f94fd1e84b6d5a439d3f9e910edf2db33811ae3e4f",
+      "bytes": 95229,
+      "mime": "text/javascript",
+      "bundled": true
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 1.mp3",
+      "source": "assets/sounds/after-stamp/AS 1.mp3",
+      "sha256": "ebed7ef22b8fe7b223f6f246752851a9b76c40fbd741a531265bd83148a5b8b1",
+      "bytes": 41178,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 10.mp3",
+      "source": "assets/sounds/after-stamp/AS 10.mp3",
+      "sha256": "ba1754316a52e22b7daab8e59e06db0ba8531d27e4f230fb2ce036b8ba91931a",
+      "bytes": 50373,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 2.mp3",
+      "source": "assets/sounds/after-stamp/AS 2.mp3",
+      "sha256": "fe8927dbf8e6737b720ee327965c3f023f9cfda42a06c9d46e9cc121a7271163",
+      "bytes": 57061,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 3.mp3",
+      "source": "assets/sounds/after-stamp/AS 3.mp3",
+      "sha256": "7b409bf21803ae3b5fe64314d9a6725a0c7cd196cb890131e87f89edbd8f1ad9",
+      "bytes": 40760,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 4.mp3",
+      "source": "assets/sounds/after-stamp/AS 4.mp3",
+      "sha256": "af4f49febae3b711cc5c0f80c2ea1e3ef921a75e0b90563eb6a7f4f82b12c350",
+      "bytes": 37417,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 5.mp3",
+      "source": "assets/sounds/after-stamp/AS 5.mp3",
+      "sha256": "e35f6fac4beda3129efcd2ab4d6256b2cfbb326c3c775907152e9eae81962b7b",
+      "bytes": 50791,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 6.mp3",
+      "source": "assets/sounds/after-stamp/AS 6.mp3",
+      "sha256": "7db49144c1026b1f47ea5af81f3333e228c466b1b147b9edf66b1440e601a05b",
+      "bytes": 43686,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 7.mp3",
+      "source": "assets/sounds/after-stamp/AS 7.mp3",
+      "sha256": "1b59ec270a2deecc5c73e065e89ead33127d445686252af107f1274c2a62b1c4",
+      "bytes": 32401,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 8.mp3",
+      "source": "assets/sounds/after-stamp/AS 8.mp3",
+      "sha256": "65afe357f5bc21166a7f00878199930265b01adaa92474b6a66dfad4467b56c5",
+      "bytes": 64166,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/after-stamp/AS 9.mp3",
+      "source": "assets/sounds/after-stamp/AS 9.mp3",
+      "sha256": "403f3fb671bf667138e828a87ea8a3de25ba407e02a6414a998a1be2c8d280d7",
+      "bytes": 47866,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/bell_short.mp3",
+      "source": "assets/sounds/bell_short.mp3",
+      "sha256": "d149234edc34767d890032c521b561df166d0bb04810bad485bce4bad1a05e02",
+      "bytes": 21164,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out/ElevenLabs_2026-12-13T23_37_01_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "source": "assets/sounds/checked-out/ElevenLabs_2026-12-13T23_37_01_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "sha256": "862dc1dd2794d75456ab431837c8ef597d8929fb824efc0c6435b65985d6753d",
+      "bytes": 58314,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out/ElevenLabs_2026-12-13T23_38_22_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "source": "assets/sounds/checked-out/ElevenLabs_2026-12-13T23_38_22_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "sha256": "d058cfdf1d8f0ee4fbde59d8bc89807aa009ecb0a91cc75e93ebc1c90ba37348",
+      "bytes": 62076,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out/ElevenLabs_2026-12-14T07_45_52_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "source": "assets/sounds/checked-out/ElevenLabs_2026-12-14T07_45_52_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "sha256": "84aa349459021fbc6456fefbd6ed1e181cd630612f6929606de35d3b1d1bb6d0",
+      "bytes": 93423,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out/ElevenLabs_2026-12-14T07_47_16_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "source": "assets/sounds/checked-out/ElevenLabs_2026-12-14T07_47_16_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "sha256": "f822a1100822adf9ea9fe1e954a33aa010d51e36fb801c90c50021f4fdf3c2f0",
+      "bytes": 80884,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out/ElevenLabs_2026-12-14T07_49_45_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "source": "assets/sounds/checked-out/ElevenLabs_2026-12-14T07_49_45_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "sha256": "cd356cf9770639d06da6e1cac773f0d089e11bec42c46d7f718b7f3c927904cd",
+      "bytes": 76287,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 1.mp3",
+      "source": "assets/sounds/closing/close 1.mp3",
+      "sha256": "2161b88da90c6274f4438ee4baa2068ddf65d70446bf80e377f1c277151aba5c",
+      "bytes": 61101,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 2.mp3",
+      "source": "assets/sounds/closing/close 2.mp3",
+      "sha256": "70c58d3be7ae60a94db4a52a07d254eced07f112dd002e8344d456f1ad2d3127",
+      "bytes": 151680,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 3 a.mp3",
+      "source": "assets/sounds/closing/close 3 a.mp3",
+      "sha256": "c85b2a2189e75808687b4afc45365fc0f37183728a4ded631d99ab6f47788d36",
+      "bytes": 62912,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 3 b.mp3",
+      "source": "assets/sounds/closing/close 3 b.mp3",
+      "sha256": "c7a34995218df699ead18d3a2c0ed2829f65640f17857d68c4a66072a2cd1d28",
+      "bytes": 39924,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 3 c.mp3",
+      "source": "assets/sounds/closing/close 3 c.mp3",
+      "sha256": "23f53eff4f45fcd452df7d59678e4129a0cb06afd8a9e1da3b4ecac184f00c77",
+      "bytes": 52463,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 3 d.mp3",
+      "source": "assets/sounds/closing/close 3 d.mp3",
+      "sha256": "1fd0a14cf9bb158005aa268e438abcd3ff3864a8cabcb111c8b146e431fa0c02",
+      "bytes": 38252,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing/close 3 e.mp3",
+      "source": "assets/sounds/closing/close 3 e.mp3",
+      "sha256": "1fceb425b597f7bc31386889f58f895649849512363b06545b061352301a8c5f",
+      "bytes": 47448,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/confirm/ElevenLabs_2026-12-14T02_14_21_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "source": "assets/sounds/confirm/ElevenLabs_2026-12-14T02_14_21_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "sha256": "c82101c9655322a9ae6ea5558dec2d96c21075a90bce57de5637b03c11f06aac",
+      "bytes": 49537,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/confirm/ElevenLabs_2026-12-14T02_15_28_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "source": "assets/sounds/confirm/ElevenLabs_2026-12-14T02_15_28_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "sha256": "6aafe2ad77948ec374c05ac2822328f96eca34879bbe2bb4cc550ef21e218aaf",
+      "bytes": 90497,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/confirm/ElevenLabs_2026-12-14T02_16_00_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "source": "assets/sounds/confirm/ElevenLabs_2026-12-14T02_16_00_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb0_se85_m2.mp3",
+      "sha256": "bac085d2cdddac4a75a9a9a685ccf455e3498af58773ad473b073d90f7b9f7f2",
+      "bytes": 86736,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/deeper.mp3",
+      "source": "assets/sounds/deeper.mp3",
+      "sha256": "ee12d64d36c4a43475e04d624235c3a4f60e4ec298ad4bd329c3c9c6fbc124a8",
+      "bytes": 11180,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_17_06_Amelia - Enthusiastic and Expressive_pvc_sp91_s18_sb0_se85_m2.mp3",
+      "source": "assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_17_06_Amelia - Enthusiastic and Expressive_pvc_sp91_s18_sb0_se85_m2.mp3",
+      "sha256": "daae35d2c88eb73ab8a99b7a951c8a6dea42a5aeecacbff8d3aacaefbb1767bc",
+      "bytes": 56225,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_18_39_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2.mp3",
+      "source": "assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_18_39_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2.mp3",
+      "sha256": "abd37022cb72ea8b1e17d4bc7584635818fbbf8c35fee420b42b687904acf914",
+      "bytes": 73361,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_20_18_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2 (1).mp3",
+      "source": "assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_20_18_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2 (1).mp3",
+      "sha256": "05a8f751d2201958446bf751c80fa20528c70ffe38f3c7c8ff43ba1c92a1a507",
+      "bytes": 70853,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_41_28_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "source": "assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_41_28_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "sha256": "dc3d285c8bff1ac8bb4d4c0b4b6881e376fcd52950a4d88be65eac90d0d17b82",
+      "bytes": 82138,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_42_03_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "source": "assets/sounds/not-in-catalog/ElevenLabs_2026-12-14T07_42_03_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "sha256": "c7fe484f8097645ca7b5b8801c705792a8c3cf0a44132dfc00b6a8bf163c743b",
+      "bytes": 69599,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/renew/renew 1.mp3",
+      "source": "assets/sounds/renew/renew 1.mp3",
+      "sha256": "cb6dd394a8ff07b742dbd35fac26ddbc153eca8597d5f3771e0d52b020e84fb5",
+      "bytes": 74197,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/renew/renew 2.mp3",
+      "source": "assets/sounds/renew/renew 2.mp3",
+      "sha256": "5801fc6e9a4120d7309ec18ed0aef831957729ad4a6c5a3d426b234e76843ce8",
+      "bytes": 60822,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/renew/renew 3.mp3",
+      "source": "assets/sounds/renew/renew 3.mp3",
+      "sha256": "d71f1ce6a66623d1faa91b86b13b014330e69d7fe1c6cc34dbb9a36e33892717",
+      "bytes": 54135,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/slip/card_flip_#4-1797225415650.mp3",
+      "source": "assets/sounds/slip/card_flip_#4-1797225415650.mp3",
+      "sha256": "81607abe144bfbda9146f98bd997baae068b91fe045773f22aaf9920b04c2150",
+      "bytes": 20781,
+      "mime": "audio/mpeg",
+      "bundled": false
+    },
+    {
+      "path": "assets/apps/penny-library/assets/window/window.css",
+      "source": "assets/window/window.css",
+      "sha256": "fda0d545393d04854208a4ec11008a8a021e9461eae63b48848d46635e7c25fc",
+      "bytes": 1720,
+      "mime": "text/css",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "21dabeda2f51d61e838f16b7105c944f6dd1020fb42cbf61cdbceec69f5551e2",
+          "bytes": 1598,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "b8eeb07d8c2b5c45e0f8290179bd3ca0a32fb4f6c1521879fb8635d05bbd5aaf",
+          "bytes": 1116,
+          "mime": "text/css"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/window/window.js",
+      "source": "assets/window/window.js",
+      "sha256": "446e21cb9d3760c145eb6d17eb687dbf22541fe1110cd2e00f093f974ba04fc1",
+      "bytes": 3809,
+      "mime": "text/javascript",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "315e98e5773e12039c156fe5539ebfe78b6a2e96e64e9807246ef19d263303d2",
+          "bytes": 2862,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "84b056fdbb15c36f8a0f7d406df347b762c9e10957187a3cd80fd81120674f0b",
+          "bytes": 2005,
+          "mime": "text/javascript"
+        }
+      ]
+    }
+  ]
+}

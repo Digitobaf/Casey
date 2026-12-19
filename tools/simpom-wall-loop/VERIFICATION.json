@@ -1,0 +1,44 @@
+{
+  "baseCommit": "be01ad09440e3424015d2151a8052a66caae260e",
+  "installer": {
+    "packagedInstallPassed": true,
+    "onlyWallSoundEntryChanged": true,
+    "newerLocalEditsPreserved": true,
+    "backgroundAudioPlayerMusicBehaviorsMainHtmlAndOtherAppsUnchanged": true,
+    "previousManifestRecordsPreserved": true,
+    "uploadedWavBytesPreserved": true,
+    "corruptPayloadRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "browser": {
+    "wallUsesOriginalLoop": true,
+    "wallKeepsPlayingMinimized": true,
+    "wallKeepsPlayingDuringTabVisibilityChange": true,
+    "nativeTabVisibilityAvailable": false,
+    "loopWrapsInBackground": true,
+    "pauseAndResetStopWallLoop": true,
+    "musicKeepsPlayingMinimized": true,
+    "nextTrackStartsInBackground": true,
+    "singleMusicAudio": true,
+    "volumeAndSoundControlsWork": true,
+    "modeAudioSeparationRetained": true,
+    "hiddenDoorCloseEffectPlays": true,
+    "porcinaDroneStillLoops": true,
+    "timerContinues": true,
+    "closeStopsAllAudio": true,
+    "pageErrors": [],
+    "missingAssets": []
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base be01ad09440e3424015d2151a8052a66caae260e passed; generic ZIPs restored, not delivered.",
+  "source": {
+    "name": "squeak-clip-loop.wav",
+    "durationSec": 11.5,
+    "bytes": 1104044,
+    "sha256": "0aa8bae1cf8a231c7f1daab3c63e9e519a52afd1c2c218f5780953e3b1ada002"
+  },
+  "delivery": {
+    "bytes": 885714,
+    "sha256": "0a2ab0ab0bc5b8716c744841e9ce00c22a039e62db767dd671e552c672eda2e5"
+  }
+}

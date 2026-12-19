@@ -1,0 +1,156 @@
+{
+  "version": "pollux-picks-audio-v7",
+  "baseUserInstallCommit": "f8e2edcb02de235b486ecf7e6d5a071c65129c38",
+  "objects": 127,
+  "newPicks": 32,
+  "sourceZipSha256": "bc4b36325d79f19879c1d0bed839b53e79ddee5fe54d2ef5d922c669410b3e42",
+  "sourceSchema": "sims1-viewer-picks/2",
+  "newMediaFiles": 648,
+  "referencedMedia": 2551,
+  "tvDistinctClips": {
+    "Action": 20,
+    "Cartoons": 60,
+    "Romance": 18,
+    "Mystery": 16
+  },
+  "fireplaceLoopEvent": "fireplace_burning_loop",
+  "newObjects": [
+    {
+      "guid": "e5293e72",
+      "name": "Jade Plant"
+    },
+    {
+      "guid": "c192dacc",
+      "name": "Monochrome TV"
+    },
+    {
+      "guid": "9fa148dc",
+      "name": "XLR8R Food Processor"
+    },
+    {
+      "guid": "7b21053a",
+      "name": "Introducing Servo"
+    },
+    {
+      "guid": "e542c148",
+      "name": "Olde Thyme Restored Oven"
+    },
+    {
+      "guid": "e4440b9b",
+      "name": "Antique Cash Register"
+    },
+    {
+      "guid": "8a712a85",
+      "name": "Buster O'Beast"
+    },
+    {
+      "guid": "404ee381",
+      "name": "Dawnette Hooded Stove"
+    },
+    {
+      "guid": "0bfdfb2a",
+      "name": "DTS Bar System"
+    },
+    {
+      "guid": "ee8dc760",
+      "name": "Gimble's Gamble Rental Booth"
+    },
+    {
+      "guid": "0ae5df54",
+      "name": "Laguna Vista Instant Pond"
+    },
+    {
+      "guid": "b89b2451",
+      "name": "Perpetual Motion Machine"
+    },
+    {
+      "guid": "5cb56b2d",
+      "name": "Piazza Amoretto Fountain"
+    },
+    {
+      "guid": "74e7ffa9",
+      "name": "SCTC Pay Phone"
+    },
+    {
+      "guid": "2f86506b",
+      "name": "TresSheik Formalwear Display"
+    },
+    {
+      "guid": "c0e64804",
+      "name": "Eco-Dependency Recliner"
+    },
+    {
+      "guid": "bc4b7a23",
+      "name": "The NoTell Motel Bed"
+    },
+    {
+      "guid": "56276590",
+      "name": "Roxy's Beach Bar"
+    },
+    {
+      "guid": "9b3340b9",
+      "name": "Auntie Esther's Seeds"
+    },
+    {
+      "guid": "1d772052",
+      "name": "Cacophonator 16R5 Sound Enhancement Booth"
+    },
+    {
+      "guid": "50b9bc6d",
+      "name": "The Kraken of the Midnight Sea"
+    },
+    {
+      "guid": "552a8297",
+      "name": "Spellbound Wand Charger by MagiCo"
+    },
+    {
+      "guid": "68897ff8",
+      "name": "Standard-Plus Brick Oven for Bakers"
+    },
+    {
+      "guid": "f0d9ae7f",
+      "name": "KampRite Instant Campfire"
+    },
+    {
+      "guid": "dec0fdda",
+      "name": "Steve the Happy Scarecrow"
+    },
+    {
+      "guid": "e445b4a6",
+      "name": "Hydrothera Bathtub"
+    },
+    {
+      "guid": "11a92d74",
+      "name": "Magical Mystery Toy Box"
+    },
+    {
+      "guid": "b499ec29",
+      "name": "OCD Systems SimRailRoad Town"
+    },
+    {
+      "guid": "5cdc712f",
+      "name": "Amishim Bookcase"
+    },
+    {
+      "guid": "a01e500d",
+      "name": "Fuzzy Logic Dishwasher"
+    },
+    {
+      "guid": "1fac199d",
+      "name": "Junk Genie Trash Compactor"
+    },
+    {
+      "guid": "497a0c3e",
+      "name": "Modesto Tile Fireplace"
+    }
+  ],
+  "removedObjectsStillAbsent": [
+    "34fe4e17",
+    "17fee456",
+    "33a951ec",
+    "331f2000",
+    "3c6b497b"
+  ],
+  "storageKey": "sims-pomodoro-mockup:v3",
+  "caseyIntegration": false
+}

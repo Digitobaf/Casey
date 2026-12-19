@@ -1,0 +1,17 @@
+/* Lara: isolated sprite and radial menu. No existing Casey styles are changed. */
+#caseyLara{position:absolute;inset:0;z-index:99000;pointer-events:none;overflow:visible;isolation:isolate}
+#caseyLara[hidden],#caseyLaraMenu[hidden],#caseyLaraTask[hidden]{display:none!important}
+#caseyLara .lara-sprite{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;pointer-events:none}
+#caseyLara canvas{display:block;pointer-events:none;image-rendering:auto}
+#caseyLara .lara-hit{position:absolute;inset:0;margin:0;padding:0;border:0;background:transparent;pointer-events:auto;cursor:grab;touch-action:none;outline:0}
+#caseyLara .lara-hit:focus-visible{filter:drop-shadow(0 0 3px #baf9ed)}
+#caseyLara[data-dragging=true] .lara-hit{cursor:grabbing}
+#caseyLaraMenu{position:absolute;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle,#102c32e8 0 24%,#11262cd9 25% 68%,#081b2200 70%);filter:drop-shadow(0 3px 6px #0008);pointer-events:none;font:12px Tahoma,Arial,sans-serif;color:#f7edcb}
+#caseyLaraMenu button{position:absolute;width:86px;min-height:43px;padding:5px;border:1px solid #b5a37c;border-radius:14px;background:linear-gradient(#345457,#182f36);color:#fff5d6;box-shadow:inset 0 1px #b8d7d54d;cursor:pointer;pointer-events:auto;font:inherit;line-height:1.15;text-align:center}
+#caseyLaraMenu button:hover,#caseyLaraMenu button:focus-visible{background:#567474;outline:2px solid #f1dca4;outline-offset:2px}
+#caseyLaraMenu .lara-menu-center{left:112px;top:132px;min-height:45px;background:#182a30}
+#caseyLaraIcon{border:0;background:none;font:inherit;cursor:default}
+#caseyLaraIcon canvas{display:block;width:32px;height:32px;margin:auto;pointer-events:none}
+#caseyLaraTask canvas{width:18px;height:18px;vertical-align:middle;pointer-events:none}
+#caseyLara .lara-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){#caseyLara .lara-sprite{will-change:auto}}

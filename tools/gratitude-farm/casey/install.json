@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "assets/apps/gratitude-farm-host.js",
+      "bytes": 5250,
+      "sha256": "798a43f83fddcaabd68d53d4006962611885b150f698ab7660c5ebf2a9b1359b",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "assets/apps/gratitude-farm-host.css",
+      "bytes": 1204,
+      "sha256": "9d3d94e22e2242bc6354c07e623b41fc77d493d790f7010169a857a3b8b2aadf",
+      "mime": "text/css"
+    },
+    {
+      "path": "assets/apps/gratitude-farm/farm.js",
+      "bytes": 119986,
+      "sha256": "253b627caca6d3591e0fe71644a27b0b08dc019277a10e2d80bee6b7fafb3632",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "assets/apps/gratitude-farm/data.json",
+      "bytes": 62439,
+      "sha256": "3373d09091f99e946af4a155eb923c6f2fa04e7d55a5e044b7bdbf88dab34358",
+      "mime": "application/json"
+    },
+    {
+      "path": "assets/apps/gratitude-farm/farm.css",
+      "bytes": 1421,
+      "sha256": "63b8325ba0d940fd906a23101d6ed905a03895fe27895b7125e3073028392d66",
+      "mime": "text/css"
+    },
+    {
+      "path": "assets/apps/gratitude-farm/Gratitude-Farm.html",
+      "bytes": 1378,
+      "sha256": "d666d27d27ed1ac6c85e227874bc051ab9342c3aaced28dda9d2fb7baa811702",
+      "mime": "text/html"
+    },
+    {
+      "path": "assets/apps/gratitude-farm/icon.json",
+      "bytes": 916,
+      "sha256": "ee0745b3ee0bf01a0dfe2c23300748cd46abb24b507a71935978097424c0829e",
+      "mime": "application/json"
+    }
+  ],
+  "media": [
+    {
+      "path": "assets/gratitude-farm/images/0d5129131b4c45e6aa8a530c.png",
+      "sha256": "0d5129131b4c45e6aa8a530c88266d5ab6adfde977be4a73adf5d725f397d76a",
+      "bytes": 1550,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/5f99f8559aaf4a73bafa8f67.png",
+      "sha256": "5f99f8559aaf4a73bafa8f67ad65859c710891e42ba90de48953805e63fe9f66",
+      "bytes": 1596,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/08ffa2a5548028d35777d355.png",
+      "sha256": "08ffa2a5548028d35777d3556a0555fde033ba1e13c23f52db43629e0f197400",
+      "bytes": 1717,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_00.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/49d66f3ed69ed60419a208b5.png",
+      "sha256": "49d66f3ed69ed60419a208b519e62f10f3f6224276bac6e44ac743166c832e87",
+      "bytes": 1718,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/cac0bd7b918b36b21e664507.png",
+      "sha256": "cac0bd7b918b36b21e6645071469f5c44de72d5a98713e95eef7f95b72a45fdc",
+      "bytes": 1669,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/6501452540ec36eebc8790a1.png",
+      "sha256": "6501452540ec36eebc8790a16c0fa4bf02cfe88626176e6cbd0477c1b0989701",
+      "bytes": 1514,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/72702e8f34eb2923e1c290c3.png",
+      "sha256": "72702e8f34eb2923e1c290c3a8060a90109cf76e511414a6353a4f6f0bdc6464",
+      "bytes": 1493,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/3ee24688c1aa41044c21d9df.png",
+      "sha256": "3ee24688c1aa41044c21d9df33008bfeff792b449cc2760c485424d6d556319b",
+      "bytes": 1552,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/e04fa8c3934eeff745f2e1a3.png",
+      "sha256": "e04fa8c3934eeff745f2e1a32e389e80cc417263d3966007ca30f7d98dcc4129",
+      "bytes": 1626,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/fb940e06d2985876c837b922.png",
+      "sha256": "fb940e06d2985876c837b922bc7785addc3a6568849e3f240640f3ccde4621f9",
+      "bytes": 1652,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/794e8940a0a4f340845b0fa0.png",
+      "sha256": "794e8940a0a4f340845b0fa02982fb0987a4efc4cd03e90cd5e308bf65c87f0f",
+      "bytes": 1706,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/5abadd700424cc5ef656781c.png",
+      "sha256": "5abadd700424cc5ef656781c0d6544b0083fa2e72bc86d32e6d772726e0c1b57",
+      "bytes": 1385,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/c70d4bea87d6b56cf5cafd42.png",
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "bytes": 1659,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/dca01d724420bdc2048df759.png",
+      "sha256": "dca01d724420bdc2048df759a6635e1094d961ec27414266a10c30d5939d37c3",
+      "bytes": 1771,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/ce4737c31a37304967c97fb8.png",
+      "sha256": "ce4737c31a37304967c97fb86ba4d928b8977759bb74a06ced6dc5dee605f6cd",
+      "bytes": 1904,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/b623cea59646189efe123722.png",
+      "sha256": "b623cea59646189efe123722de77a82a868f9ddd05fc1078a3e2aa4e124df7a8",
+      "bytes": 1175,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_04.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/be2fe145190b12a2bcbb6253.png",
+      "sha256": "be2fe145190b12a2bcbb62536d27ffd63206015b1b5b3d1175ab5b4d13adde1d",
+      "bytes": 476,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_15.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/14ab88c34b9efa89fc9c8618.png",
+      "sha256": "14ab88c34b9efa89fc9c8618ca53d59539d3a87e4769c282760142fb6a82c002",
+      "bytes": 491,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/d9953e2a94341acf5ca6edef.png",
+      "sha256": "d9953e2a94341acf5ca6edef81112bf6d6874fa86cd7402b275cccbbfb860b6d",
+      "bytes": 165,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/ea1383311a4283f69d6ab8fb.png",
+      "sha256": "ea1383311a4283f69d6ab8fbb6012ba53a1fcc792e3a517589be1c2606ddfe82",
+      "bytes": 161291,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/e36300efa55e6926a344b7df.png",
+      "sha256": "e36300efa55e6926a344b7dfb6a50e2086dbe4995290491e53734c551bce560c",
+      "bytes": 2097701,
+      "mime": "image/png",
+      "preload": false
+    },
+    {
+      "path": "assets/gratitude-farm/images/d9faed469b3aa5a95780f1a3.png",
+      "sha256": "d9faed469b3aa5a95780f1a38a4aee1a4f2215faa2a91af918e990708e72cc5f",
+      "bytes": 2037,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_17.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/5bef00a24a0ac6b6e329f90e.png",
+      "sha256": "5bef00a24a0ac6b6e329f90e4ef9e8240f25e49c414ddfedb9deeed7d199cd50",
+      "bytes": 1920,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_02.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/8a7a0eadc5bcbb520f47acb7.png",
+      "sha256": "8a7a0eadc5bcbb520f47acb70e4352deba4deaf5832f1abf8c6f2c264ace9d32",
+      "bytes": 2043,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_05.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/3e279f3dfc317b7363d97862.png",
+      "sha256": "3e279f3dfc317b7363d97862b3d545b7b164def09a57793ebefbe710fce2b95f",
+      "bytes": 2050,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_06.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/f21ff505344905dc336e2714.png",
+      "sha256": "f21ff505344905dc336e2714406b88943cbdb05dc54a1e8ce8f028a748408d08",
+      "bytes": 2043,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_07.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/304dcebd8e390fd86045f77f.png",
+      "sha256": "304dcebd8e390fd86045f77ff90b6e0643082f043aedd6daad4bef9999b554c9",
+      "bytes": 2060,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_08.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/744e382802d76728ee54a6f3.png",
+      "sha256": "744e382802d76728ee54a6f3421534736e5c0cc22e064b32c17b9a6368688dab",
+      "bytes": 2030,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_16.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6a4d2ac37278ebb8ab8bf67e.png",
+      "sha256": "6a4d2ac37278ebb8ab8bf67e959b908c189a377cfd14fbeb5603fb93aa33710c",
+      "bytes": 2049,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_18.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/c4eb52b4c7a876190c0560d8.png",
+      "sha256": "c4eb52b4c7a876190c0560d8a5845a9d79a4786514c3bfea08c5f1f540901851",
+      "bytes": 1199,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_06.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/ffe691c1abada4e6d15e27e2.png",
+      "sha256": "ffe691c1abada4e6d15e27e21a71dacc19fa393a28e6658e6a02f54aa14ef1aa",
+      "bytes": 1060,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_08.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6e63c84eced73b98db4fa300.png",
+      "sha256": "6e63c84eced73b98db4fa3008575631a1ac95e2c340dd4e94562983eda0a0571",
+      "bytes": 1147,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_01.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/f0240643078db8afed47bad9.png",
+      "sha256": "f0240643078db8afed47bad9dbdc5d3898d0392c055a09e121bfdb16fd72e238",
+      "bytes": 1320,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_13.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/97bf5c98eeded5fc65522356.png",
+      "sha256": "97bf5c98eeded5fc655223563868cc91b0a89e8f6f7eb64f89cdd3d9a82c288d",
+      "bytes": 1245,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_07.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/7b6075143ec04d3378d7d1af.png",
+      "sha256": "7b6075143ec04d3378d7d1af8b7b8055eb3f44532e775777f199d591fde05acc",
+      "bytes": 733,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_12.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/973a83d4c9186ceb8d666d7f.png",
+      "sha256": "973a83d4c9186ceb8d666d7fef07777acc3e6d9d9fc2b0dfcedf58154b4f2fce",
+      "bytes": 705,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_07.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/7083859ac99abe001d80c7dc.png",
+      "sha256": "7083859ac99abe001d80c7dc0f14da4fc655c6cd2032767f91b2e658bd415c18",
+      "bytes": 526,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_02.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/c86cdfbb561ca2740341af1a.png",
+      "sha256": "c86cdfbb561ca2740341af1ac1fde4119aa434d6d7bbc37c8fc1cfd90d3269ee",
+      "bytes": 513,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_03.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/1c38946ea61cf83687c69348.png",
+      "sha256": "1c38946ea61cf83687c69348e3f2436d93e48c0ea48a8857fcd525866c3a5b43",
+      "bytes": 556,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_04.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/a117df1e81d284d7804cc021.png",
+      "sha256": "a117df1e81d284d7804cc0211c0f98b6eaf803cf716434ccc711db6d458444c3",
+      "bytes": 484,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_05.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/d6a7e34ce3a616fc941819d9.png",
+      "sha256": "d6a7e34ce3a616fc941819d9e2327a4805f7d0cbffe938629ad329dbbffbf8a0",
+      "bytes": 507,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_16.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/ca1550858a88ba25b95bec4f.png",
+      "sha256": "ca1550858a88ba25b95bec4ffd7bee13bcdb7711167b2c68be254d8223ac06de",
+      "bytes": 534,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/chicken/chicken_18.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/23f50b73fc6f89d21d993266.png",
+      "sha256": "23f50b73fc6f89d21d99326677e0533d9c1bc4546187bb0c1b857fdc75586759",
+      "bytes": 2012,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_05.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/cac5bc8c2c429e13a9def5e8.png",
+      "sha256": "cac5bc8c2c429e13a9def5e8d123fca77cc53407f92d17c0740ba33936a1bc93",
+      "bytes": 1810,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_06.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/cd0dff695120a6c5f1584211.png",
+      "sha256": "cd0dff695120a6c5f15842113a4a65a4ddd6e3410fffa83a7493fd9b8dfabac0",
+      "bytes": 115399,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/hotspring/hotspring_cleanplate_320_EDITED.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6f85301b75780871d0400737.png",
+      "sha256": "6f85301b75780871d04007373390af8b8273ce03f86bfb08497267db10f992e7",
+      "bytes": 1414,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/farmer_actions/farmer_bath/farmer_bath_hotspring_01.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/dc8e865b7e9827075234a725.png",
+      "sha256": "dc8e865b7e9827075234a7255ce160698062c3431032c21304e2466c337b9b4c",
+      "bytes": 1460,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/farmer_actions/farmer_bath/farmer_bath_hotspring_02.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/7699a045ee0ed7d66e098a07.png",
+      "sha256": "7699a045ee0ed7d66e098a07949a6aaf49506f130c50a6c948f5c7a7b9d46f0a",
+      "bytes": 1618,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/farmer_actions/farmer_bath/farmer_bath_hotspring_05.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/5d3d780d82a0f4035d8b7b66.png",
+      "sha256": "5d3d780d82a0f4035d8b7b66b82f10444ac99b82480b29abe095518f6d670963",
+      "bytes": 1518,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/farmer_actions/farmer_bath/farmer_bath_hotspring_06.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/ab0c9010e830902114724d4f.png",
+      "sha256": "ab0c9010e830902114724d4f151f28aa8181b15dd6a82e6b87ebac23c52eddb4",
+      "bytes": 1456,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/farmer_actions/farmer_bath/farmer_bath_hotspring_07.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/88c281e4700a8f6e121cf189.png",
+      "sha256": "88c281e4700a8f6e121cf189369d3055c43b40143e8596e6af612ed739485070",
+      "bytes": 112492,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/ui/refs_video_320/from_other_worker/diary_menu_t1952.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/d81eaf41c1aafa0ab6c701ec.png",
+      "sha256": "d81eaf41c1aafa0ab6c701ece4b712796625d70c454f48439fd762e7a51bb93c",
+      "bytes": 30114,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/ui/ui_atlas_pages/ui_icons_page_clut_619F2F7B.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/c16319dbabc9e06ae75bdfcd.png",
+      "sha256": "c16319dbabc9e06ae75bdfcd72a3e8e22208751c0c058f2d1f7845398d34b183",
+      "bytes": 1914,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_09.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/372b510dfd37584d972c8932.png",
+      "sha256": "372b510dfd37584d972c8932112e6d5619af1840cdc735d301f152da2409e05c",
+      "bytes": 1893,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/cow/cow_10.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/12a1b22b5ac0b36e2521e4fc.png",
+      "sha256": "12a1b22b5ac0b36e2521e4fc4a7f582d776da54304c25a3eae32d272d3158f2b",
+      "bytes": 1169,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/animals/sheep/sheep_05.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/26b61128bcfa98d454d29c32.png",
+      "sha256": "26b61128bcfa98d454d29c32d156144ab4c8b2260184900ee6c19ec69b3a9321",
+      "bytes": 1824,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_01.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/cc0e5fbdba41030a3feba91a.png",
+      "sha256": "cc0e5fbdba41030a3feba91a74e99a3b7a2c32058a9ec1526848ec69c67fc42c",
+      "bytes": 1868,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_02.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/1dcd332e70e65847f02b3511.png",
+      "sha256": "1dcd332e70e65847f02b3511b472b62694962f62865932eb4566e96bb1ec4783",
+      "bytes": 1871,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_03.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/33db0804116d0dd982bbcf15.png",
+      "sha256": "33db0804116d0dd982bbcf153eaaae541cd903e44973650a719697da998abb0c",
+      "bytes": 1973,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_001-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/31e152bac459092148d93931.png",
+      "sha256": "31e152bac459092148d939314e45f0d6b92864a99c390e126c3def34651cdbdb",
+      "bytes": 2001,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_003-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6c30210f9b1240731e19c4cf.png",
+      "sha256": "6c30210f9b1240731e19c4cf8cdc75eb55af84a1659374cc0b2e713fffba2df4",
+      "bytes": 2021,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_004-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/b03cb83f2234574e28f16916.png",
+      "sha256": "b03cb83f2234574e28f16916e26711a4a3588c99ad817cade4e602ea8cb50204",
+      "bytes": 1962,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_005-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/23f6e45e64198bef8069c1f8.png",
+      "sha256": "23f6e45e64198bef8069c1f8c8c4b74c695dbbaca88020621f7bab7abca3b455",
+      "bytes": 1933,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_006-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/afb1462ddbbed9f8065c3e00.png",
+      "sha256": "afb1462ddbbed9f8065c3e00b319f8b8d458c0c9400b5b06ea5c19ebc52a787c",
+      "bytes": 2120,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_002-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/cb2a3ecbb2d83c89b35a2427.png",
+      "sha256": "cb2a3ecbb2d83c89b35a2427e3a0cbde01ffbb2a3eff3f53dab26bf4cefebfb0",
+      "bytes": 2125,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_007-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/38b2b07b3f633d3aa8a25843.png",
+      "sha256": "38b2b07b3f633d3aa8a258438f8f777eeff86b0172f372a5d7facad6491e82ad",
+      "bytes": 2082,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_008-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/fbeecfc2a0daa7da5cc35c68.png",
+      "sha256": "fbeecfc2a0daa7da5cc35c68af3c0b78daa080bf24ec8a5e3b886d57c83488fa",
+      "bytes": 2119,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_009-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/30e2bfcc514619042ceb863a.png",
+      "sha256": "30e2bfcc514619042ceb863a06c7d93b18985e6e2db48480fee940329c5a13e5",
+      "bytes": 2099,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_010-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/e2611f07b4882dc2fbc0579c.png",
+      "sha256": "e2611f07b4882dc2fbc0579cf84698cce085208042c61a2dd0884992f6b61139",
+      "bytes": 1190,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_032-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/96c6efd5cb0673982bb512d6.png",
+      "sha256": "96c6efd5cb0673982bb512d6a5740be6f83d7fcbd0891b6b75f4af9dbe0f6b06",
+      "bytes": 1152,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_033-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/4b85a01565ff7b82705d54af.png",
+      "sha256": "4b85a01565ff7b82705d54af2a6f01b15a80e7a7c445746730af083761a03f24",
+      "bytes": 1158,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_034-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/5ecf4a1e303f6c0230d05fd1.png",
+      "sha256": "5ecf4a1e303f6c0230d05fd1d83474a22e64c4fda40ab20039739d197b550ec1",
+      "bytes": 1153,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_035-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/7852a2ef056a6576b846de95.png",
+      "sha256": "7852a2ef056a6576b846de9594f41db8fb395d9acdba5e0ac3ad8503fdd745d1",
+      "bytes": 1131,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_036-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/beb34d221a48082fe2b6f1d6.png",
+      "sha256": "beb34d221a48082fe2b6f1d6096098cfb57990279d718453118cc4aa3208d663",
+      "bytes": 1105,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_037-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/1bf2f149a64b7cf7019d41f3.png",
+      "sha256": "1bf2f149a64b7cf7019d41f3bb6be0c1cfe03f76e754a8af3e302eb86ec68157",
+      "bytes": 1210,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_047-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6813a584196ac8a27516c5ef.png",
+      "sha256": "6813a584196ac8a27516c5ef5babd16ed8ebd830a139b856bb2cacdbdeb3fb55",
+      "bytes": 1208,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_048-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/e8136f4ff06c7a9cad098d9a.png",
+      "sha256": "e8136f4ff06c7a9cad098d9a54f148cf7ebc33da2729067758070170d49983e7",
+      "bytes": 1198,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_049-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/8a46a56c86573217fd53b717.png",
+      "sha256": "8a46a56c86573217fd53b717c86ac5abbfea243c136b2dc8216325e213e037cd",
+      "bytes": 1205,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_050-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/598d0a9f5f92e4e0dc1d6372.png",
+      "sha256": "598d0a9f5f92e4e0dc1d6372224759b98ad8ecef55be26f0c8fa467570eb91c5",
+      "bytes": 1190,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_051-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/bdd0a3754b00d67695b80853.png",
+      "sha256": "bdd0a3754b00d67695b808535a41b764ea0330b727bd4702fdf64cda2eb874ff",
+      "bytes": 1214,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/cows_sheep/0266/0266_052-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6d0ac8bc1381f0cf507219d2.png",
+      "sha256": "6d0ac8bc1381f0cf507219d2acf952574d4f8a455bfcde705e05a3fc8bbc3606",
+      "bytes": 571,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_001-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/f77476fe1edfa3bedbcb6ace.png",
+      "sha256": "f77476fe1edfa3bedbcb6ace53c4a5ee978544c0b6fdd77597f2ad83599b88d0",
+      "bytes": 505,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_002-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/321407fecd96197d9097f71e.png",
+      "sha256": "321407fecd96197d9097f71e3b56a8e955d30bf25429b4de9de55e2da1829f89",
+      "bytes": 670,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_003-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/d61f28cac1c880f6b5597ae0.png",
+      "sha256": "d61f28cac1c880f6b5597ae0cd9dab3ae9cae3146c123dda4c7957edd36a951b",
+      "bytes": 632,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_004-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/676937128ce03e8a8366322e.png",
+      "sha256": "676937128ce03e8a8366322e48ccf6fdeca89850f932573ad852d2f1bad5225c",
+      "bytes": 587,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_005-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/fcb373999263c0a30654e98a.png",
+      "sha256": "fcb373999263c0a30654e98acecd64c32fe486b08bee42f08f995c28ad3dd7e1",
+      "bytes": 544,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_006-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/3a22bd3313a93685b1b02108.png",
+      "sha256": "3a22bd3313a93685b1b021088c3e423f4106a10d45935a910cd30e704db38d40",
+      "bytes": 521,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_007-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/89f6ac2ac0b6bbc6400f2fdd.png",
+      "sha256": "89f6ac2ac0b6bbc6400f2fddd499c6ae5a68056df1a388e434024b6ac4c08366",
+      "bytes": 479,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_008-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/00d65a9924207a968ee4f902.png",
+      "sha256": "00d65a9924207a968ee4f9022e4674aea55b695db0b911e33a03d5b4598b6078",
+      "bytes": 544,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_015-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/aad2cd9518f75f7d2cb42d9e.png",
+      "sha256": "aad2cd9518f75f7d2cb42d9e72e15af47b9c8689f0ecd8f57e6e2ce6c517914e",
+      "bytes": 551,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_016-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/a8f984a4562db15faa4d858a.png",
+      "sha256": "a8f984a4562db15faa4d858af52062f10b5d59c272aad522daba7bc20c33399e",
+      "bytes": 543,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_017-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/8f1945f26fd692c875dbced1.png",
+      "sha256": "8f1945f26fd692c875dbced1abda02e7f3e6b6948882e37dc9fac62eba7f4377",
+      "bytes": 515,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_018-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/d28a66baa039203837755813.png",
+      "sha256": "d28a66baa039203837755813610f79ead7aef4d9c8346049e9a4cae2351abb7d",
+      "bytes": 501,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_019-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/48e97bfc10f21a9b0208eab2.png",
+      "sha256": "48e97bfc10f21a9b0208eab2d4b76794358be2278422af0718bf7057a81f4d27",
+      "bytes": 522,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/hens/0264/0264_020-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/52eeaee8f246459eeabd3996.png",
+      "sha256": "52eeaee8f246459eeabd3996980b4aa6dee12547f6ee3c2e32d4b409ac2aeb2e",
+      "bytes": 850,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_001-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/4358c6fe4aa2710b900bdd39.png",
+      "sha256": "4358c6fe4aa2710b900bdd397f44f2d3a8b10d4d70c12390d6e7f2dfe337a734",
+      "bytes": 824,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_003-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/f88d3b3095b59d7ba6fd177c.png",
+      "sha256": "f88d3b3095b59d7ba6fd177cf28498ebe34c13b9ee6a047fc43f4354fba3096c",
+      "bytes": 814,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_004-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/133cd2b6fb348d2564344e30.png",
+      "sha256": "133cd2b6fb348d2564344e30bd9bf591b436e13c3da5a243a28d7b259c6ff09e",
+      "bytes": 792,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_005-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/7f4bc979e488484988127b7e.png",
+      "sha256": "7f4bc979e488484988127b7eec6ab0c81c5e7ed224cb2304c21c07a74aa9fb5b",
+      "bytes": 797,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_006-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/17f81b795b57956c0085bd4a.png",
+      "sha256": "17f81b795b57956c0085bd4a4dc6bd5c5e5b7563f4b7527162be2eaa813429c3",
+      "bytes": 793,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_007-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/2ccc3fbefa538e24e89d4ab5.png",
+      "sha256": "2ccc3fbefa538e24e89d4ab577a043aa6b1ed872a160f3b7269638b509d36455",
+      "bytes": 820,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_008-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/dc66c243ebfa0c20b4a6115e.png",
+      "sha256": "dc66c243ebfa0c20b4a6115e3af081c13bbd9b0e173ce4752572d7e39705bcce",
+      "bytes": 819,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_009-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/999731ef93c0a233a1bcb452.png",
+      "sha256": "999731ef93c0a233a1bcb452c18540f6b89a8864ea6221d3ad3958ba32be9efc",
+      "bytes": 807,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_065-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/d07e0a1db00afe62b101981a.png",
+      "sha256": "d07e0a1db00afe62b101981ac119c8a933d797d129c1bb692454d7c6a379e2a8",
+      "bytes": 868,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_066-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/54385ebf12493194addf1d24.png",
+      "sha256": "54385ebf12493194addf1d2475543751c4cbe0efbb495f3c211fbdef06c20294",
+      "bytes": 867,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_067-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/52093c4233097235e4f8d99f.png",
+      "sha256": "52093c4233097235e4f8d99f4dfa7b1762d4296768d7b3510bba1c1450d8f02c",
+      "bytes": 792,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_081-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/fb4582797f95abe3a04ce9a5.png",
+      "sha256": "fb4582797f95abe3a04ce9a568304b6ffbdd43dc8f5ec01139e47611fd3c7ea7",
+      "bytes": 774,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_082-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/6bb75afa724f01d089da44e1.png",
+      "sha256": "6bb75afa724f01d089da44e1e0c03227a2ba7c4ce0c58b0cae7ac5edfed7b5c4",
+      "bytes": 772,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_085-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/35c3216537dc7f73deeb527e.png",
+      "sha256": "35c3216537dc7f73deeb527e6eb296876e768ced412df5b07cb04c4b21069cd6",
+      "bytes": 795,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_086-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/41495ad03365208e67b292f9.png",
+      "sha256": "41495ad03365208e67b292f93b6ecaf056bead7c5b77809bce64643949ddcad7",
+      "bytes": 797,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_087-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/b9cebb7560c329559d274fad.png",
+      "sha256": "b9cebb7560c329559d274fadfb4daf90dc383294cd80720dbdd5b48b73f15e55",
+      "bytes": 911,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_091-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/2b581a1b5e3a0d000e0c90f4.png",
+      "sha256": "2b581a1b5e3a0d000e0c90f43fec4c60770c514c2491a233a276e1b8dd31ebf4",
+      "bytes": 907,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_092-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/df0ef63e8335ab03e7badc19.png",
+      "sha256": "df0ef63e8335ab03e7badc196bea172ad2b065286250fb876fa7a16d6134d4ee",
+      "bytes": 922,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_093-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/1b31b019ef17ffc609e8ecbe.png",
+      "sha256": "1b31b019ef17ffc609e8ecbe2150f52ad6ffad934a2682ff25fca0002aaa7a30",
+      "bytes": 941,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_094-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/a16e1e75290c32d9d459e842.png",
+      "sha256": "a16e1e75290c32d9d459e842fef420a1c1628a354705310a39279ee4bf805d28",
+      "bytes": 888,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_095-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/af7c6901a45dc8118a9e6209.png",
+      "sha256": "af7c6901a45dc8118a9e6209e35bf06678f53d3a14facb0fc7182ce9aa8ce8ac",
+      "bytes": 853,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_096-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/820d48f44bb5be84ce2e0b20.png",
+      "sha256": "820d48f44bb5be84ce2e0b20178ab69efeec85dd1e55032c012632a89b242f9e",
+      "bytes": 858,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_097-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/0f78bfaa1bb6173713e224dc.png",
+      "sha256": "0f78bfaa1bb6173713e224dc423b15388a2d1dd3a9cda6ebc62d81b95c45288f",
+      "bytes": 906,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_098-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/65e85755bd6ce58f76ec0e2a.png",
+      "sha256": "65e85755bd6ce58f76ec0e2a4edcb058d00e8bae0e13bbf51de4e93a3e739ba6",
+      "bytes": 823,
+      "mime": "image/png",
+      "preload": false,
+      "zipEntry": "gratitude_farm_pack/pete_dog_animals/dog/0262/0262_002-(4bp).png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/33e3898095c6c0fc85ddb26c.png",
+      "sha256": "33e3898095c6c0fc85ddb26c3450a0e77011b57f9e7a1b60380969fa7ab2f4bb",
+      "bytes": 2480286,
+      "mime": "image/png",
+      "preload": false,
+      "bundled": "tools/gratitude-farm/day-sequence/art/hotspring-night-33e3898095c6c0fc85ddb26c.png"
+    },
+    {
+      "path": "assets/gratitude-farm/images/2c69cc9afbba7898a1fa3ef9.png",
+      "sha256": "2c69cc9afbba7898a1fa3ef96187069729c0ab5477d71ffe05b0f32a235694f5",
+      "bytes": 561663,
+      "mime": "image/png",
+      "preload": false,
+      "bundled": "tools/gratitude-farm/day-sequence/art/heart-red-2c69cc9afbba7898a1fa3ef9.png"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/cd61a67ed0ef1e10186f387f.ogg",
+      "sha256": "cd61a67ed0ef1e10186f387f3990e5604129c865e80b24073c706a06bcb16db0",
+      "bytes": 31545,
+      "mime": "audio/ogg",
+      "preload": true
+    },
+    {
+      "path": "assets/gratitude-farm/audio/42ed72594c3d9b4511a7a4a2.ogg",
+      "sha256": "42ed72594c3d9b4511a7a4a2a785ef0efe0cb02caeb4247e3de0fb612ba34736",
+      "bytes": 17654,
+      "mime": "audio/ogg",
+      "preload": true
+    },
+    {
+      "path": "assets/gratitude-farm/audio/0584f4e816f645d4f3a18ea1.ogg",
+      "sha256": "0584f4e816f645d4f3a18ea19b8b2cef217c89159276cc57c5890466d7d9b155",
+      "bytes": 9189,
+      "mime": "audio/ogg",
+      "preload": true
+    },
+    {
+      "path": "assets/gratitude-farm/audio/0d7b6470f55a785603da6261.ogg",
+      "sha256": "0d7b6470f55a785603da626166c3824b2b8b1b8c11f4e5e76fd7676c7e2d8568",
+      "bytes": 5134,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/hotspring_splash.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/f578a56472667a48df4b8f1c.ogg",
+      "sha256": "f578a56472667a48df4b8f1cbfde1196014671e736b6e8f9342097070b230631",
+      "bytes": 9816,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/water_splash.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/20d9990ca067a32183b785cb.ogg",
+      "sha256": "20d9990ca067a32183b785cbd9aeafb3e907c8ee23d64cf0c8798369149ce62e",
+      "bytes": 5802,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/menu_cursor.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/94e8e10f18b2f8433a7d69c3.ogg",
+      "sha256": "94e8e10f18b2f8433a7d69c3c76e92b2f673470af553307fe4da93cfe15ab843",
+      "bytes": 8531,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/menu_cancel_close.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/7266bc4917330bdcabbc34a1.ogg",
+      "sha256": "7266bc4917330bdcabbc34a142e9c458abb172e1f9ead97fecc460c2fbc85f4e",
+      "bytes": 8264,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/door_open.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/256e106792e4755681b31cec.ogg",
+      "sha256": "256e106792e4755681b31cecd3c4182d16514b23da6bf4b0f13670bbfb6ced01",
+      "bytes": 10157,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/door_close.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/a2573cfb915f769a6da8cdb1.ogg",
+      "sha256": "a2573cfb915f769a6da8cdb1b59bf30dc1a2500c042d48f127f6a9166ad64468",
+      "bytes": 13940,
+      "mime": "audio/ogg",
+      "preload": true,
+      "zipEntry": "gratitude_farm_pack/sfx/named/chicken_cluck.ogg"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/73c766b6f57ad9dfbec2e13f.wav",
+      "sha256": "73c766b6f57ad9dfbec2e13f1f8ea8ec2a9b1e7741503a84e4dd68ac14ecee07",
+      "bytes": 86544,
+      "mime": "audio/wav",
+      "preload": true,
+      "name": "footstep_single.wav"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/fbe14510e8106987c1689752.wav",
+      "sha256": "fbe14510e8106987c16897525de208aefbbde4ed2eb3b56f18b11aa12cc37702",
+      "bytes": 1017744,
+      "mime": "audio/wav",
+      "preload": true,
+      "name": "footsteps_walk_loop.wav"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/fd9915813d150103683b04dd.wav",
+      "sha256": "fd9915813d150103683b04ddcf5d576e4959279fed905cb076b86280f3494f76",
+      "bytes": 1231760,
+      "mime": "audio/wav",
+      "preload": true,
+      "name": "footsteps_run_loop.wav"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/9d2faaba0f7a6637ac0020b4.wav",
+      "sha256": "9d2faaba0f7a6637ac0020b4186a7f520e8d121edb588505b83de96902498c02",
+      "bytes": 153744,
+      "mime": "audio/wav",
+      "preload": true,
+      "name": "jump.wav"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/8b2f765ae022c3e9f69d0fd7.wav",
+      "sha256": "8b2f765ae022c3e9f69d0fd79bbe83d87c0d27263b71916456cdf7907b1869ad",
+      "bytes": 86282,
+      "mime": "audio/wav",
+      "preload": true,
+      "name": "watering_crops.wav"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/d320dd75386d3498503ac1ed.mp3",
+      "sha256": "d320dd75386d3498503ac1eda2074f7d8367edaa58dd12c3e53cf60752635c22",
+      "bytes": 315602,
+      "mime": "audio/mpeg",
+      "preload": true,
+      "name": "loop2.mp3"
+    },
+    {
+      "path": "assets/gratitude-farm/audio/91cef7d56da24b8924a5ec1b.mp3",
+      "sha256": "91cef7d56da24b8924a5ec1ba8c497012069e029587d924d4bb51dcc550679cc",
+      "bytes": 2559123,
+      "mime": "audio/mpeg",
+      "preload": true,
+      "name": "vidssave.com Harvest Moon Back to Nature Spring Theme Song 128KBPS.mp3"
+    },
+    {
+      "path": "assets/gratitude-farm/video/c9d778222266c2a8de38a861.mp4",
+      "sha256": "c9d778222266c2a8de38a861e13f89254a28221dcda7329be6f75c93e160da10",
+      "bytes": 28847485,
+      "mime": "video/mp4",
+      "preload": true,
+      "name": "btn_title_640x480.mp4"
+    },
+    {
+      "path": "assets/gratitude-farm/video/bb3cfab01fe28e4010d43927.mp4",
+      "sha256": "bb3cfab01fe28e4010d43927482592d4e217d71ea6eff2b03aceb8ee2667ef39",
+      "bytes": 23495324,
+      "mime": "video/mp4",
+      "preload": true,
+      "name": "btn_gameplay_ImItpMcTDFo_640x480.mp4"
+    },
+    {
+      "path": "assets/gratitude-farm/video/51eaa72ca9d26a6ce37d9fc8.mp4",
+      "sha256": "51eaa72ca9d26a6ce37d9fc8385b65421928450821d18b72a681cf1f9196fe0b",
+      "bytes": 483489,
+      "mime": "video/mp4",
+      "preload": true,
+      "zipEntry": "assets/boot/ps1_boot.mp4"
+    },
+    {
+      "path": "assets/gratitude-farm/video/9bcc35635e9dbf3f1ed431e5.mp4",
+      "sha256": "9bcc35635e9dbf3f1ed431e51e6b705406b63329261b33086ce867f0b43b5a15",
+      "bytes": 5971023,
+      "mime": "video/mp4",
+      "preload": true,
+      "name": "ImItpMcTDFo_2m28-3m15.mp4"
+    },
+    {
+      "path": "assets/gratitude-farm/video/1a1d44da66b9acca27c77546.mp4",
+      "sha256": "1a1d44da66b9acca27c775468051d7734cbc8ebab6b0d8ebdada59cede6729b4",
+      "bytes": 5734631,
+      "mime": "video/mp4",
+      "preload": true,
+      "name": "btn_feeding_chicken_short.mp4"
+    },
+    {
+      "path": "assets/gratitude-farm/data/c5b8ffbefbf7896340149a8f.bin",
+      "sha256": "c5b8ffbefbf7896340149a8f9f55100ecfe0795029b13831b80fe0513e7aa545",
+      "bytes": 65536,
+      "mime": "application/octet-stream",
+      "preload": true,
+      "htmlField": "fontIndices"
+    }
+  ],
+  "loaderSha256": "46c4314f6039c65ca77945759533014faa6eede7353db10f7075f467548e5e53",
+  "sourceSha256": "8478790970f00fbba4478c9dc85df5fa6b336222a80baaa717fab1d44c73f201"
+}

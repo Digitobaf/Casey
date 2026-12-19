@@ -1,0 +1,32 @@
+{
+  "id": "384c487b",
+  "event": "wall_bubbles_loop",
+  "previousSound": {
+    "loop": true,
+    "clips": [
+      {
+        "file": "assets/audio/1831fdd07c139969a801cbe9.mp3",
+        "durationSec": 16.752,
+        "title": "Bubbles \u2014 freesound_community"
+      }
+    ]
+  },
+  "sound": {
+    "loop": true,
+    "clips": [
+      {
+        "file": "assets/audio/0aa8bae1cf8a231c7f1daab3.wav",
+        "durationSec": 11.5,
+        "title": "Squeak clip loop"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "assets/apps/simpom/assets/audio/0aa8bae1cf8a231c7f1daab3.wav",
+      "sha256": "0aa8bae1cf8a231c7f1daab3c63e9e519a52afd1c2c218f5780953e3b1ada002",
+      "bytes": 1104044,
+      "mime": "audio/wav"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "idleLendingScenePixelsAndGeometryUnchanged": true,
+  "randomDailyThudCount": 3,
+  "thudsActuallyPlayedThroughGameSoundSystem": true,
+  "teaWaitsForFinalClosingAudio": true,
+  "bagCollectsOnceIntoBookStack": true,
+  "suppliedSlipAndMatchingBorrowerDisplayed": true,
+  "wrongFieldsKeepBookCheckedOut": true,
+  "titleThenNameChecksBookInAndRemovesSlipAndBook": true,
+  "stackDraftAndCatalogSurviveReload": true,
+  "escapeAndHotkeyIsolationPreserveLendingDay": true,
+  "newOldEndingLinesAlternateAndTeaTimingPreserved": true,
+  "checkInSignalAndSingleConfirmationCueVerified": true,
+  "realLendingApprovalRecordsActualBorrower": true,
+  "normalMotionAndLargeWindowScalingVerified": true,
+  "pageErrors": []
+}

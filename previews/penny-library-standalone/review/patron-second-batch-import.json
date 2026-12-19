@@ -1,0 +1,888 @@
+{
+  "sourceArchives": [
+    "Next Character Sprites 1.7z",
+    "Next Character Sprites 2.7z"
+  ],
+  "sprites": [
+    {
+      "name": "Adam Nealey",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Adam Nealey.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        124,
+        33,
+        960,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "adam-nealey",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          124,
+          33,
+          960,
+          1448
+        ],
+        "visibleHeight": 0.72,
+        "child": false
+      },
+      "sha256": "ffebe83ede73a1556fdac8179ebb46025ded3e95afa7fbc239369ce7fb2ce2d6"
+    },
+    {
+      "name": "Angus Moorhouse",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Angus Moorhouse.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        87,
+        5,
+        1212,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "angus-moorhouse",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          87,
+          5,
+          1212,
+          1200
+        ],
+        "visibleHeight": 0.75,
+        "child": false
+      },
+      "sha256": "cfef78d00f16a1c59a2c84ab37d4100a0c2da28cf849380cf3453913e09fbe39"
+    },
+    {
+      "name": "Anthony Lampkin",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Anthony Lampkin.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        12,
+        49,
+        1079,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "anthony-lampkin",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          12,
+          49,
+          1079,
+          1448
+        ],
+        "visibleHeight": 0.77,
+        "child": false
+      },
+      "sha256": "80b8613e7ff4cca16ed9874e6a3bdd05d18754dd566843b8bf26b67a9d60989d"
+    },
+    {
+      "name": "Bernard Caldwell",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Bernard Caldwell.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        132,
+        6,
+        1210,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "bernard-caldwell",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          132,
+          6,
+          1210,
+          1200
+        ],
+        "visibleHeight": 0.76,
+        "child": false
+      },
+      "sha256": "20a0a6880e27e54062e287eecec1702a97de002c56c7cc1df44a0d7ee161498b"
+    },
+    {
+      "name": "Celeste Campbell",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Celeste Campbell.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bounds": [
+        97,
+        23,
+        1006,
+        1402
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "celeste-campbell",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          97,
+          23,
+          1006,
+          1402
+        ],
+        "visibleHeight": 0.83,
+        "child": false
+      },
+      "sha256": "8a39dceff2629c4e237b207cec5f79f1498b182544e5319b75227e361440a234"
+    },
+    {
+      "name": "Gabrielle Faber",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Gabrielle Faber.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        219,
+        20,
+        1174,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "gabrielle-faber",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          219,
+          20,
+          1174,
+          1200
+        ],
+        "visibleHeight": 0.7,
+        "child": false
+      },
+      "sha256": "49b88636515a44f2f905c7246f270afc76aee7a5ad83f0b2a5820fd9737947fe"
+    },
+    {
+      "name": "Graham Irving",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Graham Irving.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        2,
+        9,
+        1309,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "graham-irving",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          2,
+          9,
+          1309,
+          1200
+        ],
+        "visibleHeight": 0.69,
+        "child": false
+      },
+      "sha256": "0c8b4afe4c96963c89d762a631df1b9fc6093deae33e3a0fa050f50f73159139"
+    },
+    {
+      "name": "Jane Exton",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Jane Exton.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        105,
+        15,
+        1182,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "jane-exton",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          105,
+          15,
+          1182,
+          1200
+        ],
+        "visibleHeight": 0.54,
+        "child": true
+      },
+      "sha256": "e1a028d2d70b14e7913a72617c40f5f8a7abc1cab74551cee34aa472ea50ed14"
+    },
+    {
+      "name": "Louis Mayhew",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Louis Mayhew.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        17,
+        31,
+        1058,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "louis-mayhew",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          17,
+          31,
+          1058,
+          1448
+        ],
+        "visibleHeight": 0.83,
+        "child": false
+      },
+      "sha256": "e94d3eeca9dfa7cb0c74b132376401bc3d12a7edc39e34122cbc861047372ed9"
+    },
+    {
+      "name": "Madeline Albrecht",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Madeline Albrecht.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        260,
+        6,
+        1083,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "madeline-albrecht",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          260,
+          6,
+          1083,
+          1200
+        ],
+        "visibleHeight": 0.71,
+        "child": false
+      },
+      "sha256": "82f296377517c7bd228662a34fb44696d742afaa7255186f2db8fd52c0a00506"
+    },
+    {
+      "name": "Margaret Digby",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Margaret Digby.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        64,
+        18,
+        1023,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "margaret-digby",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          64,
+          18,
+          1023,
+          1448
+        ],
+        "visibleHeight": 0.74,
+        "child": false
+      },
+      "sha256": "64f1cfb8edfe6fce9829e6801467941e0eab39351333dfcd3fba55124c746ae1"
+    },
+    {
+      "name": "Matteo Russo",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Matteo Russo.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        1,
+        18,
+        1310,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "matteo-russo",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          1,
+          18,
+          1310,
+          1200
+        ],
+        "visibleHeight": 0.7,
+        "child": false
+      },
+      "sha256": "80338dd78b98a709371e330827a36631664fcc73e1229fcfdda95d35571e5f05"
+    },
+    {
+      "name": "Neville Greene",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 1/Neville Greene.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bounds": [
+        138,
+        25,
+        987,
+        1389
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "neville-greene",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          138,
+          25,
+          987,
+          1389
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      },
+      "sha256": "a23ac30e35f28933253d340a04d4ce29d8159ef6f7dc4fd4c9409d712c2c2fd9"
+    },
+    {
+      "name": "Olive Mortimer",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Olive Mortimer.png",
+      "size": [
+        1122,
+        1402
+      ],
+      "bounds": [
+        88,
+        10,
+        996,
+        1402
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "olive-mortimer",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          88,
+          10,
+          996,
+          1402
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      },
+      "sha256": "660b8b57814f88d61c8938718a7e5f27fe56b741bf262d8d3411347a2277d535"
+    },
+    {
+      "name": "Oscar Watkins",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Oscar Watkins.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        202,
+        51,
+        881,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "oscar-watkins",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          202,
+          51,
+          881,
+          1448
+        ],
+        "visibleHeight": 0.59,
+        "child": true
+      },
+      "sha256": "106aa29089c10b3b16d133ab23966624dea77679d14a04ec18f2e276ce0e8d10"
+    },
+    {
+      "name": "Pepper Dodd",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Pepper Dodd.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        116,
+        48,
+        954,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "pepper-dodd",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          116,
+          48,
+          954,
+          1448
+        ],
+        "visibleHeight": 0.75,
+        "child": false
+      },
+      "sha256": "10f1bd87bba03e1126a820698d885d91877ce129af0b2e30ff27038236c983bd"
+    },
+    {
+      "name": "Phoebe Ogilvy",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Phoebe Ogilvy.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        112,
+        121,
+        976,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "phoebe-ogilvy",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          112,
+          121,
+          976,
+          1448
+        ],
+        "visibleHeight": 0.76,
+        "child": false
+      },
+      "sha256": "cfd0113f5dd41cf1640777443febe63f9831e25363a948a5f1b75cd2a3f22e7a"
+    },
+    {
+      "name": "Poppy Vernon",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Poppy Vernon.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        155,
+        14,
+        1117,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "poppy-vernon",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          155,
+          14,
+          1117,
+          1200
+        ],
+        "visibleHeight": 0.67,
+        "child": false
+      },
+      "sha256": "a1c23478f4d044e2dcc560b0e79343a94bd546475aab059176d53760c4b8e002"
+    },
+    {
+      "name": "Sadie Meriweather",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Sadie Meriweather.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        122,
+        12,
+        1155,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "sadie-meriweather",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          122,
+          12,
+          1155,
+          1200
+        ],
+        "visibleHeight": 0.73,
+        "child": false
+      },
+      "sha256": "c2b79ca4339b939b811d7aafc1ea24a2656e405889e792f77f3d73c7991f7a49"
+    },
+    {
+      "name": "Silvina Palacios",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Silvina Palacios.png",
+      "size": [
+        1293,
+        1217
+      ],
+      "bounds": [
+        9,
+        4,
+        1189,
+        1217
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "silvina-palacios",
+      "layout": {
+        "size": [
+          1293,
+          1217
+        ],
+        "bounds": [
+          9,
+          4,
+          1189,
+          1217
+        ],
+        "visibleHeight": 0.77,
+        "child": false
+      },
+      "sha256": "088d07f788a9b1acd2fa8d7bbf74b1a6ee8b0606b2ceed61b3d66c5a4636699e"
+    },
+    {
+      "name": "Sophia Paget",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Sophia Paget.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        177,
+        3,
+        1161,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "sophia-paget",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          177,
+          3,
+          1161,
+          1200
+        ],
+        "visibleHeight": 0.76,
+        "child": false
+      },
+      "sha256": "ee1793adde1327c4e5480e65488a8e29ebbc1fc653e404fffacc8389796848db"
+    },
+    {
+      "name": "Stella Glasco",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Stella Glasco.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        126,
+        1,
+        1181,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "stella-glasco",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          126,
+          1,
+          1181,
+          1200
+        ],
+        "visibleHeight": 0.72,
+        "child": false
+      },
+      "sha256": "c652e4ce486844d192980e3f8f16beba506f8d67819894015ba2e5cc7a36867c"
+    },
+    {
+      "name": "Victoria Herbert",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Victoria Herbert.png",
+      "size": [
+        1087,
+        1447
+      ],
+      "bounds": [
+        56,
+        59,
+        909,
+        1447
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "victoria-herbert",
+      "layout": {
+        "size": [
+          1087,
+          1447
+        ],
+        "bounds": [
+          56,
+          59,
+          909,
+          1447
+        ],
+        "visibleHeight": 0.69,
+        "child": false
+      },
+      "sha256": "c608b5db3f5c0ee6eb311a32bcc5ac9effb3cd4c1625a1c4176978b6914c4878"
+    },
+    {
+      "name": "Vivienne Towry",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Vivienne Towry.png",
+      "size": [
+        1310,
+        1200
+      ],
+      "bounds": [
+        72,
+        11,
+        1234,
+        1200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "vivienne-towry",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          72,
+          11,
+          1234,
+          1200
+        ],
+        "visibleHeight": 0.72,
+        "child": false
+      },
+      "sha256": "36a88f05fb64c4ad103d0af7fbe9d52e9ab7e4bef75e9bc5a7b1f4cc3b3d4820"
+    },
+    {
+      "name": "Walter Chu",
+      "file": "assets/art/patrons-second-batch/Next Character Sprites 2/Walter Chu.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "bounds": [
+        3,
+        34,
+        1084,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "id": "walter-chu",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          3,
+          34,
+          1084,
+          1448
+        ],
+        "visibleHeight": 0.82,
+        "child": false
+      },
+      "sha256": "2a64266ffc6e5d59aaa302a21b6b03613da508d2fb3379e52ee1738a9cd00590"
+    }
+  ],
+  "newPatrons": 25,
+  "totalRoster": 50,
+  "originalArtworkUnchanged": true,
+  "existingRosterOrderAndLayoutsPreserved": true,
+  "boundsAlphaThreshold": 16
+}

@@ -1,0 +1,12 @@
+{
+  "version": "compact-console-v10",
+  "baseInstalledCommit": "788dbca9575ce34050648d64fa3c620a16a13576",
+  "objects": 127,
+  "media": 2647,
+  "newMedia": 1,
+  "storageKey": "sims-pomodoro-mockup:v3",
+  "closedWidth": 300,
+  "buyAndBuild": "attached right strip, mutually exclusive",
+  "plusMinus": "volume",
+  "clock": "green on black"
+}

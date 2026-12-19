@@ -1,0 +1,31 @@
+{
+  "farmTheme": {
+    "sourceSha256": "91cef7d56da24b8924a5ec1ba8c497012069e029587d924d4bb51dcc550679cc",
+    "originalMp3BytesUnchanged": true,
+    "playback": {
+      "duration": 130.05496598639456,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 130.05496598639456,
+      "rate": 1,
+      "detune": 0
+    },
+    "startsOnFarmEntry": true,
+    "singleLoopPerVisit": true,
+    "stopsOnSpringAndTitle": true,
+    "muteAndXpPauseResume": true
+  },
+  "sourceSha256": "d320dd75386d3498503ac1eda2074f7d8367edaa58dd12c3e53cf60752635c22",
+  "originalMp3BytesUnchanged": true,
+  "loop": {
+    "duration": 19.648775510204082,
+    "loopEnd": 19.648775510204082,
+    "maxWrapError": 0,
+    "energyAfterWrap": 1.7181474461043615
+  },
+  "singleLoopOnSceneEntry": true,
+  "muteUnmuteWithoutRestart": true,
+  "xpMinimizeResumeWithoutDuplicate": true,
+  "stopsWhenReturningToFarm": true,
+  "noPageErrors": true
+}

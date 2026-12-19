@@ -1,0 +1,14 @@
+{
+  "allHtmlIncludingProtectedMainByteIdentical": true,
+  "otherProgramsAndPrivateFilesUnchanged": true,
+  "newerLoaderBytesPreserved": true,
+  "allPreviousMediaRecordsPreserved": true,
+  "allPayloadAndLocalFontHashesVerified": true,
+  "corruptArtworkRejectedBeforeWrites": true,
+  "wrongFontRejectedBeforeWrites": true,
+  "failedWritesRolledBack": true,
+  "idempotent": true,
+  "newerBoardCodePreserved": true,
+  "publicKitHasNoFontBinary": true,
+  "windowsZipPickerReviewedButNotExecutedOnLinux": true
+}

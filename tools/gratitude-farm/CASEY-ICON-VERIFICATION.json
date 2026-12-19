@@ -1,0 +1,15 @@
+{
+  "desktopStyleMatchesNativeShortcut": true,
+  "transparentButtonAndUnselectedLabel": true,
+  "nativeCowColorsAndUnclippedAlpha": {
+    "dark": 75,
+    "tan": 156,
+    "opaque": 446,
+    "edge": 0
+  },
+  "nativeSelectionClearsWithoutTextSelection": true,
+  "desktopDragAndPositionPersistence": true,
+  "keyboardAndDoubleClickLaunchSameFrame": true,
+  "scaledDesktopStyleMatches": true,
+  "noPageErrors": true
+}

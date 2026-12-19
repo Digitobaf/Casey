@@ -1,0 +1,17 @@
+{
+  "bellDecodedBeforeFirstClickOnColdLoad": true,
+  "firstAndRepeatedBellStartDelaysMs": [
+    0.4000000059604645,
+    0.10000002384185791,
+    0.09999999403953552
+  ],
+  "noAudioFetchDuringClick": true,
+  "mutingAndUnmutingPreserved": true,
+  "renewalStartsOnRENEWBeforeName": true,
+  "renewalStartDelayMs": 0.5999999940395355,
+  "fullNameCommitsCardWithoutSecondSound": true,
+  "stampSoundAndInkMatchClick": true,
+  "stampStartDelayMs": 2.800000011920929,
+  "stampQuietLeadInSkippedWithoutChangingFile": true,
+  "pageErrors": []
+}

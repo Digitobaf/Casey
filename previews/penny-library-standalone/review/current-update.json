@@ -1,0 +1,44 @@
+{
+  "slipIs40PercentLargerAtTestedSizes": [
+    {
+      "viewport": [
+        1000,
+        1200
+      ],
+      "paperWidth": 378,
+      "scaleFromPrevious": 1.4
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "paperWidth": 245.6875,
+      "scaleFromPrevious": 1.3999
+    },
+    {
+      "viewport": [
+        320,
+        740
+      ],
+      "paperWidth": 201.59375,
+      "scaleFromPrevious": 1.4
+    },
+    {
+      "viewport": [
+        640,
+        360
+      ],
+      "paperWidth": 278.546875,
+      "scaleFromPrevious": 1.4
+    }
+  ],
+  "catalogDateCoverage": {
+    "count": 1001,
+    "withYear": 993
+  },
+  "exampleRestored": "Hangover Square \u2014 1941",
+  "publicationLineAboveAvailability": true,
+  "unsourcedDatesSayNotRecorded": true,
+  "pageErrors": []
+}

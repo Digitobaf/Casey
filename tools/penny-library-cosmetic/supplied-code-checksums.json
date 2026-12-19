@@ -1,0 +1,52 @@
+[
+  {
+    "path": "assets/config.js",
+    "sha256": "4d6e8ccf862b575e47d50c744a3da4c3a67aff74dc86c875578d8cc6419fc4fb",
+    "bytes": 23518
+  },
+  {
+    "path": "assets/data.js",
+    "sha256": "4706bcd16cfd4b61b56791a1d34b690ba870d5209d58435a45ee7bd1ace9f886",
+    "bytes": 12611
+  },
+  {
+    "path": "assets/game.js",
+    "sha256": "94966125e651d079afc5ff78f1cd79d94eaebbe2c4177e025c6c775bafd216dd",
+    "bytes": 53873
+  },
+  {
+    "path": "assets/real-books.js",
+    "sha256": "ac9500a2e79d0d9f801bc9f94fd1e84b6d5a439d3f9e910edf2db33811ae3e4f",
+    "bytes": 95229
+  },
+  {
+    "path": "assets/host/penny-library-host.css",
+    "sha256": "b01f2cc6d702a9ba2bfb8114ae096f9590f4a432d04b5f5ae823a88f66942c29",
+    "bytes": 1943
+  },
+  {
+    "path": "assets/host/penny-library-host.js",
+    "sha256": "15a3c017529885701e3d9e05a661243dddc2976675e2436aae34e2efd143d344",
+    "bytes": 9615
+  },
+  {
+    "path": "assets/window/window.css",
+    "sha256": "b293cd86b8bfd57c4b094848ceec9b70c4e14ede8c9dc16b06b889bc4b937bfc",
+    "bytes": 1768
+  },
+  {
+    "path": "assets/window/window.js",
+    "sha256": "7b0d5756a1d5cc650cbace0e58249ede95c09555174003d0501f61ed673e36e3",
+    "bytes": 4422
+  },
+  {
+    "path": "Penny-Library-Window.html",
+    "sha256": "c6daf13c65bccd51817c1fb224535edc9dc3f4465977ac9751d73e47d8dabb77",
+    "bytes": 1328
+  },
+  {
+    "path": "The-Penny-Library.html",
+    "sha256": "7eb1926101c5989fcde94a8e039bfc5b8eae2c975871a8912d82685e9a240432",
+    "bytes": 36201
+  }
+]

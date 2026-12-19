@@ -1,0 +1,20 @@
+{
+  "clips": 10,
+  "probability": 0.35,
+  "selectedIn10000Draws": 3496,
+  "fullReactionStartsAfterStampSound": true,
+  "randomBrowserSelections": [
+    "AS 1.mp3",
+    "AS 3.mp3",
+    "AS 10.mp3",
+    "AS 9.mp3",
+    "AS 5.mp3",
+    "AS 4.mp3",
+    "AS 7.mp3",
+    "AS 5.mp3"
+  ],
+  "neverRepeatsAcrossReloadsAndNewDays": true,
+  "mutedSkippedAndDeniedLoansDoNotSelect": true,
+  "reloadDuringReactionDoesNotReplayOrDuplicateFee": true,
+  "pageErrors": []
+}

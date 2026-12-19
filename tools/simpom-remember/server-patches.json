@@ -1,0 +1,17 @@
+[
+  {
+    "path": "aim-local/server.mjs",
+    "before": "import { serveAsset } from './asset-server.mjs';",
+    "after": "import { serveAsset } from './asset-server.mjs';\nimport {createSimPomMusic} from './simpom-music.mjs';"
+  },
+  {
+    "path": "aim-local/server.mjs",
+    "before": "const expected=Buffer.from(token);",
+    "after": "const expected=Buffer.from(token);\n const simPomMusic=htmlPath?createSimPomMusic({htmlPath,token}):null;"
+  },
+  {
+    "path": "aim-local/server.mjs",
+    "before": "if(htmlPath&&await serveAsset(req,res,htmlPath))return;",
+    "after": "if(htmlPath&&await serveAsset(req,res,htmlPath))return;\n  if(simPomMusic&&await simPomMusic(req,res))return;"
+  }
+]

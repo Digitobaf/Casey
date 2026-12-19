@@ -1,0 +1,16 @@
+{
+  "liveTrimAndSilverEndHidden": true,
+  "buyConsolePixelIdentical": true,
+  "buildConsolePixelIdentical": true,
+  "modeSwitchAndMinimizeRestore": true,
+  "timerPreferencesPreserved": true,
+  "pageErrors": [],
+  "installerChecks": {
+    "local-edits": true,
+    "crlf-bom": true,
+    "rollback": true,
+    "conflict": true,
+    "standaloneNestedZip": true
+  },
+  "sharedChecksumAndPackageBuild": true
+}

@@ -1,0 +1,14 @@
+{
+  "cratesChangeOnlyBgm": true,
+  "stepsPercent": 10,
+  "clampedAtZeroAndOneHundred": true,
+  "oneMusicSourceWhileAdjusting": true,
+  "scaledWindowAndKeyboardTargets": true,
+  "volumeRestoredAfterReload": true,
+  "dogPickupRemoved": true,
+  "originalPeteWalkingAndIdleSpritesUnchanged": true,
+  "originalCalmDogSpriteHashesUnchanged": true,
+  "heartOnlyDogVisitWithoutCarrying": true,
+  "joysProgressAndTextUnchanged": true,
+  "noPageErrors": true
+}

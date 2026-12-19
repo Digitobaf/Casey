@@ -1,0 +1,14 @@
+{
+  "actualZipInstalled": true,
+  "fiveOriginalUploadedMp3sByteIdentical": true,
+  "existingFiveFinalClipsRetainedInOrder": true,
+  "newAndOriginalLinesAlternate": true,
+  "onlyClosingVariantsArrayReordered": true,
+  "firstAndSecondClosingSoundsAndTeaTimingUntouched": true,
+  "priorMonitorAndCheckedOutUpdateCompatible": true,
+  "resizeDragHtmlAndGameLogicByteIdentical": true,
+  "customVariantsAndManifestMetadataKept": true,
+  "repeatInstallNoDuplicatesOrWrites": true,
+  "bomAndCRLFKept": true,
+  "unknownConfigRefusedAndFailureRolledBack": true
+}

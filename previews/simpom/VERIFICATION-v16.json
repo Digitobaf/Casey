@@ -1,0 +1,84 @@
+{
+  "ui": {
+    "noPageErrors": true,
+    "savedSettingsRetained": true,
+    "volumeDoesNotScaleSprites": true,
+    "arrowsRotate": true,
+    "equalDockHeights": 100,
+    "rightDocksMatchVisibleShellBase": true,
+    "buyHighlightOnlyInBuy": true,
+    "sixteenTilesAndHoverAbove": true,
+    "editableDurationsPersist": true,
+    "musicTogglePersists": true,
+    "liveStartsAndPauseWorks": true,
+    "closedFootprint": {
+      "x": 24,
+      "y": 20,
+      "width": 300,
+      "height": 445
+    }
+  },
+  "pixels": {
+    "nativeSpriteSizes": true,
+    "integerSpriteOrigins": true,
+    "connectorJoinMaxChannelDelta": 6,
+    "matchingNative100pxBands": true,
+    "catalogArrows49pxTallOnBothSides": true,
+    "searchInBuildFiltersCatalog": true,
+    "selectionAndPlaybackAfterFiltering": true,
+    "pageErrors": []
+  },
+  "controls": {
+    "spinnerEditsUpdateTimer": true,
+    "spinnerBoundsRespected": true,
+    "checkboxAndVolumeControlsWork": true,
+    "bothPagingDirectionsWork": true,
+    "settingsPersist": true,
+    "eightSpinnersAfterReload": true,
+    "pageErrors": [],
+    "catalogEscapeAndSettingsCloseWork": true
+  },
+  "music": {
+    "localFolderPlayback": true,
+    "musicPickerInBuildSettings": true,
+    "buildAndBuyBothPlayMusic": true,
+    "parentMusicFolderFiltersBuildBuy": true,
+    "shuffledTracksNoImmediateRepeat": true,
+    "oneActiveBlobUrl": true,
+    "liveModeStopsMusicAndStartsObject": true,
+    "catalogStopsObjectAndResumesMusic": true,
+    "changedPickWaitsForLive": true,
+    "countdownNotResetByModes": true,
+    "muteVolumeVisibilityWork": true,
+    "folderReplacementAndCloseRevokeUrls": true,
+    "noExternalRequests": true,
+    "noMusicInStorageOrIndexedDB": true,
+    "sourceMusicFilesUnchanged": true,
+    "reopenRequiresFolderSelection": true,
+    "timerPreferencesPreserved": true,
+    "desktopWidths": [
+      1000,
+      1240
+    ],
+    "pageErrors": []
+  },
+  "installer": {
+    "newerStylesheetRefused": true,
+    "badMediaRefusedBeforeCodeChanges": true,
+    "backupMatchesPriorCode": true,
+    "repeatIsIdempotent": true,
+    "allInstalledRuntimeHashesMatch": true,
+    "v15UpgradePassed": true,
+    "newerHelperRefused": true
+  },
+  "installedPixels": {
+    "nativeSpriteSizes": true,
+    "integerSpriteOrigins": true,
+    "connectorJoinMaxChannelDelta": 6,
+    "matchingNative100pxBands": true,
+    "catalogArrows49pxTallOnBothSides": true,
+    "searchInBuildFiltersCatalog": true,
+    "selectionAndPlaybackAfterFiltering": true,
+    "pageErrors": []
+  }
+}

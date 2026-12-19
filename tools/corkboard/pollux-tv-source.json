@@ -1,0 +1,12 @@
+{
+  "sourceArchive": "corkboard-current.zip",
+  "files": {
+    "corkboard.js": "a180238ad12760d5f35769b783f371f7fa4f089e49060ee02c0f5cee39383ea0",
+    "corkboard.css": "ab76f704599232dd7bdf8410bab7e54a27043e28a990f29d4ce7b4bdb7a2eeb2",
+    "corkboard.json": "924eb4464d4f5aed1f3dcc6a32fb9fe4f89864c50dbec4050472aa3792f1634a"
+  },
+  "animationCss": "\n/* Duck Hunt dog breathing (TV on the top shelf). The dog+duck are cut into their own overlay, aligned\n   to the board art; it only ever grows upward from the grass line, so the static art underneath is never uncovered. */\n#caseyCorkBoard .cb-items::before{content:'';position:absolute;left:85.6115%;top:16.9096%;width:2.4853%;height:2.5267%;background:url(/assets/corkboard/images/dog-breath-3e248969d2dd.png) 0 0/100% 100% no-repeat;transform-origin:50% 100%;pointer-events:none;will-change:transform;animation:cb-dog-breathe 2.8s ease-in-out infinite}\n@keyframes cb-dog-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,1.08)}}",
+  "animationCssSha256": "0dda7f2ab9299ec90e66c4a8bc6bf5d1a418f204ab2f4491dce487ec08b731ce",
+  "existingSpritePath": "assets/corkboard/images/dog-breath-3e248969d2dd.png",
+  "spriteRetainedOnInstalledPC": true
+}

@@ -1,0 +1,8 @@
+{
+  "zipExtractedIntoNewFolderOnly": true,
+  "launcherWorksFromPathContainingSpaces": true,
+  "bookCardAndRegisterWorkFromExtractedCopy": true,
+  "localHandwritingFontLoads": true,
+  "noBuildOrPackageInstallRequired": true,
+  "caseyFilesUntouched": true
+}

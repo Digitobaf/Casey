@@ -1,0 +1,1010 @@
+[
+  {
+    "source": "sheets/back_hop_back.png",
+    "path": "assets/lara/images/7c0b0d4e40c7c0c559851ba3.png",
+    "sha256": "7c0b0d4e40c7c0c559851ba3885c1ffc3e65ff7feaeb0cd7cea5fe3b5c068241",
+    "bytes": 81504,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/back_hop_front.png",
+    "path": "assets/lara/images/e8529e6ccf5156ebe70bf1d8.png",
+    "sha256": "e8529e6ccf5156ebe70bf1d88061764054bb651ac89ab327fcfd858c2aca36d8",
+    "bytes": 85592,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/back_hop_side.png",
+    "path": "assets/lara/images/fc94be6bc68b32d7f9bd6db0.png",
+    "sha256": "fc94be6bc68b32d7f9bd6db02434e7bb769029917450d8a94324c43b411a1f59",
+    "bytes": 72529,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/backflip_back.png",
+    "path": "assets/lara/images/ad6826d957f63dbc174da78c.png",
+    "sha256": "ad6826d957f63dbc174da78cf7436bed0affbfc42255aec4701a5bf3013509be",
+    "bytes": 182223,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/backflip_front.png",
+    "path": "assets/lara/images/8313a4f714e6376d4fca09a8.png",
+    "sha256": "8313a4f714e6376d4fca09a8b69f8dc0d427410950035180a4c4cbd065e81907",
+    "bytes": 192566,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/backflip_side.png",
+    "path": "assets/lara/images/8c65902277d30bbbfbeebec6.png",
+    "sha256": "8c65902277d30bbbfbeebec6ae9717e1599f6de296624524085981171f209e5b",
+    "bytes": 195906,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_back.png",
+    "path": "assets/lara/images/fed8d7d6465b59ee2677bc9a.png",
+    "sha256": "fed8d7d6465b59ee2677bc9ac4af5af2d132ae38bce8805f50ac6bd3acfbbb37",
+    "bytes": 90508,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_back_back.png",
+    "path": "assets/lara/images/3bf51c310e3f1f186beff3e1.png",
+    "sha256": "3bf51c310e3f1f186beff3e1a5a2799b6052f700f03c56290d976733b1b72a4f",
+    "bytes": 154995,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_back_front.png",
+    "path": "assets/lara/images/5cc0d025ab7ba1693e8182c1.png",
+    "sha256": "5cc0d025ab7ba1693e8182c1db2d9189ee773b0158b5b07bc21d5adc09c3e156",
+    "bytes": 170137,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_back_side.png",
+    "path": "assets/lara/images/a29c00e9cfb892b0a5dd555e.png",
+    "sha256": "a29c00e9cfb892b0a5dd555e38225cd5b9468330a040fdec65a42f540db5f81a",
+    "bytes": 245102,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_forward_back.png",
+    "path": "assets/lara/images/8d3c5373bb7be8ba315070bf.png",
+    "sha256": "8d3c5373bb7be8ba315070bf25c7a2065592e6e8502405b6ffe582728671281b",
+    "bytes": 102663,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_forward_front.png",
+    "path": "assets/lara/images/26e020e3fc6acd45197b993a.png",
+    "sha256": "26e020e3fc6acd45197b993a73e55500873342871f68fd2ec840456b04fb5824",
+    "bytes": 115048,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_forward_side.png",
+    "path": "assets/lara/images/571b5bcd3a56edd4b3c55ef2.png",
+    "sha256": "571b5bcd3a56edd4b3c55ef2db80f38eda6afc9a2c441c63e1e6147d541169a3",
+    "bytes": 169628,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_front.png",
+    "path": "assets/lara/images/335afc43bb402ad6ad2a170b.png",
+    "sha256": "335afc43bb402ad6ad2a170b033ea884bc550035010f6c075b6302beefc9bf22",
+    "bytes": 101968,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_side.png",
+    "path": "assets/lara/images/263ecaae2add991f9d995a5a.png",
+    "sha256": "263ecaae2add991f9d995a5a463f663785375ce6aa521c22d572cfae98bffeca",
+    "bytes": 130548,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_left_back.png",
+    "path": "assets/lara/images/c87f140d39894730fc20692a.png",
+    "sha256": "c87f140d39894730fc20692a81f05d24c86a2bda51bdfad25db0e74e48dfed4b",
+    "bytes": 56931,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_left_front.png",
+    "path": "assets/lara/images/ac4a736519f363e7a3c7ac79.png",
+    "sha256": "ac4a736519f363e7a3c7ac79c75378a7f1e0013ddc42ccb299809a292081cd77",
+    "bytes": 64323,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_left_side.png",
+    "path": "assets/lara/images/4ec19a4ebb03d249ec4233a1.png",
+    "sha256": "4ec19a4ebb03d249ec4233a1fe88bfe55c7eb8e820578b6437b49105d5fbdeaa",
+    "bytes": 74171,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_right_back.png",
+    "path": "assets/lara/images/8e5d1c8f27c4ac8de8ce3348.png",
+    "sha256": "8e5d1c8f27c4ac8de8ce33482aac41eb3ea24eb102b34ee065cf2aa6300e4f4e",
+    "bytes": 55985,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_right_front.png",
+    "path": "assets/lara/images/4f803c8605f907b5e1e67a88.png",
+    "sha256": "4f803c8605f907b5e1e67a884648940782aeb73689896c71b48db823ddc69043",
+    "bytes": 64127,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crawl_turn_right_side.png",
+    "path": "assets/lara/images/b5134613aaa9c6f53ee6721f.png",
+    "sha256": "b5134613aaa9c6f53ee6721ffad8597c3cd8f26e11ca3bdfde1db73494e9abf1",
+    "bytes": 77819,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_back.png",
+    "path": "assets/lara/images/17f91387a68ba7751932f116.png",
+    "sha256": "17f91387a68ba7751932f116945943cd387f371cf316da6ebe8faf7181e7f748",
+    "bytes": 159397,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_front.png",
+    "path": "assets/lara/images/c4fd2ade3f1fd3f601782f63.png",
+    "sha256": "c4fd2ade3f1fd3f601782f630c43294f5be0bb96e0521090443946299372a5b5",
+    "bytes": 178794,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_roll_back.png",
+    "path": "assets/lara/images/52ec786f46b3c8d22cfc8bb0.png",
+    "sha256": "52ec786f46b3c8d22cfc8bb015cc943e586836ed61898686e234fa9757c95659",
+    "bytes": 76086,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_roll_front.png",
+    "path": "assets/lara/images/fcc98d79e9d4d55db3e43ac0.png",
+    "sha256": "fcc98d79e9d4d55db3e43ac0808ed5169b54d83db54ecf2f9ad1f29892f429ee",
+    "bytes": 79402,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_roll_side.png",
+    "path": "assets/lara/images/d444c71314466e0231d141a2.png",
+    "sha256": "d444c71314466e0231d141a287c25ef27ee0804c94632e1df50261bf9b9a1967",
+    "bytes": 101408,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/crouch_side.png",
+    "path": "assets/lara/images/8af4ab79a674c1bc01f3e434.png",
+    "sha256": "8af4ab79a674c1bc01f3e434facac103ee0fc0ad22442244e6a9d479374304cd",
+    "bytes": 175256,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/fall_land_back.png",
+    "path": "assets/lara/images/8130636403db9b26ff3ef7cf.png",
+    "sha256": "8130636403db9b26ff3ef7cf84af02ab5607353cfc28ff0ed34a904a4e1bd93d",
+    "bytes": 150731,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/fall_land_front.png",
+    "path": "assets/lara/images/a068b8935d25d9ac0493302f.png",
+    "sha256": "a068b8935d25d9ac0493302f574fb777ab4e5a50e18f12c1775f856e70b35970",
+    "bytes": 156479,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/fall_land_side.png",
+    "path": "assets/lara/images/08ac32d0a3fcb2f6a0999d1d.png",
+    "sha256": "08ac32d0a3fcb2f6a0999d1d1fb6695f142cb3fb140c63761c9292fb90808fe6",
+    "bytes": 158285,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/grab_ledge_back.png",
+    "path": "assets/lara/images/eaa6ce8b9bcfbf0c60239848.png",
+    "sha256": "eaa6ce8b9bcfbf0c60239848b0ac97013f4ed8d576fa990980eb63f10e5723fa",
+    "bytes": 85733,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/grab_ledge_side.png",
+    "path": "assets/lara/images/18e22027d3814fbc1f662f76.png",
+    "sha256": "18e22027d3814fbc1f662f76d4c5fac319a949f72a7ce79e3f2039ff6c416fd8",
+    "bytes": 93124,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/handstand_back.png",
+    "path": "assets/lara/images/dcf4b464295ac52532f19792.png",
+    "sha256": "dcf4b464295ac52532f19792c59fdf0354ecfedc9d6b9f6610dd42aeb6b66403",
+    "bytes": 486057,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/handstand_side.png",
+    "path": "assets/lara/images/f5ac35e5428a1937bfeedf1a.png",
+    "sha256": "f5ac35e5428a1937bfeedf1ad79367d6caf5435f18c5067559ea2d4b28fe5c23",
+    "bytes": 588761,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/hang_back.png",
+    "path": "assets/lara/images/9e0bc8820c91a4e5a0e85bc4.png",
+    "sha256": "9e0bc8820c91a4e5a0e85bc403f14369fb18e07f93d2907d4e005c38dc12fdf8",
+    "bytes": 7159,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/hang_side.png",
+    "path": "assets/lara/images/561abb1a18d0b28571e2223e.png",
+    "sha256": "561abb1a18d0b28571e2223eaaeb8cfce1b76b25529ae57fecfed08d32714782",
+    "bytes": 6313,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/idle_back.png",
+    "path": "assets/lara/images/adbd097cd8f7539da6e38333.png",
+    "sha256": "adbd097cd8f7539da6e38333d6205dcedb6c8b11afeb9940e41b2ff9865917b5",
+    "bytes": 68006,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/idle_front.png",
+    "path": "assets/lara/images/f2de88d7ad5f2f3f240fee33.png",
+    "sha256": "f2de88d7ad5f2f3f240fee33807a49d828ce2d18a3711b9dc7b1dc8a52018c6f",
+    "bytes": 59345,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/idle_side.png",
+    "path": "assets/lara/images/307eba24cb4621a3fc29a4ad.png",
+    "sha256": "307eba24cb4621a3fc29a4ad689bf6b7cf860464a0d47ec107d2cfd465c7718f",
+    "bytes": 67110,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_forward_back.png",
+    "path": "assets/lara/images/bf29331f5d91f1a945b4cf90.png",
+    "sha256": "bf29331f5d91f1a945b4cf90086575e17b08b1e015ba7af814bffb51447e2465",
+    "bytes": 188083,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_forward_front.png",
+    "path": "assets/lara/images/55c819d0a8d66efc670825cc.png",
+    "sha256": "55c819d0a8d66efc670825ccb8466765ab0d06d5af06f8bb5792743558541b59",
+    "bytes": 203687,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_forward_side.png",
+    "path": "assets/lara/images/6f9b0cadf5ad306a2aa5730f.png",
+    "sha256": "6f9b0cadf5ad306a2aa5730f3e0e11301e294eac6cfbd6282181047e19cffa0f",
+    "bytes": 196338,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_left_back.png",
+    "path": "assets/lara/images/86b8b65dd9497a479313e113.png",
+    "sha256": "86b8b65dd9497a479313e11338901bbd56b08207f84a6c636f06a81941340906",
+    "bytes": 205711,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_left_front.png",
+    "path": "assets/lara/images/d9d44eadfd18f3fc003784c7.png",
+    "sha256": "d9d44eadfd18f3fc003784c7317501beb42ef4626485847abc9677f6afa3a975",
+    "bytes": 215115,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_left_side.png",
+    "path": "assets/lara/images/d17552d59684efb93099a802.png",
+    "sha256": "d17552d59684efb93099a802ddf2f2e59f79d7e73eb2833aa8839be3a179ff0f",
+    "bytes": 187113,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_right_back.png",
+    "path": "assets/lara/images/9400b8d0729e3b21d3cc26c9.png",
+    "sha256": "9400b8d0729e3b21d3cc26c9d285c814b7821d0a9780e3a29e51838fed0833c4",
+    "bytes": 201631,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_right_front.png",
+    "path": "assets/lara/images/5f1efc85b5f9b3581e847d44.png",
+    "sha256": "5f1efc85b5f9b3581e847d44d6cd35dc99be8a5c435a262321a6e1d13cba05c3",
+    "bytes": 217080,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_right_side.png",
+    "path": "assets/lara/images/96cfa7151d3d8fee069c70db.png",
+    "sha256": "96cfa7151d3d8fee069c70dbbf9dc9db01ade99cca4277431bf0cc42a6d35867",
+    "bytes": 190444,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_up_back.png",
+    "path": "assets/lara/images/5a8f362028a9b4dccfc375ea.png",
+    "sha256": "5a8f362028a9b4dccfc375ea511b692fb97bec6b64dc36920efaf6621e2524e8",
+    "bytes": 117790,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_up_front.png",
+    "path": "assets/lara/images/d2044bab8a87fde3f1f72011.png",
+    "sha256": "d2044bab8a87fde3f1f72011e2d393d9e7c6ac4cb11e5e2fafabc3e70d7651b3",
+    "bytes": 118137,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/jump_up_side.png",
+    "path": "assets/lara/images/f50c20ea6983631f584310e5.png",
+    "sha256": "f50c20ea6983631f584310e5fe1c87c395daa104db57aa2abc302f7a6711a82b",
+    "bytes": 102982,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_down_back.png",
+    "path": "assets/lara/images/3f57c73e62a2e038779d7602.png",
+    "sha256": "3f57c73e62a2e038779d7602eec357c9d70f42a28ffeb3b30b900f80b3c4c18a",
+    "bytes": 267335,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_idle_back.png",
+    "path": "assets/lara/images/014e7632775f9e9e8d85784e.png",
+    "sha256": "014e7632775f9e9e8d85784e58bcc0c3ea816309dbbd185614555acf1e9f989c",
+    "bytes": 81536,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_left_back.png",
+    "path": "assets/lara/images/2478b3d743fd194c9e24400b.png",
+    "sha256": "2478b3d743fd194c9e24400b3d33a12b63370e2794d4db976a5f43c44c10fe6b",
+    "bytes": 129384,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_mount_back.png",
+    "path": "assets/lara/images/dd5b1b065bccb0911a3aa3a5.png",
+    "sha256": "dd5b1b065bccb0911a3aa3a5124fed8a30c387eae0cc2a47a8fc6b992490cc92",
+    "bytes": 383959,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_mount_side.png",
+    "path": "assets/lara/images/52bfd40effc1746a2b27f28e.png",
+    "sha256": "52bfd40effc1746a2b27f28e125df7bc9f5c93ad0fb532a1a8762807f4d721f3",
+    "bytes": 335525,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_right_back.png",
+    "path": "assets/lara/images/14dd7dc0f9a15cfee8adeadc.png",
+    "sha256": "14dd7dc0f9a15cfee8adeadca7065432e315ecd5fd642847fd7ad41b1e505106",
+    "bytes": 124646,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_top_back.png",
+    "path": "assets/lara/images/c5ad0e7498b62e3834ab94af.png",
+    "sha256": "c5ad0e7498b62e3834ab94af95f60ba3da4551d854cd3ea014fbd5e08b58e890",
+    "bytes": 237636,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_top_side.png",
+    "path": "assets/lara/images/658dcfc66a70008cdfa43a92.png",
+    "sha256": "658dcfc66a70008cdfa43a923dbf54e261998d615023716c5bb6dbe04841bec8",
+    "bytes": 243539,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/ladder_up_back.png",
+    "path": "assets/lara/images/938545200d108f9e4fc117a2.png",
+    "sha256": "938545200d108f9e4fc117a2599857fe867ebbda11ab24324d324e55655577c4",
+    "bytes": 274696,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/monkey_hang_back.png",
+    "path": "assets/lara/images/68e0bc96e9e45f8639dee575.png",
+    "sha256": "68e0bc96e9e45f8639dee575a9a887bf6a9476d2474139e8dfe2b414cdbb01ae",
+    "bytes": 257359,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/monkey_shimmy_left_back.png",
+    "path": "assets/lara/images/ae1f088b4e5d0a68a03d0e51.png",
+    "sha256": "ae1f088b4e5d0a68a03d0e51a8b9679ddfc47b6093433802fbce355c3d509e58",
+    "bytes": 151172,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/monkey_shimmy_right_back.png",
+    "path": "assets/lara/images/79977910bb548f9ad816f2bd.png",
+    "sha256": "79977910bb548f9ad816f2bdc8a838457111764ecae975aa9947673e6262644b",
+    "bytes": 148186,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/monkey_swing_back.png",
+    "path": "assets/lara/images/95ff0dd5d740b45eddbdc678.png",
+    "sha256": "95ff0dd5d740b45eddbdc6789b0c39a48a605708736bd3bf5a2176b6d29c78db",
+    "bytes": 236084,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pickup_back.png",
+    "path": "assets/lara/images/f683f640de481fb7d435186c.png",
+    "sha256": "f683f640de481fb7d435186cab6a3b5bcd44ee574500ed03c7bb0ed9d5ceac7b",
+    "bytes": 164674,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pickup_front.png",
+    "path": "assets/lara/images/e05370e1219f29aa5089d59a.png",
+    "sha256": "e05370e1219f29aa5089d59a74ac03c2682dc7590fa68029aa619723ef685e27",
+    "bytes": 177361,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pickup_side.png",
+    "path": "assets/lara/images/c74316ac7722af21086199fc.png",
+    "sha256": "c74316ac7722af21086199fcb38257512dc4e153ff23c2c0545a0ec9b4214c01",
+    "bytes": 173406,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_aim_back.png",
+    "path": "assets/lara/images/f0d9d9167d1dc06d16121028.png",
+    "sha256": "f0d9d9167d1dc06d16121028083d8fad0fe47b5d1c9970a2ceda937ea9eb8f06",
+    "bytes": 7054,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_aim_front.png",
+    "path": "assets/lara/images/690674382fef4b15d0347334.png",
+    "sha256": "690674382fef4b15d03473346ce562452c39400f07621cdd51a8b5e3c25363f6",
+    "bytes": 6833,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_aim_side.png",
+    "path": "assets/lara/images/8f741372ce05dbb30cd45e22.png",
+    "sha256": "8f741372ce05dbb30cd45e22fc1500f9ab85ac7fe95256ae3b7c2ba55c46ce28",
+    "bytes": 5989,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_draw_back.png",
+    "path": "assets/lara/images/c1f1b45a5d6b8aade1799610.png",
+    "sha256": "c1f1b45a5d6b8aade1799610e8a9b869027bf48f374dfb733cb2783e95c62360",
+    "bytes": 26342,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_draw_front.png",
+    "path": "assets/lara/images/14170da2ab65d5a3b19825e5.png",
+    "sha256": "14170da2ab65d5a3b19825e57162b8a783cf465e256c4d94b126cd03ab94ea96",
+    "bytes": 24735,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_draw_side.png",
+    "path": "assets/lara/images/594258cc3eee4cf32ccbbe83.png",
+    "sha256": "594258cc3eee4cf32ccbbe838b5190e8a99ae7061a71e3f7bf08840f4f8217c8",
+    "bytes": 20156,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_fire_back.png",
+    "path": "assets/lara/images/8372a73b6fcd3ee550edae60.png",
+    "sha256": "8372a73b6fcd3ee550edae600b83cd252ee8e35210eaf3389f2bbf751275dd9e",
+    "bytes": 11202,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_fire_front.png",
+    "path": "assets/lara/images/6f344eea25c0520909bcd67f.png",
+    "sha256": "6f344eea25c0520909bcd67f1d60cf5d7be7328a50b850653553a4b4bd0c4570",
+    "bytes": 10801,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_fire_side.png",
+    "path": "assets/lara/images/cce6e692da006f764cb750d7.png",
+    "sha256": "cce6e692da006f764cb750d70c0cd745a58cf7fed18f5cffc735eb359a1cc410",
+    "bytes": 10814,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_holster_back.png",
+    "path": "assets/lara/images/2a353ad1a71facc653a23c79.png",
+    "sha256": "2a353ad1a71facc653a23c79e3cdcecd0a1663228db2f9acf1774c8900818d83",
+    "bytes": 26089,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_holster_front.png",
+    "path": "assets/lara/images/9be775eac927723351d8813d.png",
+    "sha256": "9be775eac927723351d8813d6c938871187ed63dba68ad5b5732596c8b30efce",
+    "bytes": 24794,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pistols_holster_side.png",
+    "path": "assets/lara/images/d0396f2c77278d7f39c01563.png",
+    "sha256": "d0396f2c77278d7f39c015634bced0b812142f7001825b33fb93e336729d49f3",
+    "bytes": 19825,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pull_block_back.png",
+    "path": "assets/lara/images/231d27c9a1fda5a05668dd7d.png",
+    "sha256": "231d27c9a1fda5a05668dd7d40fd97858a1636c6b7c1ab442d89e80372295532",
+    "bytes": 522598,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pull_up_back.png",
+    "path": "assets/lara/images/4c59b189e078c1f0756c9e9f.png",
+    "sha256": "4c59b189e078c1f0756c9e9f38c223bb747bd5c207940078d153950880c08a3a",
+    "bytes": 214099,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/pull_up_side.png",
+    "path": "assets/lara/images/e3b82c1afbc108a46e9ef7d6.png",
+    "sha256": "e3b82c1afbc108a46e9ef7d60adda9d38865d946bd66c7ec3f2e5d4bacb0e677",
+    "bytes": 228377,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/push_block_back.png",
+    "path": "assets/lara/images/d122491fbd561308296c60af.png",
+    "sha256": "d122491fbd561308296c60af3f511afde5d01b75bc3d9bbced2c001283362762",
+    "bytes": 574805,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/roll_back.png",
+    "path": "assets/lara/images/00eff0dc364fa8a6ad8c7138.png",
+    "sha256": "00eff0dc364fa8a6ad8c7138dcdf4d8f0ddd0a08c8ff97bb6ecd57e68adb3953",
+    "bytes": 89858,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/roll_front.png",
+    "path": "assets/lara/images/e2f85518783d75ffa427fa8f.png",
+    "sha256": "e2f85518783d75ffa427fa8fdc89fe64cf20d3b585b8a2afa7d20c929c6d6b86",
+    "bytes": 89159,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/roll_side.png",
+    "path": "assets/lara/images/e043468cec80ec69a6aa4102.png",
+    "sha256": "e043468cec80ec69a6aa4102c40161a228aacdb38bf78a2c18538769384ee488",
+    "bytes": 100960,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/run_back.png",
+    "path": "assets/lara/images/dcf7229b6f49e6d6db461897.png",
+    "sha256": "dcf7229b6f49e6d6db4618970168f75b5a558bf70c7f399657c5fdadac283b2e",
+    "bytes": 143902,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/run_front.png",
+    "path": "assets/lara/images/c7551a66eeb85791b4a1043b.png",
+    "sha256": "c7551a66eeb85791b4a1043b808ffb0cd1778057b3166cba1725604f72b02019",
+    "bytes": 146408,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/run_side.png",
+    "path": "assets/lara/images/09e9fb5c7153857256518d8d.png",
+    "sha256": "09e9fb5c7153857256518d8ddb3e913eb7611afe8ef779b89f1a7b12486973ae",
+    "bytes": 157272,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/shimmy_left_back.png",
+    "path": "assets/lara/images/a24ca274654613e0270fd40d.png",
+    "sha256": "a24ca274654613e0270fd40d099c5350a03335c334bda239f58ea2dfe0c8dcec",
+    "bytes": 100596,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/shimmy_left_side.png",
+    "path": "assets/lara/images/e67b944cf6440e38a00e827f.png",
+    "sha256": "e67b944cf6440e38a00e827f8801e04c0ed3183c9c4b3beb97d5b39b486afbbe",
+    "bytes": 79768,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/shimmy_right_back.png",
+    "path": "assets/lara/images/91b8b8ea523af90969187eea.png",
+    "sha256": "91b8b8ea523af90969187eea9793eae4427212ed48f2f14112343e820860231b",
+    "bytes": 104058,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/shimmy_right_side.png",
+    "path": "assets/lara/images/f17e865acaaa3e96aacb6cf8.png",
+    "sha256": "f17e865acaaa3e96aacb6cf8b525db62296859db56b1a96de5b62fec49674d2f",
+    "bytes": 77296,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_left_back.png",
+    "path": "assets/lara/images/b1a2151aa376e888f94f13ae.png",
+    "sha256": "b1a2151aa376e888f94f13ae9c7ff2117f351fc13cf4dd5dad1473b176d40a28",
+    "bytes": 84018,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_left_front.png",
+    "path": "assets/lara/images/6ffdad9b591c7aaea4cf1f32.png",
+    "sha256": "6ffdad9b591c7aaea4cf1f32fdf724487edc4def3ed77eaf34f27d12033a308e",
+    "bytes": 84594,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_left_side.png",
+    "path": "assets/lara/images/b929d0b3bd01abeab91d3f70.png",
+    "sha256": "b929d0b3bd01abeab91d3f703cb65c85832ea03ab57e67ca703e605c6dbc065c",
+    "bytes": 63759,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_right_back.png",
+    "path": "assets/lara/images/b9354d2e23051d72d4d1dc41.png",
+    "sha256": "b9354d2e23051d72d4d1dc4140b05ba55f06a23de8f601c096ee4e6af4dc00e0",
+    "bytes": 82453,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_right_front.png",
+    "path": "assets/lara/images/6ad3862b7358d1a45f6e7b90.png",
+    "sha256": "6ad3862b7358d1a45f6e7b90a0c82917a435b09278f63b004fed24ce32e05ca5",
+    "bytes": 85983,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sidestep_right_side.png",
+    "path": "assets/lara/images/78d4333dab83f842c62f7a18.png",
+    "sha256": "78d4333dab83f842c62f7a183655204761bdc3582f14497414630d5fe4a3ab10",
+    "bytes": 61755,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_back.png",
+    "path": "assets/lara/images/b728bcca2b788047adb86cc8.png",
+    "sha256": "b728bcca2b788047adb86cc8eecac6080f48bba0f72570cd00d83e45b7176b4f",
+    "bytes": 187525,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_front.png",
+    "path": "assets/lara/images/8d465690e29a4e2d849680ac.png",
+    "sha256": "8d465690e29a4e2d849680ac938f076477b9a5d2c1e0784bf2723b38911da391",
+    "bytes": 194445,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_roll_back.png",
+    "path": "assets/lara/images/b2691341c012ee89e8405e23.png",
+    "sha256": "b2691341c012ee89e8405e239814413c2079aa21e53c169eadcb3b7fac72ee32",
+    "bytes": 114332,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_roll_front.png",
+    "path": "assets/lara/images/6452f72db7c5cbacecc593f6.png",
+    "sha256": "6452f72db7c5cbacecc593f65f2607a3e0b60e24dec05d9848511364bfd692f8",
+    "bytes": 118536,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_roll_side.png",
+    "path": "assets/lara/images/4113aa81d9d50d80c5bd8a55.png",
+    "sha256": "4113aa81d9d50d80c5bd8a55abc54a48224710f6985e1790887a837fd48100a6",
+    "bytes": 149743,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/sprint_side.png",
+    "path": "assets/lara/images/f373e730d5ceff36afb9a14e.png",
+    "sha256": "f373e730d5ceff36afb9a14ef688af7ea7b51ef1c3d9176cc5253c05859bbd2c",
+    "bytes": 219014,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/swan_dive_back.png",
+    "path": "assets/lara/images/7664da5f406033aba38de6f9.png",
+    "sha256": "7664da5f406033aba38de6f94111289e74db0ab9d287d2779cff47d0f040aaca",
+    "bytes": 185226,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/swan_dive_front.png",
+    "path": "assets/lara/images/5ccecf942af9d6c3a524b023.png",
+    "sha256": "5ccecf942af9d6c3a524b02341d2b60d9cf04e2e84df61313656676de410c762",
+    "bytes": 195982,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/swan_dive_side.png",
+    "path": "assets/lara/images/dd384af744f03dc6231f121f.png",
+    "sha256": "dd384af744f03dc6231f121f817b18777cb8ff88008584e43e1ca70dc1bdfd08",
+    "bytes": 223822,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_around_back.png",
+    "path": "assets/lara/images/6b645b8988933244968b4438.png",
+    "sha256": "6b645b8988933244968b4438fbe234f78cfa4600e8c382a6c2ec8648377638e0",
+    "bytes": 121638,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_around_front.png",
+    "path": "assets/lara/images/844ddfb1279f87d0fa4f6205.png",
+    "sha256": "844ddfb1279f87d0fa4f6205ea9f8478521fc04a1d7c69918e44dc8437168aea",
+    "bytes": 123367,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_around_side.png",
+    "path": "assets/lara/images/d35c1fccde9ae086adbb1bd4.png",
+    "sha256": "d35c1fccde9ae086adbb1bd4234d7c8286a979963a82d7cdeba4d4660fa56867",
+    "bytes": 127718,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_on_spot_back.png",
+    "path": "assets/lara/images/707013f0671d83d27568d628.png",
+    "sha256": "707013f0671d83d27568d628d7dc0d5b5a654966ed57834e19136f66d2ab3a27",
+    "bytes": 63030,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_on_spot_front.png",
+    "path": "assets/lara/images/e3f06285a97978a9b8d6862a.png",
+    "sha256": "e3f06285a97978a9b8d6862af92988ee991d89498d5d46dc31b47694e5070fb5",
+    "bytes": 64795,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/turn_on_spot_side.png",
+    "path": "assets/lara/images/09734fbb291d429808291769.png",
+    "sha256": "09734fbb291d4298082917692fe3ae2eed70135e16a274c440c2970eeaaab19b",
+    "bytes": 51836,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_back.png",
+    "path": "assets/lara/images/adcacd4810fd45a76cb0f05e.png",
+    "sha256": "adcacd4810fd45a76cb0f05ed0ba7d339163319567f99c659d3afd13aeecea7d",
+    "bytes": 209285,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_back_back.png",
+    "path": "assets/lara/images/96f36972cbfe429d6900ecba.png",
+    "sha256": "96f36972cbfe429d6900ecbaa430eb74ad7bac7c64c965387774fea561c9bc99",
+    "bytes": 252928,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_back_front.png",
+    "path": "assets/lara/images/00531b2e5bb5e98e96fe3bb8.png",
+    "sha256": "00531b2e5bb5e98e96fe3bb80fbc1b83fafcf48c2ecccd1d1e67ac9f30bee497",
+    "bytes": 263638,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_back_side.png",
+    "path": "assets/lara/images/b6965ee03aa71fca9602e7bd.png",
+    "sha256": "b6965ee03aa71fca9602e7bd484641d4a3fdc445c933e3bb7f6330e2e2f769dd",
+    "bytes": 221681,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_front.png",
+    "path": "assets/lara/images/35142e12e7049dc2686340ac.png",
+    "sha256": "35142e12e7049dc2686340accffd0035d1a6d4a1b5577ace3c561cf018803bb4",
+    "bytes": 209161,
+    "mime": "image/png"
+  },
+  {
+    "source": "sheets/walk_side.png",
+    "path": "assets/lara/images/e555db32f99070db10f9464a.png",
+    "sha256": "e555db32f99070db10f9464a45accbc17b6ed4b11ba54c552cfe993fb3b80ead",
+    "bytes": 203047,
+    "mime": "image/png"
+  },
+  {
+    "source": "sounds/mp3/000_LARA_FEET.mp3",
+    "path": "assets/lara/audio/63ed171208a07a9b797dd897.mp3",
+    "sha256": "63ed171208a07a9b797dd8974d8af9734a773df936735542f2343e0fdceb79ef",
+    "bytes": 1139,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/001_LARA_FEET.mp3",
+    "path": "assets/lara/audio/c7acc08eb2de5a0b2af820f4.mp3",
+    "sha256": "c7acc08eb2de5a0b2af820f49f101fd71f3517fed33ed24d73ad17ce6757cde8",
+    "bytes": 1191,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/002_LARA_FEET.mp3",
+    "path": "assets/lara/audio/165122c9ea6c936b4dec9ae1.mp3",
+    "sha256": "165122c9ea6c936b4dec9ae1be4f854fa3f2f45a5e1ad75fd6387a10f8cd6665",
+    "bytes": 1139,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/003_LARA_FEET.mp3",
+    "path": "assets/lara/audio/e8f2ca529604d3c8f15a010c.mp3",
+    "sha256": "e8f2ca529604d3c8f15a010c9a0cae2f536aaf7ae403b8e3e6d1d252f5f0abdd",
+    "bytes": 1139,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/006_LARA_SLIPPING.mp3",
+    "path": "assets/lara/audio/1f856caa891f61079c499a0d.mp3",
+    "sha256": "1f856caa891f61079c499a0de010e15b5f05c09096861eebd7fdb6d3c628b43d",
+    "bytes": 6339,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/007_LARA_LAND.mp3",
+    "path": "assets/lara/audio/29c8119213d5a5dab89f63bf.mp3",
+    "sha256": "29c8119213d5a5dab89f63bf2096030de3d311b0b72869a718a7f7ec7e324c81",
+    "bytes": 1867,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/028_LARA_KNEES_SHUFFLE.mp3",
+    "path": "assets/lara/audio/e6072c6d5b9a337237bc26e8.mp3",
+    "sha256": "e6072c6d5b9a337237bc26e8c0610749ca5aea17a5d96a9f364f3655bde98bd0",
+    "bytes": 4986,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/029_LARA_KNEES_SHUFFLE.mp3",
+    "path": "assets/lara/audio/bd2e8861b155cdf1a0497d2e.mp3",
+    "sha256": "bd2e8861b155cdf1a0497d2e3d1389fa592eb30f7fe0d474fe30232a1780c41e",
+    "bytes": 3740,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/031_LARA_CLIMB3.mp3",
+    "path": "assets/lara/audio/917f7a170679950c7942d3fc.mp3",
+    "sha256": "917f7a170679950c7942d3fc0f4c1fa3eea53c4eddf443f61140ad43e036e2a8",
+    "bytes": 3088,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/032_LARA_JUMP.mp3",
+    "path": "assets/lara/audio/92a96fe562bb478add658553.mp3",
+    "sha256": "92a96fe562bb478add658553e8f1f548323c769b1ffbd0b0fb53e08c9ebd094d",
+    "bytes": 1866,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/036_LARA_ROLL.mp3",
+    "path": "assets/lara/audio/bbcab045bffab3455fda8e32.mp3",
+    "sha256": "bbcab045bffab3455fda8e326fe9e66a24334c8f069e5f919194d7e59d2b1375",
+    "bytes": 4597,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/048_LARA_BLOCK_PUSH1.mp3",
+    "path": "assets/lara/audio/9a476ed6a73f08e118a58e34.mp3",
+    "sha256": "9a476ed6a73f08e118a58e346121c618a00ea6074fc45182451cbf09df49162f",
+    "bytes": 2180,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/049_LARA_BLOCK_PUSH2.mp3",
+    "path": "assets/lara/audio/1764031cfde02cc999e494d7.mp3",
+    "sha256": "1764031cfde02cc999e494d7ff6050fbf56bfc71362b44ca3cfb81bbf6270587",
+    "bytes": 3193,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/050_LARA_BLOCK_PUSH2.mp3",
+    "path": "assets/lara/audio/54777016526d68fb8b1d9ec9.mp3",
+    "sha256": "54777016526d68fb8b1d9ec91f3c97a85a6b63b53519b695eec87c618e10de0b",
+    "bytes": 3088,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/052_LARA_BLKPULL.mp3",
+    "path": "assets/lara/audio/bdd2a8c772abae72ab38be75.mp3",
+    "sha256": "bdd2a8c772abae72ab38be752c8364511d15ab68fd62da6ea082da35443c4be5",
+    "bytes": 2179,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/053_LARA_BLKPULL.mp3",
+    "path": "assets/lara/audio/bbd7a2c5362ea0dd635a54a6.mp3",
+    "sha256": "bbd7a2c5362ea0dd635a54a62e034f5a7d868d46df8826f08b5a11b79e90d56a",
+    "bytes": 3478,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/056_LARA_GRABHAND.mp3",
+    "path": "assets/lara/audio/fea57c6f220dab52fbb2bb58.mp3",
+    "sha256": "fea57c6f220dab52fbb2bb5846956853955ce18e8232e324f02e1e2b11080770",
+    "bytes": 1087,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/057_LARA_GRABBODY.mp3",
+    "path": "assets/lara/audio/9dddcd4fbbd00a8d2bd27c8f.mp3",
+    "sha256": "9dddcd4fbbd00a8d2bd27c8f6b4135aeac9b0c07a2b8ff6e6fc9a12e829eac4f",
+    "bytes": 2075,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/058_LARA_GRABFEET.mp3",
+    "path": "assets/lara/audio/8289e8c36a35842fa295caab.mp3",
+    "sha256": "8289e8c36a35842fa295caab35cbc1cc52c06d3b7d1592f8eb40fb193af9c894",
+    "bytes": 1971,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/062_LARA_PICKUP.mp3",
+    "path": "assets/lara/audio/240e4214fbe602a563a48e62.mp3",
+    "sha256": "240e4214fbe602a563a48e62bab587faf8e2f837dc542491f1ba9f9101a14fc2",
+    "bytes": 4849,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/090_LARA_CLIMB_WALLS_NOISE.mp3",
+    "path": "assets/lara/audio/8289e8c36a35842fa295caab.mp3",
+    "sha256": "8289e8c36a35842fa295caab35cbc1cc52c06d3b7d1592f8eb40fb193af9c894",
+    "bytes": 1971,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/009_LARA_DRAW.mp3",
+    "path": "assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+    "sha256": "c514a788bba51a71e9e8249604f048b6f3b923f0475fbaeb709d14a4704b60a0",
+    "bytes": 3533,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/011_LARA_FIRE.mp3",
+    "path": "assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+    "sha256": "8a696c99cd2d3073024f17e26d57fead2f515a9b97897c70c151879724c19ced",
+    "bytes": 3556,
+    "mime": "audio/mpeg"
+  },
+  {
+    "source": "sounds/mp3/010_LARA_HOLSTER.mp3",
+    "path": "assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+    "sha256": "b65ac7aea3ee5e6b04577d8dededc43d0d62a54a20b330efff0b9952278f8dd5",
+    "bytes": 2912,
+    "mime": "audio/mpeg"
+  }
+]

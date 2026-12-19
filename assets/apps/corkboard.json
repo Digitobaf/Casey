@@ -1,0 +1,1010 @@
+{
+  "version": 1,
+  "width": 1530,
+  "height": 1030,
+  "board": "/assets/corkboard/images/0b994ae0086301cb308e24c8.png",
+  "font": "/assets/corkboard/fonts/e030248401c456e1687abdac.ttf",
+  "dropSound": "/assets/corkboard/audio/1118f13c7aea5cb326ee201d.mp3",
+  "decorations": [
+    {
+      "id": "red-lipped-star",
+      "name": "Red-lipped star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        116,
+        75,
+        380,
+        416
+      ],
+      "size": 68
+    },
+    {
+      "id": "purple-lipped-star",
+      "name": "Purple-lipped star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        564,
+        75,
+        405,
+        414
+      ],
+      "size": 68
+    },
+    {
+      "id": "green-lipped-star",
+      "name": "Green-lipped star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        1068,
+        112,
+        344,
+        345
+      ],
+      "size": 68
+    },
+    {
+      "id": "tilted-purple-star",
+      "name": "Tilted purple star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        82,
+        547,
+        386,
+        370
+      ],
+      "size": 68
+    },
+    {
+      "id": "little-red-star",
+      "name": "Little red star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        600,
+        585,
+        318,
+        306
+      ],
+      "size": 68
+    },
+    {
+      "id": "tilted-green-star",
+      "name": "Tilted green star",
+      "group": "Ceramic stars",
+      "src": "/assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "rect": [
+        1044,
+        522,
+        409,
+        416
+      ],
+      "size": 68
+    },
+    {
+      "id": "rose-plaid-button",
+      "name": "Rose plaid button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        88,
+        54,
+        428,
+        436
+      ],
+      "size": 68
+    },
+    {
+      "id": "cream-tartan-button",
+      "name": "Cream tartan button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        544,
+        53,
+        430,
+        437
+      ],
+      "size": 68
+    },
+    {
+      "id": "burgundy-tartan-button",
+      "name": "Burgundy tartan button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        1002,
+        55,
+        431,
+        436
+      ],
+      "size": 68
+    },
+    {
+      "id": "turquoise-gingham-button",
+      "name": "Turquoise gingham button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        80,
+        520,
+        432,
+        435
+      ],
+      "size": 68
+    },
+    {
+      "id": "red-and-blue-plaid-button",
+      "name": "Red and blue plaid button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        542,
+        521,
+        434,
+        433
+      ],
+      "size": 68
+    },
+    {
+      "id": "brown-plaid-button",
+      "name": "Brown plaid button",
+      "group": "Plaid buttons",
+      "src": "/assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "rect": [
+        1007,
+        522,
+        429,
+        432
+      ],
+      "size": 68
+    },
+    {
+      "id": "pale-pink-bear",
+      "name": "Pale pink bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        115,
+        80,
+        222,
+        300
+      ],
+      "size": 68
+    },
+    {
+      "id": "lime-bear",
+      "name": "Lime bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        426,
+        80,
+        219,
+        299
+      ],
+      "size": 68
+    },
+    {
+      "id": "orange-bear",
+      "name": "Orange bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        738,
+        80,
+        220,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "black-bear",
+      "name": "Black bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        1047,
+        80,
+        223,
+        302
+      ],
+      "size": 68
+    },
+    {
+      "id": "turquoise-bear",
+      "name": "Turquoise bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        114,
+        424,
+        225,
+        303
+      ],
+      "size": 68
+    },
+    {
+      "id": "ruby-bear",
+      "name": "Ruby bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        426,
+        425,
+        220,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "yellow-bear",
+      "name": "Yellow bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        738,
+        425,
+        222,
+        299
+      ],
+      "size": 68
+    },
+    {
+      "id": "clear-bear",
+      "name": "Clear bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        1049,
+        425,
+        224,
+        299
+      ],
+      "size": 68
+    },
+    {
+      "id": "purple-bear",
+      "name": "Purple bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        232,
+        768,
+        229,
+        310
+      ],
+      "size": 68
+    },
+    {
+      "id": "lavender-bear",
+      "name": "Lavender bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        571,
+        768,
+        233,
+        310
+      ],
+      "size": 68
+    },
+    {
+      "id": "rose-bear",
+      "name": "Rose bear",
+      "group": "Gummy bears",
+      "src": "/assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "rect": [
+        914,
+        769,
+        234,
+        309
+      ],
+      "size": 68
+    },
+    {
+      "id": "peach-star-rabbit",
+      "name": "Peach-star rabbit",
+      "group": "Rabbits",
+      "src": "/assets/corkboard/images/c47602659e7b3817ff9f7875.png",
+      "rect": [
+        215,
+        89,
+        657,
+        595
+      ],
+      "size": 68
+    },
+    {
+      "id": "blue-star-rabbit",
+      "name": "Blue-star rabbit",
+      "group": "Rabbits",
+      "src": "/assets/corkboard/images/c47602659e7b3817ff9f7875.png",
+      "rect": [
+        1052,
+        93,
+        668,
+        609
+      ],
+      "size": 68
+    },
+    {
+      "id": "heart-pancake",
+      "name": "Heart pancake",
+      "group": "Pancakes",
+      "src": "/assets/corkboard/images/eedf5e21ddea083f5efdd2fe.png",
+      "rect": [
+        187,
+        52,
+        734,
+        709
+      ],
+      "size": 68
+    },
+    {
+      "id": "round-pancake",
+      "name": "Round pancake",
+      "group": "Pancakes",
+      "src": "/assets/corkboard/images/eedf5e21ddea083f5efdd2fe.png",
+      "rect": [
+        1064,
+        85,
+        625,
+        641
+      ],
+      "size": 68
+    },
+    {
+      "id": "green-plaid-apple",
+      "name": "Green plaid apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        123,
+        19,
+        363,
+        357
+      ],
+      "size": 68
+    },
+    {
+      "id": "red-tartan-apple",
+      "name": "Red tartan apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        504,
+        15,
+        366,
+        359
+      ],
+      "size": 68
+    },
+    {
+      "id": "green-tartan-apple",
+      "name": "Green tartan apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        887,
+        15,
+        366,
+        356
+      ],
+      "size": 68
+    },
+    {
+      "id": "floral-apple",
+      "name": "Floral apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        120,
+        392,
+        368,
+        354
+      ],
+      "size": 68
+    },
+    {
+      "id": "burgundy-apple",
+      "name": "Burgundy apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        503,
+        392,
+        368,
+        350
+      ],
+      "size": 68
+    },
+    {
+      "id": "red-flower-apple",
+      "name": "Red-flower apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        887,
+        387,
+        371,
+        358
+      ],
+      "size": 68
+    },
+    {
+      "id": "gingham-apple",
+      "name": "Gingham apple",
+      "group": "Apple buttons",
+      "src": "/assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "rect": [
+        498,
+        753,
+        376,
+        361
+      ],
+      "size": 68
+    },
+    {
+      "id": "pink-sugar-heart",
+      "name": "Pink sugar heart",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        71,
+        88,
+        430,
+        388
+      ],
+      "size": 68
+    },
+    {
+      "id": "blue-sugar-heart",
+      "name": "Blue sugar heart",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        548,
+        91,
+        431,
+        386
+      ],
+      "size": 68
+    },
+    {
+      "id": "yellow-green-sugar-heart",
+      "name": "Yellow-green sugar heart",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        1017,
+        90,
+        435,
+        387
+      ],
+      "size": 68
+    },
+    {
+      "id": "lavender-sugar-star",
+      "name": "Lavender sugar star",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        82,
+        532,
+        420,
+        403
+      ],
+      "size": 68
+    },
+    {
+      "id": "yellow-green-sugar-star",
+      "name": "Yellow-green sugar star",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        554,
+        534,
+        417,
+        401
+      ],
+      "size": 68
+    },
+    {
+      "id": "peach-sugar-star",
+      "name": "Peach sugar star",
+      "group": "Sugary candy",
+      "src": "/assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "rect": [
+        1025,
+        533,
+        430,
+        401
+      ],
+      "size": 68
+    },
+    {
+      "id": "blue-cereal-bowl-with-pink-spoon",
+      "name": "Blue cereal bowl with pink spoon",
+      "group": "Cereal",
+      "src": "/assets/corkboard/images/c0f01e6893399a849bdfb36a.png",
+      "rect": [
+        159,
+        141,
+        1029,
+        915
+      ],
+      "size": 85
+    },
+    {
+      "id": "red-cereal-bowl-with-cream-spoon",
+      "name": "Red cereal bowl with cream spoon",
+      "group": "Cereal",
+      "src": "/assets/corkboard/images/f03ccb24691910e907863ad4.png",
+      "rect": [
+        199,
+        176,
+        869,
+        857
+      ],
+      "size": 85
+    },
+    {
+      "id": "upright-dino-nugget",
+      "name": "Upright dino nugget",
+      "group": "Dino nuggets",
+      "src": "/assets/corkboard/images/3f39da3f5c45d3130915af88.png",
+      "rect": [
+        21,
+        140,
+        454,
+        543
+      ],
+      "size": 85
+    },
+    {
+      "id": "long-neck-dino-nugget",
+      "name": "Long-neck dino nugget",
+      "group": "Dino nuggets",
+      "src": "/assets/corkboard/images/3f39da3f5c45d3130915af88.png",
+      "rect": [
+        657,
+        147,
+        732,
+        386
+      ],
+      "size": 85
+    },
+    {
+      "id": "stegosaurus-nugget",
+      "name": "Stegosaurus nugget",
+      "group": "Dino nuggets",
+      "src": "/assets/corkboard/images/3f39da3f5c45d3130915af88.png",
+      "rect": [
+        416,
+        580,
+        630,
+        393
+      ],
+      "size": 85
+    },
+    {
+      "id": "black-olive-pizza",
+      "name": "Black olive pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        36,
+        39,
+        452,
+        453
+      ],
+      "size": 68
+    },
+    {
+      "id": "cheese-pizza",
+      "name": "Cheese pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        522,
+        38,
+        455,
+        455
+      ],
+      "size": 68
+    },
+    {
+      "id": "ham-and-pineapple-pizza",
+      "name": "Ham and pineapple pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        1024,
+        42,
+        463,
+        452
+      ],
+      "size": 68
+    },
+    {
+      "id": "mushroom-pizza",
+      "name": "Mushroom pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        33,
+        521,
+        470,
+        474
+      ],
+      "size": 68
+    },
+    {
+      "id": "pepperoni-pizza",
+      "name": "Pepperoni pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        515,
+        521,
+        472,
+        472
+      ],
+      "size": 68
+    },
+    {
+      "id": "margherita-pizza",
+      "name": "Margherita pizza",
+      "group": "Pizzas",
+      "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "rect": [
+        1022,
+        520,
+        474,
+        478
+      ],
+      "size": 68
+    },
+    {
+      "id": "tomato-charm",
+      "name": "Tomato charm",
+      "group": "Food charms",
+      "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+      "rect": [
+        95,
+        100,
+        423,
+        427
+      ],
+      "size": 68
+    },
+    {
+      "id": "bow-tie-pasta-charm",
+      "name": "Bow-tie pasta charm",
+      "group": "Food charms",
+      "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+      "rect": [
+        606,
+        51,
+        588,
+        476
+      ],
+      "size": 68
+    },
+    {
+      "id": "green-oval-charm",
+      "name": "Green oval charm",
+      "group": "Food charms",
+      "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+      "rect": [
+        133,
+        679,
+        402,
+        335
+      ],
+      "size": 68
+    },
+    {
+      "id": "spaghetti-bowl-charm",
+      "name": "Spaghetti bowl charm",
+      "group": "Food charms",
+      "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+      "rect": [
+        654,
+        561,
+        543,
+        559
+      ],
+      "size": 68
+    },
+    {
+      "id": "pecan-pie",
+      "name": "Pecan pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        27,
+        30,
+        374,
+        372
+      ],
+      "size": 68
+    },
+    {
+      "id": "banana-cream-pie",
+      "name": "Banana cream pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        444,
+        29,
+        382,
+        373
+      ],
+      "size": 68
+    },
+    {
+      "id": "pumpkin-cream-pie",
+      "name": "Pumpkin cream pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        866,
+        31,
+        374,
+        367
+      ],
+      "size": 68
+    },
+    {
+      "id": "covered-pie",
+      "name": "Covered pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        25,
+        419,
+        371,
+        374
+      ],
+      "size": 68
+    },
+    {
+      "id": "cherry-pie",
+      "name": "Cherry pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        429,
+        419,
+        385,
+        383
+      ],
+      "size": 68
+    },
+    {
+      "id": "lemon-meringue-pie",
+      "name": "Lemon meringue pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        853,
+        417,
+        391,
+        387
+      ],
+      "size": 68
+    },
+    {
+      "id": "lattice-berry-pie",
+      "name": "Lattice berry pie",
+      "group": "Pies",
+      "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "rect": [
+        22,
+        808,
+        397,
+        393
+      ],
+      "size": 68
+    },
+    {
+      "id": "royal-blue-candy",
+      "name": "Royal blue candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        73,
+        74,
+        295,
+        299
+      ],
+      "size": 68
+    },
+    {
+      "id": "turquoise-candy",
+      "name": "Turquoise candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        403,
+        73,
+        295,
+        300
+      ],
+      "size": 68
+    },
+    {
+      "id": "apple-green-candy",
+      "name": "Apple green candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        742,
+        74,
+        299,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "lime-green-candy",
+      "name": "Lime green candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        1078,
+        73,
+        299,
+        302
+      ],
+      "size": 68
+    },
+    {
+      "id": "forest-green-candy",
+      "name": "Forest green candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        72,
+        403,
+        298,
+        300
+      ],
+      "size": 68
+    },
+    {
+      "id": "teal-candy",
+      "name": "Teal candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        402,
+        403,
+        300,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "chocolate-brown-candy",
+      "name": "Chocolate brown candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        734,
+        402,
+        302,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "red-candy",
+      "name": "Red candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        1074,
+        403,
+        302,
+        301
+      ],
+      "size": 68
+    },
+    {
+      "id": "orange-candy",
+      "name": "Orange candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        68,
+        726,
+        302,
+        306
+      ],
+      "size": 68
+    },
+    {
+      "id": "deep-purple-candy",
+      "name": "Deep purple candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        398,
+        726,
+        305,
+        307
+      ],
+      "size": 68
+    },
+    {
+      "id": "lavender-candy",
+      "name": "Lavender candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        733,
+        726,
+        306,
+        308
+      ],
+      "size": 68
+    },
+    {
+      "id": "pink-candy",
+      "name": "Pink candy",
+      "group": "Whole candies",
+      "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "rect": [
+        1070,
+        726,
+        306,
+        308
+      ],
+      "size": 68
+    },
+    {
+      "id": "wonton-soup",
+      "name": "Wonton soup",
+      "group": "Meals",
+      "src": "/assets/corkboard/images/89f33a3c545c47d906dc36b7.png",
+      "rect": [
+        61,
+        64,
+        738,
+        757
+      ],
+      "size": 85
+    },
+    {
+      "id": "peking-duck-platter",
+      "name": "Peking duck platter",
+      "group": "Meals",
+      "src": "/assets/corkboard/images/89f33a3c545c47d906dc36b7.png",
+      "rect": [
+        902,
+        39,
+        806,
+        817
+      ],
+      "size": 85
+    }
+  ],
+  "houseSound": "/assets/corkboard/audio/279e741c839ea23903192d4d.mp3",
+  "postItSound": "/assets/corkboard/audio/68bf63f894673533e192ec14.mp3",
+  "postItRect": [
+    1214,
+    418,
+    219,
+    215
+  ],
+  "postItArt": "/assets/corkboard/images/a3d98abbd96c7786baad810c.png",
+  "postItPaperLuma": 199.0,
+  "pinPickerArt": "/assets/corkboard/images/3b9d5dff1349f5b31d9aa2d8.png",
+  "discardSound": "/assets/corkboard/audio/9883d8adada316114aed12d3.mp3"
+}

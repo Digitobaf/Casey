@@ -1,0 +1,466 @@
+{
+  "baseCommit": "6439ea29dc538e7bbcac7b03ed91bc836564d7da",
+  "sourcePack": {
+    "name": "lara-pet-v3-full.zip",
+    "sha256": "0e4f204cb8b2449a68b2c3f3cc514ebc578bf6a44b89a8661886fe2189b9dee0",
+    "version": 3,
+    "moves": 50,
+    "views": 120,
+    "localMedia": 144,
+    "displayScale": 0.65,
+    "firstPreviewScale": 0.5
+  },
+  "interactionChecks": {
+    "alphaHitTesting": true,
+    "clickReaction": true,
+    "dragToEdgeHangs": true,
+    "movingWindowCarriesLara": true,
+    "handstandPullUp": true,
+    "standsOnWindow": true,
+    "hiddenWindowMakesHerFall": true,
+    "targetWalkingAndTurning": true,
+    "pieMenuAndMute": true,
+    "backflipPhysics": true,
+    "pageErrors": []
+  },
+  "anchorChecks": [
+    {
+      "move": "handstand",
+      "hang": {
+        "view": "back",
+        "facing": -1,
+        "grip": [
+          78.4,
+          12.9
+        ],
+        "point": [
+          650,
+          470
+        ],
+        "edge": [
+          650,
+          470
+        ],
+        "scale": 0.65,
+        "frames": [
+          5,
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "fixedOriginSamples": [
+        [
+          599.105,
+          296.97,
+          0.65,
+          0.65
+        ],
+        [
+          599.105,
+          296.97,
+          0.65,
+          0.65
+        ],
+        [
+          599.105,
+          296.97,
+          0.65,
+          0.65
+        ],
+        [
+          599.105,
+          296.97,
+          0.65,
+          0.65
+        ]
+      ],
+      "final": {
+        "s": {
+          "opened": true,
+          "ready": true,
+          "x": 651.04,
+          "y": 468.115,
+          "facing": -1,
+          "move": "idle",
+          "view": "front",
+          "part": 0,
+          "frame": 5,
+          "falling": false,
+          "hanging": false,
+          "support": "wp",
+          "paused": false,
+          "muted": false,
+          "target": null,
+          "loading": false
+        },
+        "feet": [
+          1.6,
+          -2.9
+        ]
+      },
+      "climbGruntAtManifestFrame": true,
+      "fullGrabWithSounds": true,
+      "pageErrors": []
+    },
+    {
+      "move": "pull_up",
+      "hang": {
+        "view": "back",
+        "facing": 1,
+        "grip": [
+          78.4,
+          12.9
+        ],
+        "point": [
+          650,
+          470
+        ],
+        "edge": [
+          650,
+          470
+        ],
+        "scale": 0.65,
+        "frames": [
+          5,
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "fixedOriginSamples": [
+        [
+          593.515,
+          311.66,
+          0.65,
+          0.65
+        ],
+        [
+          593.515,
+          311.66,
+          0.65,
+          0.65
+        ],
+        [
+          593.515,
+          311.66,
+          0.65,
+          0.65
+        ],
+        [
+          593.515,
+          311.66,
+          0.65,
+          0.65
+        ]
+      ],
+      "final": {
+        "s": {
+          "opened": true,
+          "ready": true,
+          "x": 650.65,
+          "y": 471.105,
+          "facing": 1,
+          "move": "idle",
+          "view": "front",
+          "part": 0,
+          "frame": 5,
+          "falling": false,
+          "hanging": false,
+          "support": "wp",
+          "paused": false,
+          "muted": false,
+          "target": null,
+          "loading": false
+        },
+        "feet": [
+          1,
+          1.7
+        ]
+      },
+      "climbGruntAtManifestFrame": true,
+      "fullGrabWithSounds": true,
+      "pageErrors": []
+    },
+    {
+      "move": "ladder_top",
+      "hang": {
+        "view": "back",
+        "facing": -1,
+        "grip": [
+          78.4,
+          12.9
+        ],
+        "point": [
+          650,
+          470
+        ],
+        "edge": [
+          650,
+          470
+        ],
+        "scale": 0.65,
+        "frames": [
+          5,
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "fixedOriginSamples": [
+        [
+          582.79,
+          318.485,
+          0.65,
+          0.65
+        ],
+        [
+          582.79,
+          318.485,
+          0.65,
+          0.65
+        ],
+        [
+          582.79,
+          318.485,
+          0.65,
+          0.65
+        ],
+        [
+          582.79,
+          318.485,
+          0.65,
+          0.65
+        ]
+      ],
+      "final": {
+        "s": {
+          "opened": true,
+          "ready": true,
+          "x": 640.575,
+          "y": 478.515,
+          "facing": -1,
+          "move": "idle",
+          "view": "front",
+          "part": 0,
+          "frame": 6,
+          "falling": false,
+          "hanging": false,
+          "support": "wp",
+          "paused": false,
+          "muted": false,
+          "target": null,
+          "loading": false
+        },
+        "feet": [
+          -14.5,
+          13.1
+        ]
+      },
+      "climbGruntAtManifestFrame": true,
+      "fullGrabWithSounds": true,
+      "pageErrors": []
+    }
+  ],
+  "windowNavigationAndSoundChecks": {
+    "actualDoubleClickWindowEdge": true,
+    "approachWallClimbHangAndHandstand": true,
+    "standsAtWindowTop": true,
+    "closeReopenKeepsPosition": true,
+    "manifestSoundsAtLowVolume": true,
+    "drawFireHolster": true,
+    "pageErrors": []
+  },
+  "sheetChecks": {
+    "errors": [],
+    "failed": [],
+    "views": 120
+  },
+  "installer": {
+    "freshInstallAndV2UpgradePassed": true,
+    "allHtmlIncludingProtectedMainUnchanged": true,
+    "existingProgramsServerPrivateFilesAndPreviousMediaRecordsUnchanged": true,
+    "newerUnrelatedLoaderBytesPreserved": true,
+    "corruptCodeRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true,
+    "unknownLaraCodeRefused": true,
+    "windowsZipPickerReviewedButNotExecutedOnLinux": true,
+    "all144MediaHashesVerified": true
+  },
+  "privacy": {
+    "publicKitContainsNoGameArtOrAudio": true,
+    "localArtworkIgnoredByGit": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 8ccfc84d0c89413fd1a6c7f788fa45114e3ac028 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 65995,
+    "sha256": "c68b03fa9bc349399f08a0cc00cf1f040b863ecc295ddb901819ad5c727ad008"
+  },
+  "directionAndGroundChecks": [
+    {
+      "facing": -1,
+      "screenDirections": [
+        {
+          "move": "sidestep_left",
+          "dx": -10.529999999999973,
+          "view": "front"
+        },
+        {
+          "move": "sidestep_right",
+          "dx": 10.529999999999973,
+          "view": "front"
+        },
+        {
+          "move": "jump_left",
+          "dx": -39,
+          "view": "front"
+        },
+        {
+          "move": "jump_right",
+          "dx": 39.0,
+          "view": "front"
+        },
+        {
+          "move": "shimmy_left",
+          "dx": -9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "shimmy_right",
+          "dx": 9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "monkey_shimmy_left",
+          "dx": -9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "monkey_shimmy_right",
+          "dx": 9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "ladder_left",
+          "dx": -9.165000000000077,
+          "view": "back"
+        },
+        {
+          "move": "ladder_right",
+          "dx": 11.310000000000286,
+          "view": "back"
+        }
+      ],
+      "sideWalkingMirrorsCorrectly": true,
+      "crawlPickupSolePlane": true,
+      "pickupAhaAt15": true,
+      "ladderUpReachesEdgeAndGrabs": true,
+      "ladderDownDy": 149.79899999999998,
+      "expectedDy": 149.799,
+      "pageErrors": []
+    },
+    {
+      "facing": 1,
+      "screenDirections": [
+        {
+          "move": "sidestep_left",
+          "dx": -10.529999999999973,
+          "view": "front"
+        },
+        {
+          "move": "sidestep_right",
+          "dx": 10.529999999999973,
+          "view": "front"
+        },
+        {
+          "move": "jump_left",
+          "dx": -39,
+          "view": "front"
+        },
+        {
+          "move": "jump_right",
+          "dx": 39.0,
+          "view": "front"
+        },
+        {
+          "move": "shimmy_left",
+          "dx": -9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "shimmy_right",
+          "dx": 9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "monkey_shimmy_left",
+          "dx": -9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "monkey_shimmy_right",
+          "dx": 9.360000000000014,
+          "view": "back"
+        },
+        {
+          "move": "ladder_left",
+          "dx": -9.165000000000077,
+          "view": "back"
+        },
+        {
+          "move": "ladder_right",
+          "dx": 11.310000000000286,
+          "view": "back"
+        }
+      ],
+      "sideWalkingMirrorsCorrectly": true,
+      "crawlPickupSolePlane": true,
+      "pickupAhaAt15": true,
+      "ladderUpReachesEdgeAndGrabs": true,
+      "ladderDownDy": 149.79899999999998,
+      "expectedDy": 149.799,
+      "pageErrors": []
+    }
+  ],
+  "pistolSoundCorrection": "See tools/lara-pistol-sounds/VERIFICATION.json for targeted all-view sound and selective-updater checks."
+}

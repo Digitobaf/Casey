@@ -1,0 +1,18 @@
+{
+  "originalPngChecksumsVerified": 50,
+  "all50ImagesLoad": true,
+  "nameAndPortraitStayPaired": true,
+  "tenDistinctPatronsPerDayOver200Seeds": true,
+  "all50AppearInGeneratedDays": true,
+  "seededGenerationRemainsDeterministic": true,
+  "childrenHaveLowerVisibleHeights": true,
+  "adultsHaveVariedHeights": true,
+  "allPortraitsPreserveAspectRatio": true,
+  "allVisibleBottomEdgesMeetCounter": true,
+  "alexOpaqueBackgroundDisplayClippedWithoutFileChanges": true,
+  "legacyWaitingRequestsGainPortraitsWithoutLosingBookCardOrDraft": true,
+  "completedNamesAndDecisionsPreserved": true,
+  "reloadKeepsPortraitIdentities": true,
+  "unrelatedStorageUnchanged": true,
+  "pageErrors": []
+}

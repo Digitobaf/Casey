@@ -1,0 +1,86 @@
+{
+  "separateMockup": true,
+  "approvedHTMLRetainedByteForByte": true,
+  "approvedWalkingCodeFramesCadenceAndAnchorsUnchanged": true,
+  "missingOrModifiedSourcesStopBeforeWrite": true,
+  "unknownFilesRetained": true,
+  "identicalRebuildSafe": true,
+  "allSixAnimalsUseMultiplePosesAndTakeSteps": true,
+  "distinctRenderedFrames": 46,
+  "nativePeteIdleGestureObserved": true,
+  "feetAndShadowsUseGroundAnchors": [
+    {
+      "id": "cow",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    },
+    {
+      "id": "sheep",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    },
+    {
+      "id": "hen",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    },
+    {
+      "id": "hen2",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    },
+    {
+      "id": "horse",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    },
+    {
+      "id": "dog",
+      "feetAtGround": true,
+      "opaqueFoot": true,
+      "onYard": true
+    }
+  ],
+  "pauseResumeAndResetWork": true,
+  "fourDirectionWalkingDisplacements": [
+    {
+      "key": "ArrowDown",
+      "dx": 8.991008991008982,
+      "dy": 4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowUp",
+      "dx": -8.991008991008982,
+      "dy": -4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowRight",
+      "dx": 8.991008991008982,
+      "dy": -4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowLeft",
+      "dx": -8.991008991008982,
+      "dy": 4.495504495504491,
+      "distance": 10.052253645103951
+    }
+  ],
+  "noStorageWritesEvenWhenTypingAndLogging": true,
+  "opensDirectlyInYard": true,
+  "silentVisualMockup": true,
+  "offlineNoExternalRequests": true,
+  "noPageErrors": true,
+  "limitations": [
+    "Dog frames are cut from compressed owner-supplied footage.",
+    "Short selected-pose cycles are a visual draft; feeding, pickups, diary and hot-spring flow are not added."
+  ],
+  "sharedPackageChecksumVerificationPassed": true
+}

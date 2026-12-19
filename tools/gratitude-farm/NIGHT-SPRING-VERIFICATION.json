@@ -1,0 +1,112 @@
+{
+  "generatedNightArtSha256": "33e3898095c6c0fc85ddb26c3450a0e77011b57f9e7a1b60380969fa7ab2f4bb",
+  "peteCapVisibleInFrontOfLeftDoor": 140,
+  "fixedDoorHinges": true,
+  "doorLeavesKeepFullHeight": true,
+  "outwardDoorPixels": 36,
+  "unchangedWallPixelsOutsideSwing": 0,
+  "closedDoorBackgroundDifferences": 0,
+  "seamlessEntryWithoutBlackout": true,
+  "minimumEntryFramePeakBrightness": 245,
+  "visibleJumpArcObserved": true,
+  "jumpAndSplashCuesPlayOnce": true,
+  "dogRestActivities": [
+    "lying",
+    "rolling_over",
+    "belly_up",
+    "rolling_back",
+    "rising",
+    "standing",
+    "idle",
+    "lowering"
+  ],
+  "dogRestPoses": [
+    "calm_dog_87",
+    "calm_dog_86",
+    "calm_dog_95",
+    "calm_dog_96",
+    "calm_dog_97",
+    "calm_dog_98",
+    "calm_dog_91",
+    "calm_dog_92",
+    "calm_dog_93",
+    "calm_dog_94",
+    "calm_dog_85",
+    "calm_dog_82",
+    "calm_dog_81",
+    "calm_dog_3",
+    "calm_dog_65",
+    "calm_dog_66",
+    "calm_dog_67"
+  ],
+  "dogRestGroundPositionStable": true,
+  "dogRestIsSilent": true,
+  "risingSteamPixelCentroids": {
+    "first": {
+      "weight": 3910.999999999999,
+      "y": 20.320889798005634
+    },
+    "second": {
+      "weight": 4855.999999999999,
+      "y": 18.381589785831967
+    }
+  },
+  "brightPoolAgainstDarkSurroundings": {
+    "pool": 227.8399999999998,
+    "path": 49.16055555555557
+  },
+  "noRecordedSceneVideo": true,
+  "savedBeforeDeparture": true,
+  "entryPhases": [
+    "arrival",
+    "approach",
+    "waiting_at_door",
+    "opening_doors",
+    "entering_hut",
+    "closing_doors",
+    "changing",
+    "preparing_jump",
+    "jumping_into_water",
+    "settling_in_water"
+  ],
+  "approvedWalkingPosesObserved": [
+    "up0",
+    "up1",
+    "up2",
+    "up3",
+    "up4",
+    "up5",
+    "up6",
+    "up7"
+  ],
+  "entersOpenDoorAndDisappearsInside": true,
+  "doorsCloseBeforeBathing": true,
+  "calmBathingPosesObserved": [
+    "day_bath1",
+    "day_bath2",
+    "day_bath7"
+  ],
+  "fixedBathPosition": [
+    217,
+    139
+  ],
+  "dogRestsOnRoadBesidePool": [
+    280,
+    210
+  ],
+  "stillWaterPixelComparison": {
+    "changedPixels": 0,
+    "totalPixels": 300,
+    "meanChannelDifference": 0
+  },
+  "waterCoversLowerBody": {
+    "red": 212.45833333333334,
+    "blue": 253.45833333333334
+  },
+  "waterStaysStill": true,
+  "steamAnimates": true,
+  "stillBathingAfterTwelveSimulatedHours": true,
+  "noAnimationStorageWrites": true,
+  "doorAndSplashCuesPlayOnce": true,
+  "noPageErrors": true
+}

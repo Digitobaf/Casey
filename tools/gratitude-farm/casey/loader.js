@@ -1,0 +1,3 @@
+/* BEGIN CASEY GRATITUDE FARM MODULE LOADER v1 */
+(()=>{function load(){if(window!==window.top||!document.getElementById('screen')||document.getElementById('caseyGratitudeFarmModule'))return;const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/apps/gratitude-farm-host.css';css.id='caseyGratitudeFarmStyles';document.head.append(css);const script=document.createElement('script');script.src='/assets/apps/gratitude-farm-host.js';script.id='caseyGratitudeFarmModule';document.head.append(script);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load,{once:true});else load();})();
+/* END CASEY GRATITUDE FARM MODULE LOADER v1 */

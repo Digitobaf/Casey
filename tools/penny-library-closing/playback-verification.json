@@ -1,0 +1,49 @@
+{
+  "allTenFinalRecordingsDecodedInChromium": [
+    {
+      "file": "assets/sounds/closing-more/294504bf7597326a0c8ffdcd.mp3",
+      "duration": 3.84
+    },
+    {
+      "file": "assets/sounds/closing/close 3 a.mp3",
+      "duration": 2.873469387755102
+    },
+    {
+      "file": "assets/sounds/closing-more/6b2cb700905a761d3a063d88.mp3",
+      "duration": 3.1085714285714285
+    },
+    {
+      "file": "assets/sounds/closing/close 3 b.mp3",
+      "duration": 1.436734693877551
+    },
+    {
+      "file": "assets/sounds/closing-more/76612aaf33344aeb1ee09753.mp3",
+      "duration": 4.963265306122449
+    },
+    {
+      "file": "assets/sounds/closing/close 3 c.mp3",
+      "duration": 2.220408163265306
+    },
+    {
+      "file": "assets/sounds/closing-more/55a9ae54f6ad59b5a89cde99.mp3",
+      "duration": 2.403265306122449
+    },
+    {
+      "file": "assets/sounds/closing/close 3 d.mp3",
+      "duration": 1.3322448979591837
+    },
+    {
+      "file": "assets/sounds/closing-more/67029ffb0be780add3b46ee9.mp3",
+      "duration": 3.5787755102040815
+    },
+    {
+      "file": "assets/sounds/closing/close 3 e.mp3",
+      "duration": 1.906938775510204
+    }
+  ],
+  "unmodifiedClosingSequenceVerifiedForElevenDays": true,
+  "orderFirstThenSecondThenOneRotatingFinal": true,
+  "teaAppearsAfterFirstAndDuringSecond": true,
+  "existingSavedCursorBehaviorRetained": true,
+  "pageErrors": []
+}

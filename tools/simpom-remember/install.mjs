@@ -1,0 +1,15 @@
+/* Install a remembered local music folder without replacing newer chat/Tama code. */
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+export function install(root,{failAfterWrites=Infinity}={}){
+ const payload=path.join(root,'updates/simpom-remember-v1'),config=JSON.parse(fs.readFileSync(path.join(payload,'install.json'),'utf8')),writes=new Map();
+ for(const f of config.runtime){if(!['aim-local/simpom-music.mjs','assets/apps/simpom/catalog-music.js'].includes(f.path))throw Error('Invalid runtime path.');const bytes=fs.readFileSync(path.join(payload,f.path));if(sha(bytes)!==f.sha256)throw Error('Incomplete update: '+f.path+'. No app code was changed.');const dest=path.join(root,f.path);if(fs.existsSync(dest)&&!f.allowed.includes(sha(fs.readFileSync(dest))))throw Error('Newer installed music code needs reconciliation: '+f.path+'. No app code was changed.');if(f.required&&!fs.existsSync(dest))throw Error('Choose your existing Casey folder. No app code was changed.');writes.set(dest,bytes);}
+ const serverPath=path.join(root,'aim-local/server.mjs');let server=fs.readFileSync(serverPath,'utf8');
+ for(const p of config.serverPatches){if(server.includes(p.after))continue;if(server.split(p.before).length!==2)throw Error('The installed helper has newer changes this update cannot safely merge. No app code was changed.');server=server.replace(p.before,p.after);}writes.set(serverPath,Buffer.from(server));
+ const changes=[...writes].filter(([p,b])=>!fs.existsSync(p)||!fs.readFileSync(p).equals(b));if(!changes.length){console.log('Done. Remembered music folders are already installed.');return;}
+ const backup=path.join(root,'_migration-backups','simpom-remember-'+Date.now()),old=new Map();fs.mkdirSync(backup,{recursive:true});
+ for(const[p]of changes){const bytes=fs.existsSync(p)?fs.readFileSync(p):null;old.set(p,bytes);if(bytes!==null){const to=path.join(backup,path.relative(root,p));fs.mkdirSync(path.dirname(to),{recursive:true});fs.writeFileSync(to,bytes);}}
+ let count=0;try{for(const[p,b]of changes){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,b);if(++count>=failAfterWrites)throw Error('Simulated copy failure.');}}catch(error){for(const[p,b]of old){if(b===null){if(fs.existsSync(p))fs.unlinkSync(p);}else fs.writeFileSync(p,b);}throw Error(error.message+' Original app code was restored.');}
+ console.log('Done. Restart Start AIM.cmd, then reload Casey in Firefox.');console.log('In SimPom Build, click Music and choose your folder once. Casey will remember it after closing or restarting.');console.log('Music stays in its existing folder. Prior code was backed up under _migration-backups.');
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){try{install(path.resolve(process.argv[2]||path.join(path.dirname(fileURLToPath(import.meta.url)),'../..')));}catch(error){console.error(error.message);process.exitCode=1;}}

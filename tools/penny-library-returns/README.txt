@@ -1,0 +1,15 @@
+PENNY LIBRARY - RETURNS AND ENDING AUDIO REPAIR
+
+Extract into your existing Casey's Room folder, keeping subfolders and replacing included updater files when asked. Run Add Penny Library Returns Station.cmd. Wait for Done, then Ctrl+F5 on the whole Casey page and reopen Penny Library. Keep your current launcher and localhost address.
+
+Randomly 2, 3 or 4 checked-out books arrive during each day, with the supplied book thud. Once the final closing line finishes, click the tea to turn left to the returns station. Click the leather bag to reveal the stack. Click a spine to open the supplied return slip, then type its title and borrower name into the returns terminal, pressing Enter after each. A correct return changes the catalog to AVAILABLE, gives the terminal's green CHECKED IN signal and supplied soft-click confirmation sound and removes that book and its slip. Wrong entries leave the book checked out.
+
+Return slips can be dragged without a title bar. The card number is printed for reference; only title and name are required. Paper flip audio is reused. Escape closes a slip; Escape again, Right Arrow outside a typing field, or the far right edge turns back to the lending window. Queued books, the stack, typed return details, checked-in inventory and the selected station survive reloads. Unprocessed books remain for later days. New approved loans retain the actual borrower's name and card. Existing checked-out catalog books begin with a borrower drawn from the existing patron list.
+
+The supplied returns scene and return slip image remain byte-for-byte original. The wood surrounding the paper is masked during rendering. Both stations fill the same existing window, and reduced motion is respected.
+
+The update includes the ending-audio repair: the five new final recordings alternate with the original five, so a new final line is selected within two completed days instead of waiting through five original lines. Closing sounds 1 and 2, tea timing and the saved cycle position are retained. It works with or without the previous closing add-on.
+
+The installer adds two script registrations to the actual game HTML and six small hooks to the actual game.js for shared inventory, approved-loan recording, return sounds, closing recovery and the book's existing parent container. It extends the closing variants array in the actual config, adds separate returns modules and required media, and merges only relevant manifest records. Every other installed code byte is preserved. No replacement HTML, config or game.js is distributed. The four current host/window controllers, resizing, dragging, main Casey HTML, loader, other apps and existing browser save keys are not replaced. Returns have their own storage key alongside the existing game save.
+
+No backups or media downloads are created. Repeat installation makes no changes. Unfamiliar code stops before writes; write failures restore previous bytes. When Casey is running, the updater verifies the served config, closing MP3s, HTML, game hooks, returns modules and supplied media.

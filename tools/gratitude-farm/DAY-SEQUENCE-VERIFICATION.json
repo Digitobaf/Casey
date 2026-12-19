@@ -1,0 +1,144 @@
+{
+  "approvedPeteWalkUnchanged": true,
+  "approvedChickenPixelsAnchorsCyclesCadenceRetained": true,
+  "newCalmSpriteChecksumsVerified": 61,
+  "suppliedWavBytesUnchanged": true,
+  "bootStartsWithoutInput": true,
+  "complete14SecondBootBeforeTitle": true,
+  "earlyEnterCannotSkipBootOrIntro": true,
+  "oneRecordedPromptWithNoAddedOverlay": true,
+  "noNewGameOrContinueMenu": true,
+  "startOpensFarmDirectly": true,
+  "startsWateringTomatoesFromOutsideBothBeds": true,
+  "lowerWaterDropletsPreserved": true,
+  "referenceWaterReachesTomatoFoliage": true,
+  "tenMinuteRoamingWithNoStructureOrCropFootprintCrossings": true,
+  "animalTravelBounds": {
+    "cow": [
+      106.87139098398185,
+      254.93170194989298,
+      100.50416952838842,
+      161.73166467458302
+    ],
+    "sheep": [
+      149.40332086076387,
+      276.8400160466125,
+      101.33865759895816,
+      212.6217552243106
+    ],
+    "hen": [
+      137.1207952022588,
+      265.5983667828091,
+      115.06363542099871,
+      214.5816277532902
+    ],
+    "dog": [
+      146,
+      146,
+      148,
+      148
+    ]
+  },
+  "fourDirectionWalking": [
+    {
+      "key": "ArrowUp",
+      "dx": -8.991008991008982,
+      "dy": -4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowDown",
+      "dx": 8.991008991008982,
+      "dy": 4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowLeft",
+      "dx": -8.991008991008982,
+      "dy": 4.495504495504491,
+      "distance": 10.052253645103951
+    },
+    {
+      "key": "ArrowRight",
+      "dx": 8.991008991008982,
+      "dy": -4.495504495504491,
+      "distance": 10.052253645103951
+    }
+  ],
+  "onlyCalmAllowedPosesObserved": [
+    "calm_cow_9",
+    "calm_sheep_33",
+    "calm_chicken_8",
+    "calm_dog_3",
+    "calm_cow_10",
+    "calm_sheep_34",
+    "calm_chicken_7",
+    "calm_chicken_6",
+    "calm_cow_7",
+    "calm_sheep_35",
+    "calm_cow_8",
+    "calm_sheep_36",
+    "calm_sheep_37",
+    "calm_chicken_2",
+    "calm_cow_1",
+    "calm_dog_65",
+    "calm_dog_66",
+    "calm_dog_67",
+    "calm_sheep_32",
+    "calm_sheep_48",
+    "calm_sheep_49",
+    "calm_sheep_50",
+    "calm_sheep_51",
+    "calm_sheep_52",
+    "calm_cow_2",
+    "calm_sheep_47",
+    "calm_chicken_3",
+    "calm_cow_3",
+    "calm_chicken_4",
+    "calm_cow_4",
+    "calm_chicken_5",
+    "calm_cow_5",
+    "calm_cow_6",
+    "calm_chicken_1",
+    "calm_chicken_15",
+    "calm_chicken_16",
+    "calm_chicken_17",
+    "calm_chicken_18",
+    "calm_chicken_19",
+    "calm_chicken_20"
+  ],
+  "allThreeJoysAndCareComplete": true,
+  "henHiddenOnlyWhileHeld": true,
+  "pickupFramesObserved": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "chickenHasPickupSetDownHeartWithoutFeed": true,
+  "dogFollowsPete": true,
+  "footfallsAtOriginalPitch": true,
+  "footfallsStopWhenWalkingStops": true,
+  "referenceSetDownReplacesGuessedCue": true,
+  "saveFailureRetainsTextAndStopsDeparture": true,
+  "savesBeforeSpring": true,
+  "oneHistoryEntry": true,
+  "remainsBathingAfter21Seconds": true,
+  "renderedHutDoorEntryUsesApprovedWalk": true,
+  "nightSpringUsesOriginalBathSprites": true,
+  "wholeOutputMuteWorks": true,
+  "exportContainsLoggedDay": true,
+  "diaryReturnWorks": true,
+  "oldStorageRetained": true,
+  "onlyJournalKeyWritten": true,
+  "savedDayReopensInSpringWithoutDuplicate": true,
+  "explicitNewEntryRetainsHistory": true,
+  "noPageErrors": true,
+  "noExternalRequests": true,
+  "limitations": [
+    "Cow, sheep and dog selected calm cycles still require owner visual approval.",
+    "Chicken set-down is processed reference audio, not a clean source stem.",
+    "Pete action cutouts retain original video compression.",
+    "The spring is a recreated scene, not an emulated game map."
+  ]
+}

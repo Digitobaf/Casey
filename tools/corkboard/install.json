@@ -1,0 +1,122 @@
+{
+  "files": [
+    {
+      "path": "assets/apps/corkboard.js",
+      "bytes": 30181,
+      "sha256": "00cf1511ac3ec26fcc017f93b0226205990c203445ae6f90017e8dd5e3c85884",
+      "allowed": [
+        "807c9e63bd62e63a6d1ee88e60b6325f9fe8664dbb1cea89638c5ae1240115bd"
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.css",
+      "bytes": 7977,
+      "sha256": "c535f617d940456465fb84ef2b3bed2c465b4c06afe124d959359bddccb6184e",
+      "allowed": [
+        "4e3cdc78ee476d08ac6616b785bfcfc9c3105a1528ab151a6b1c3d1ee9dc8e50"
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.json",
+      "bytes": 12730,
+      "sha256": "ad81d107ecd0708af796322c31b2036af1c8ea9c9b7ab3a34fc3dd19ceede2f5",
+      "allowed": [
+        "16b164e46c51d5773fad91f548cbf6e0ba8cb041d3ca7cac23c8c6ab0a349fcd"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "path": "assets/corkboard/images/e43d6033b362e59cb23c0e3d.png",
+      "sha256": "e43d6033b362e59cb23c0e3d71da34a96f1823c8b51680b10d9e919681098da1",
+      "bytes": 2023959,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/98a3d2a00337a0c13bdad3e3.png",
+      "sha256": "98a3d2a00337a0c13bdad3e3a908a954046e681c7cd3a13c0d2134ba2e0e67f5",
+      "bytes": 2738265,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/39af58d19308282d15750f0e.png",
+      "sha256": "39af58d19308282d15750f0e4449c3b203884b4bd541a0961d3ff598972af3db",
+      "bytes": 1461332,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/c47602659e7b3817ff9f7875.png",
+      "sha256": "c47602659e7b3817ff9f7875307e0591188fb00fc8e8f71935b2e24c170e6f91",
+      "bytes": 936618,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/eedf5e21ddea083f5efdd2fe.png",
+      "sha256": "eedf5e21ddea083f5efdd2fefdfe9afc59689abdb76218ba7243b63d4ad45f18",
+      "bytes": 1467333,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/e237d1194f7d8c731ea57a79.png",
+      "sha256": "e237d1194f7d8c731ea57a79bae8a95870339686bc623c16119b178e4f164ded",
+      "bytes": 1662106,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/d6af96d7f7c80940d44170dc.png",
+      "sha256": "d6af96d7f7c80940d44170dcb3b1e08c2cc93f807afcd136e54bfc48b65d0345",
+      "bytes": 2632831,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/c0f01e6893399a849bdfb36a.png",
+      "sha256": "c0f01e6893399a849bdfb36a9bf29e4bb95b55962e371ac890f1d0279a7178fb",
+      "bytes": 1279578,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/f03ccb24691910e907863ad4.png",
+      "sha256": "f03ccb24691910e907863ad4712fa83569be8d5ad1da2e34d06b809f4b85d537",
+      "bytes": 1187065,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/3f39da3f5c45d3130915af88.png",
+      "sha256": "3f39da3f5c45d3130915af881cad0741a0f585d75d61043b0e9beeb4e5030973",
+      "bytes": 1092984,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/00d317e286c0e17bb602dc48.png",
+      "sha256": "00d317e286c0e17bb602dc48bbcf3800651405e442fcc54ea2237f51d55119f7",
+      "bytes": 3886221,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/audio/1118f13c7aea5cb326ee201d.mp3",
+      "sha256": "1118f13c7aea5cb326ee201d2773fc61aa72b1d9d9c5a7f5e8f9255d33b41a9e",
+      "bytes": 29184,
+      "mime": "audio/mpeg"
+    },
+    {
+      "path": "assets/corkboard/audio/279e741c839ea23903192d4d.mp3",
+      "sha256": "279e741c839ea23903192d4d4874f4b426972d6cca35f190bf342ebb893c8e0c",
+      "bytes": 13293,
+      "mime": "audio/mpeg"
+    },
+    {
+      "path": "assets/corkboard/audio/68bf63f894673533e192ec14.mp3",
+      "sha256": "68bf63f894673533e192ec148d2dcc010fc3a05b51b7c4e711fdb394f9cbaa47",
+      "bytes": 13056,
+      "mime": "audio/mpeg"
+    }
+  ],
+  "font": {
+    "path": "assets/corkboard/fonts/e030248401c456e1687abdac.ttf",
+    "sha256": "e030248401c456e1687abdac3b255127f38ae37abad6e841d245ee1c72cb0223",
+    "bytes": 62708,
+    "mime": "font/ttf",
+    "source": "Webcomic.ttf"
+  },
+  "loaderSha256": "fa29558a1d15ae6877449a1c6333512825232bd399ab08fd442fa376d8f2d7ed"
+}

@@ -1,0 +1,22 @@
+{
+  "outwardDragFromDefaultMaximumNowGrows": true,
+  "visibleGripHitPointActuallyDragged": true,
+  "enlargedSceneScrollsWithMouseWheel": true,
+  "draggingInwardShrinksAgain": true,
+  "firstOutwardGrowthPx": 91.3,
+  "escapesTransformedAndClippedDesktop": true,
+  "preUpdateWindowOpensLargerOnce": true,
+  "titleDoubleClickExpandsAndRestores": true,
+  "realCornerDragGrowsBeyondDesktop": true,
+  "keyboardResizeWorks": true,
+  "viewportDragUsesUnscaledCoordinates": true,
+  "sameIframeDocumentAndPartialTitleRetained": true,
+  "escapeClosesSlipBeforeRestoringDesktop": true,
+  "minimizeRemovesTopLayerAndRestoreKeepsLiveGame": true,
+  "windowModeSizeAndDraftPersistAcrossReload": true,
+  "mobileStaysWithinViewport": true,
+  "smallPhysicalWidth": 341,
+  "resizedPhysicalWidth": 549.7,
+  "expandedPhysicalWidth": 978.9,
+  "pageErrors": []
+}

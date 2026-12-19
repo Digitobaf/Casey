@@ -1,0 +1,30 @@
+[
+  {
+    "before": "RENEWALS_PER_DAY=2;",
+    "after": "RENEWALS_PER_DAY=2;\nwindow.PennyLibraryReturns?.registerCatalog(checked,coKeys);"
+  },
+  {
+    "before": "state.results.push(result);",
+    "after": "state.results.push(result);if(choice==='APPROVED')window.PennyLibraryReturns?.recordLoan(p,state.day,state.index);"
+  },
+  {
+    "before": "C.sounds?.paper,...(C.sounds?.notInCatalog",
+    "after": "C.sounds?.paper,C.sounds?.returnThud,C.sounds?.returnCheckIn,...(C.sounds?.notInCatalog"
+  },
+  {
+    "before": "window.PennyLibrary=Object.freeze({getCatalogInfo:",
+    "after": "window.PennyLibrary=Object.freeze({playReturnThud:()=>sounds.play('returnThud'),playReturnPaper:()=>sounds.play('paper'),playReturnCheckIn:()=>sounds.play('returnCheckIn'),getCatalogInfo:"
+  },
+  {
+    "before": "if(state.completed){state.stage='summary';if(state.closingAudio?.teaVisible===false){state.closingAudio.teaVisible=true;state.closingAudio.status='interrupted';}}",
+    "after": "if(state.completed){state.stage='summary';if(state.closingAudio&&(state.closingAudio.teaVisible===false||state.closingAudio.status==='started')){state.closingAudio.teaVisible=true;state.closingAudio.status='interrupted';}}"
+  },
+  {
+    "before": "$('.booth-stage').insertBefore(loanBook,$('.terminal-foreground'));",
+    "after": "$('.terminal-foreground').parentNode.insertBefore(loanBook,$('.terminal-foreground'));"
+  },
+  {
+    "before": "if(slot==='checkedOut'){for(const k of coKeys){used.delete(k);used.served?.delete(k);}used.coRound=(used.coRound||1)+1;}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;}\n  options=pool();",
+    "after": "if(slot==='checkedOut'){options=catalog.filter(b=>coKeys.has(titleKey(b.title))&&!pending.has(titleKey(b.title)));}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;options=pool();}"
+  }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pete — walking comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#252e27;color:#f2eee0;font:16px/1.5 system-ui,sans-serif}main{max-width:1348px;margin:auto;padding:24px}h1{font-size:24px;margin:0 0 6px}p{margin:0 0 16px}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}button,select{font:inherit;padding:6px 10px;background:#e8e5d6;color:#252e27;border:1px solid #929a83;border-radius:3px}button:disabled{opacity:.5}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffd879;outline-offset:3px}.views{display:grid;grid-template-columns:1fr 1fr;gap:20px}figure{margin:0}figcaption{margin-bottom:8px}canvas{display:block;max-width:100%;aspect-ratio:4/3;image-rendering:pixelated;background:#111}#detail{min-height:1.5em;color:#d0d7bb}#timeline{width:min(480px,100%)}small{display:block;color:#d0d7bb;margin-top:18px}@media(max-width:720px){.views{grid-template-columns:1fr}main{padding:14px}}
+</style>
+<main>
+ <h1>Pete’s walking comparison</h1>
+ <p>This is a separate movement test. The farm preview stays as it is.</p>
+ <div class="controls">
+  <label>Movement <select id="clip" disabled><option value="front">Front run</option><option value="back">Back walk</option></select></label>
+  <button id="play" disabled>Pause</button><button id="previous" disabled aria-label="Previous frame">Previous frame</button><button id="next" disabled aria-label="Next frame">Next frame</button>
+  <label>Speed <select id="speed" disabled><option value="1">100%</option><option value="0.5">50%</option><option value="0.25">25%</option></select></label>
+  <label><input id="marker" type="checkbox" checked> Ground marker</label>
+ </div>
+ <div class="views">
+  <figure><figcaption>Original game footage</figcaption><canvas id="reference" width="320" height="240" aria-label="Original game footage"></canvas></figure>
+  <figure><figcaption>Complete game sprites — movement test</figcaption><canvas id="candidate" width="320" height="240" aria-label="Complete game sprites"></canvas></figure>
+ </div>
+ <div class="controls"><label>Frame <input id="timeline" type="range" min="0" max="15" value="0" disabled></label><output id="counter"></output></div>
+ <p id="detail" role="status">Preparing the local footage…</p>
+ <small>Both views share one clock. Pause or step through the frames to compare Pete’s legs and arms. The right view uses the supplied PNGs with their full silhouettes; its ground scroll follows the recorded movement. This checks the available front and back views only. It does not establish all eight travel directions. No sound, journal data or other app is loaded.</small>
+</main>
+<script>const DATA=__DATA__;</script>
+<script>__APP__</script>
+</html>

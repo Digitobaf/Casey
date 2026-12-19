@@ -1,0 +1,10 @@
+{
+  "matchesMgbaXpChrome": true,
+  "dragging": true,
+  "maximizeRestore": true,
+  "minimizePausesFarm": true,
+  "closeReopenRetainsTypedJoy": true,
+  "keyboardResize": true,
+  "gameFillsWindowAtEverySize": true,
+  "noPageErrors": true
+}

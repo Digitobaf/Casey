@@ -1,0 +1,44 @@
+{
+  "contactSamples": [
+    {
+      "id": "cow",
+      "animal": {
+        "x": 201.25688621990113,
+        "y": 146.37155689004942,
+        "flip": false
+      },
+      "farmer": {
+        "x": 222,
+        "y": 156,
+        "flip": false
+      },
+      "brush": {
+        "x": 208,
+        "y": 132
+      },
+      "contactAlpha": 255,
+      "side": "right_flank"
+    },
+    {
+      "id": "sheep",
+      "animal": {
+        "x": 223.94530626013923,
+        "y": 174.52734686993037,
+        "flip": true
+      },
+      "farmer": {
+        "x": 210,
+        "y": 180,
+        "flip": true
+      },
+      "brush": {
+        "x": 224,
+        "y": 156
+      },
+      "contactAlpha": 255,
+      "side": "left_flank"
+    }
+  ],
+  "brushTouchesOpaqueBodyAwayFromMuzzle": true,
+  "noPageErrors": true
+}

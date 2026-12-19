@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "changes": [
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "art/returns-plaque/71e9cf2de5edef09c13b6f77.webp",
+      "after": "art/returns-plaque/9c1dec8a3f09769bb598b77b.webp"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/apps/penny-library/assets/art/returns-plaque/9c1dec8a3f09769bb598b77b.webp",
+      "bytes": 432078,
+      "sha256": "9c1dec8a3f09769bb598b77b4a01eaebdb5c392356f75bf610918a3ea41f7507",
+      "mime": "image/webp"
+    }
+  ]
+}

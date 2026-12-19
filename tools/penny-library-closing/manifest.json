@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "target": "assets/apps/penny-library/assets/config.js",
+  "assets": [
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing-more/294504bf7597326a0c8ffdcd.mp3",
+      "bytes": 78377,
+      "sha256": "294504bf7597326a0c8ffdcd0f3109a1c43f3df80737fad7bca6284bceaf4aea",
+      "mime": "audio/mpeg",
+      "sourceName": "NC 1.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing-more/6b2cb700905a761d3a063d88.mp3",
+      "bytes": 66674,
+      "sha256": "6b2cb700905a761d3a063d881aa63501f16d6855c1095ea37e54864a5d00ae71",
+      "mime": "audio/mpeg",
+      "sourceName": "NC 2.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing-more/76612aaf33344aeb1ee09753.mp3",
+      "bytes": 96349,
+      "sha256": "76612aaf33344aeb1ee0975333c97bb343bb734c0e9728f83f5cf81f5ca9021b",
+      "mime": "audio/mpeg",
+      "sourceName": "NC 3.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing-more/55a9ae54f6ad59b5a89cde99.mp3",
+      "bytes": 55389,
+      "sha256": "55a9ae54f6ad59b5a89cde9926c26546a53e88d4d6ed1a102cdeb976cb4acb68",
+      "mime": "audio/mpeg",
+      "sourceName": "NC 4.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/closing-more/67029ffb0be780add3b46ee9.mp3",
+      "bytes": 74197,
+      "sha256": "67029ffb0be780add3b46ee90e67c5e6156d7b0c806be5261c371419c64ef158",
+      "mime": "audio/mpeg",
+      "sourceName": "NC 5.mp3"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "onlyBoardCodeConfigAndTwoSoundsInstalled": true,
+  "onlyNewSoundRecordsMerged": true,
+  "fontLoaderHtmlOtherAppsAndPrivateFilesPreserved": true,
+  "corruptPayloadRejectedBeforeWrites": true,
+  "failedWritesRolledBack": true,
+  "idempotent": true,
+  "unknownLocalCodePreserved": true,
+  "noFontOrExistingArtworkInKit": true
+}

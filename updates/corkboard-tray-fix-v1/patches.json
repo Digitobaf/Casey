@@ -1,0 +1,43 @@
+{
+  "base": "d1e504e341dc66b0b3e0576be636721c703d1628",
+  "files": [
+    {
+      "path": "assets/apps/corkboard.js",
+      "changes": [
+        {
+          "before": "let config=null,db=null,opening=null,opened=false,loaded=false,busy=0,selected=null,drag=null,windowDrag=null,scale=1,saveTimer=0,savePending=false,pending=0,noticeTimer=0,importQueue=Promise.resolve(),pickerRow=0,pickerScroll=null;\n",
+          "after": "let config=null,db=null,opening=null,opened=false,loaded=false,busy=0,selected=null,drag=null,windowDrag=null,scale=1,saveTimer=0,savePending=false,pending=0,noticeTimer=0,importQueue=Promise.resolve(),pickerRow=0,pickerScroll=null,pickerImage=null;\n"
+        },
+        {
+          "before": "const disk=button('','cb-hotspot cb-disk',()=>fileInput.click());disk.title='TV: import images';disk.setAttribute('aria-label','Import images');const noteSource=button('','cb-note-source');noteSource.title='Drag a Post-it onto the cork. Right-click here to choose its color.';noteSource.setAttribute('aria-label','Post-it pad');const house=button('','cb-hotspot cb-house');house.title='Choose special pins. Return a placed pin here to remove it.';house.setAttribute('aria-label','Ceramic house: special pins');stage.append(disk,noteSource,house);\n",
+          "after": "const disk=button('','cb-hotspot cb-disk',()=>fileInput.click());disk.title='TV: import images';disk.setAttribute('aria-label','Import images');const noteSource=button('','cb-note-source');noteSource.title='Drag a Post-it onto the cork. Right-click here to choose its color.';noteSource.setAttribute('aria-label','Post-it pad');const house=button('','cb-hotspot cb-house');house.title='';house.setAttribute('aria-label','Ceramic house: special pins');stage.append(disk,noteSource,house);\n"
+        },
+        {
+          "before": " const totalRows=Math.ceil(config.decorations.length/5),maxRow=Math.max(0,totalRows-5),fraction=Math.min(1,5/totalRows),travel=1-fraction;pickerThumb.style.height=fraction*100+'%';pickerThumb.style.top=(maxRow?pickerRow/maxRow*travel*100:0)+'%';pickerThumb.setAttribute('aria-valuenow',String(pickerRow));pickerThumb.setAttribute('aria-valuemax',String(maxRow));pickerThumb.setAttribute('aria-valuetext',`Rows ${pickerRow+1} to ${Math.min(totalRows,pickerRow+5)} of ${totalRows}`);pickerUp.disabled=pickerRow===0;pickerDown.disabled=pickerRow===maxRow;\n",
+          "after": " const totalRows=Math.ceil(config.decorations.length/5),maxRow=Math.max(0,totalRows-5),fraction=Math.min(1,5/totalRows),travel=1-fraction;pickerThumb.style.height=fraction*100+'%';drawPickerThumb(fraction);pickerThumb.style.top=(maxRow?pickerRow/maxRow*travel*100:0)+'%';pickerThumb.setAttribute('aria-valuenow',String(pickerRow));pickerThumb.setAttribute('aria-valuemax',String(maxRow));pickerThumb.setAttribute('aria-valuetext',`Rows ${pickerRow+1} to ${Math.min(totalRows,pickerRow+5)} of ${totalRows}`);pickerUp.disabled=pickerRow===0;pickerDown.disabled=pickerRow===maxRow;\n"
+        },
+        {
+          "before": "function showPicker(){if(busy||!config?.decorations.length)return;context.hidden=true;widgetMenu.hidden=true;sound('house');palette.hidden=false;drawPicker();getSheet(config.pinPickerArt).then(image=>{pickerArt.width=pickerArt.height=1254;const g=pickerArt.getContext('2d');g.drawImage(image,0,0,1254,1254);g.drawImage(image,1112,600,84,211,1112,338,84,211);pickerThumbArt.width=84;pickerThumbArt.height=211;pickerThumbArt.getContext('2d').drawImage(image,1112,338,84,211,0,0,84,211);}).catch(()=>announce('The pin selection tray could not load.'));palette.focus({preventScroll:true});}\n",
+          "after": "function drawPickerTrack(image){\n // Extend the clean empty groove through the original thumb, feathering into the untouched ceramic.\n pickerArt.width=pickerArt.height=1254;const g=pickerArt.getContext('2d',{willReadFrequently:true});g.drawImage(image,0,0,1254,1254);\n const x0=1104,y0=218,w=100,h=832,clean=g.getImageData(x0,620,w,360).data,profile=new Float64Array(w*3);\n for(let y=0;y<360;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4;for(let c=0;c<3;c++)profile[x*3+c]+=clean[i+c]/360;}\n const d=g.getImageData(x0,y0,w,h),smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t);};\n for(let y=0;y<h;y++)for(let x=0;x<w;x++){const blend=smooth(Math.min(x,w-1-x)/10)*smooth(Math.min(y,h-1-y)/25),i=(y*w+x)*4;for(let c=0;c<3;c++)d.data[i+c]=Math.round(d.data[i+c]*(1-blend)+profile[x*3+c]*blend);}\n g.putImageData(d,x0,y0);\n}\nfunction drawPickerThumb(fraction){\n // Keep the original rounded end caps; only stretch the middle and leave the track transparent.\n if(!pickerImage)return;const w=68,h=Math.max(68,Math.round(882*fraction)),cap=34;pickerThumbArt.width=w;pickerThumbArt.height=h;const g=pickerThumbArt.getContext('2d');g.beginPath();g.roundRect(0,0,w,h,w/2);g.clip();g.drawImage(pickerImage,1118,350,w,cap,0,0,w,cap);g.drawImage(pickerImage,1118,350+cap,w,188-cap*2,0,cap,w,h-cap*2);g.drawImage(pickerImage,1118,350+188-cap,w,cap,0,h-cap,w,cap);\n}\nfunction showPicker(){if(busy||!config?.decorations.length)return;context.hidden=true;widgetMenu.hidden=true;sound('house');palette.hidden=false;drawPicker();getSheet(config.pinPickerArt).then(image=>{pickerImage=image;drawPickerTrack(image);drawPickerThumb(Math.min(1,5/Math.ceil(config.decorations.length/5)));}).catch(()=>announce('The pin selection tray could not load.'));palette.focus({preventScroll:true});}\n"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.css",
+      "changes": [
+        {
+          "before": "#caseyCorkBoard .cb-house.cb-return-hot{outline:5px solid #fff4b7;box-shadow:0 0 24px 9px #ffe498aa}\n",
+          "after": "#caseyCorkBoard .cb-house,#caseyCorkBoard .cb-house:hover,#caseyCorkBoard .cb-house:active,#caseyCorkBoard .cb-house:focus,#caseyCorkBoard .cb-house:focus-visible,#caseyCorkBoard .cb-house.cb-return-hot{appearance:none;outline:none!important;box-shadow:none!important;border:0!important;background:transparent!important}\n"
+        },
+        {
+          "before": "#caseyCorkBoard .cb-picker-rail{position:absolute;left:88.68%;top:15.15%;width:6.7%;height:70.33%;touch-action:none}\n",
+          "after": "#caseyCorkBoard .cb-picker-rail{position:absolute;left:88.5167%;top:15.15%;width:6.6986%;height:70.33%;touch-action:none}\n"
+        },
+        {
+          "before": "#caseyCorkBoard .cb-picker-thumb canvas{display:block;width:100%;height:100%;pointer-events:none;image-rendering:auto}\n",
+          "after": "#caseyCorkBoard .cb-picker-thumb canvas{display:block;position:absolute;left:9.5238%;top:0;width:80.9524%;height:100%;pointer-events:none;image-rendering:auto;filter:drop-shadow(0 2px 1.5px #665f5138)}\n"
+        }
+      ]
+    }
+  ]
+}

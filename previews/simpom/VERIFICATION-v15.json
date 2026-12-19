@@ -1,0 +1,85 @@
+{
+  "ui": {
+    "noPageErrors": true,
+    "savedSettingsRetained": true,
+    "volumeDoesNotScaleSprites": true,
+    "arrowsRotate": true,
+    "equalDockHeights": 136.36363636363637,
+    "rightDocksMatchVisibleShellBase": true,
+    "buyHighlightOnlyInBuy": true,
+    "sixteenTilesAndHoverAbove": true,
+    "editableDurationsPersist": true,
+    "musicTogglePersists": true,
+    "liveStartsAndPauseWorks": true,
+    "closedFootprint": {
+      "x": 24,
+      "y": 20,
+      "width": 300,
+      "height": 511.53125
+    }
+  },
+  "nativeConsole": {
+    "usesNativeUniversalBack": true,
+    "allModeFacesUseOriginalSprites": true,
+    "onlyActiveModeUsesSelectedSpriteState": true,
+    "selectionCChangesWithAllThreeModes": true,
+    "nativeConnectorFillsCameraCornerInBothPanels": true,
+    "closedModeHasNoRectangularConnectorExtension": true,
+    "pageErrors": []
+  },
+  "controls": {
+    "spinnerEditsUpdateTimer": true,
+    "spinnerBoundsRespected": true,
+    "checkboxAndVolumeControlsWork": true,
+    "bothPagingDirectionsWork": true,
+    "bothCloseButtonsWork": true,
+    "settingsPersist": true,
+    "eightSpinnersAfterReload": true,
+    "pageErrors": []
+  },
+  "music": {
+    "localFolderPlayback": true,
+    "musicPickerInBuildSettings": true,
+    "buildAndBuyBothPlayMusic": true,
+    "parentMusicFolderFiltersBuildBuy": true,
+    "shuffledTracksNoImmediateRepeat": true,
+    "oneActiveBlobUrl": true,
+    "liveModeStopsMusicAndStartsObject": true,
+    "catalogStopsObjectAndResumesMusic": true,
+    "changedPickWaitsForLive": true,
+    "countdownNotResetByModes": true,
+    "muteVolumeVisibilityWork": true,
+    "folderReplacementAndCloseRevokeUrls": true,
+    "noExternalRequests": true,
+    "noMusicInStorageOrIndexedDB": true,
+    "sourceMusicFilesUnchanged": true,
+    "reopenRequiresFolderSelection": true,
+    "timerPreferencesPreserved": true,
+    "desktopWidths": [
+      1000,
+      1240
+    ],
+    "pageErrors": []
+  },
+  "sourceAssets": {
+    "unchangedGamePngs": 24,
+    "originalHelpTransparencyKeyApplied": 1
+  },
+  "installer": {
+    "newerStylesheetRefused": true,
+    "badMediaRefusedBeforeCodeChanges": true,
+    "backupMatchesPriorCode": true,
+    "repeatIsIdempotent": true,
+    "allInstalledRuntimeHashesMatch": true,
+    "v14UpgradePassed": true
+  },
+  "installedNativeChecks": {
+    "usesNativeUniversalBack": true,
+    "allModeFacesUseOriginalSprites": true,
+    "onlyActiveModeUsesSelectedSpriteState": true,
+    "selectionCChangesWithAllThreeModes": true,
+    "nativeConnectorFillsCameraCornerInBothPanels": true,
+    "closedModeHasNoRectangularConnectorExtension": true,
+    "pageErrors": []
+  }
+}

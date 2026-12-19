@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import{execFileSync}from'node:child_process';import{install,patchHtml,patchPlayer}from'./install-music.mjs';
+const root=fs.mkdtempSync(path.join(os.tmpdir(),"Casey's SimPom-")),base='14c00994cdf05e52606ba537b88ba15a3812fa7f';
+try{
+ const html=execFileSync('git',['show',base+':previews/simpom/SimPom.html'],{encoding:'utf8'}).replace('</head>','<link rel="stylesheet" href="my-newer-skin.css"></head>');const player=execFileSync('git',['show',base+':previews/simpom/player.js'],{encoding:'utf8'});
+ fs.writeFileSync(path.join(root,'SimPom.html'),html);fs.writeFileSync(path.join(root,'player.js'),player);fs.writeFileSync(path.join(root,'my-newer-skin.css'),'custom skin');
+ for(const n of['catalog-music.js','catalog-music.css'])fs.copyFileSync('previews/simpom/'+n,path.join(root,n));
+ install(root);const afterHtml=fs.readFileSync(path.join(root,'SimPom.html'),'utf8'),afterPlayer=fs.readFileSync(path.join(root,'player.js'),'utf8');assert(afterHtml.includes('my-newer-skin.css'));assert.equal(fs.readFileSync(path.join(root,'my-newer-skin.css'),'utf8'),'custom skin');assert.equal(patchHtml(afterHtml),afterHtml);assert.equal(patchPlayer(afterPlayer),afterPlayer);install(root);assert.equal(fs.readdirSync(path.join(root,'_simpom-backups')).length,1);
+ const unknown=path.join(root,'unknown');fs.mkdirSync(unknown);fs.writeFileSync(path.join(unknown,'SimPom.html'),html);fs.writeFileSync(path.join(unknown,'player.js'),'new unknown player');for(const n of['catalog-music.js','catalog-music.css'])fs.copyFileSync('previews/simpom/'+n,path.join(unknown,n));assert.throws(()=>install(unknown),/Cannot recognize/);assert.equal(fs.readFileSync(path.join(unknown,'SimPom.html'),'utf8'),html);assert.equal(fs.readFileSync(path.join(unknown,'player.js'),'utf8'),'new unknown player');assert(!fs.existsSync(path.join(unknown,'_simpom-backups')));
+ console.log('Installer verified: selective edits, newer skin preserved, backup, repeat install and unknown-code stop.');
+}finally{fs.rmSync(root,{recursive:true,force:true});}

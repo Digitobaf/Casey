@@ -1,0 +1,18 @@
+{
+  "icon": "/assets/images/091c5acc048aaf0994372c5e.png",
+  "coin_sound": "/assets/audio/9dcad5b56c5b692efbe69a3a.mp3",
+  "media": [
+    {
+      "path": "assets/images/091c5acc048aaf0994372c5e.png",
+      "mime": "image/png",
+      "sha256": "091c5acc048aaf0994372c5eda88e535f5346902e777db143f8c91b648e2bc3e",
+      "bytes": 9321
+    },
+    {
+      "path": "assets/audio/9dcad5b56c5b692efbe69a3a.mp3",
+      "mime": "audio/mpeg",
+      "sha256": "9dcad5b56c5b692efbe69a3ac014505264a3f056eab41990f347299d8f751d18",
+      "bytes": 32876
+    }
+  ]
+}

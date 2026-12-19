@@ -1,0 +1,53 @@
+<!-- BEGIN CASEY SIMPOM PROGRAM v1 -->
+<style id="caseySimPomStyles">
+#caseySimPom{position:absolute;z-index:14920;background:transparent;border:0;box-shadow:none;transform-origin:top left;visibility:hidden}
+#caseySimPom.ready{visibility:visible}#caseySimPom[hidden],#caseySimPomTask[hidden],.simpom-menu[hidden]{display:none!important}
+#caseySimPom iframe{position:absolute;left:0;top:0;width:700px;height:600px;border:0;background:transparent;display:block;color-scheme:normal}
+#caseySimPomIcon{border:0;background:none;font:inherit;cursor:default}
+#caseySimPomIcon img{width:32px;height:32px;object-fit:contain}
+.simpom-menu{position:absolute;z-index:19000;min-width:120px;padding:2px;background:#c0c0c0;border:2px outset #eee;box-shadow:1px 1px #000;font:13px Arial,sans-serif;color:#000}
+.simpom-menu button{display:block;width:100%;padding:5px 14px;border:0;background:transparent;color:inherit;text-align:left;font:inherit}.simpom-menu button:hover,.simpom-menu button:focus-visible{background:#000080;color:#fff}
+</style>
+<script id="caseySimPomProgram">(()=>{'use strict';
+const screen=document.getElementById('screen'),icons=document.getElementById('icons'),taskbar=document.getElementById('taskbar'),tray=document.getElementById('tray');if(!screen||!icons||!taskbar||!tray||document.getElementById('caseySimPom'))return;
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;},KEY='caseysSimPom:window:v1',clamp=(v,a,b)=>Math.max(a,Math.min(b,v));let pos={x:.55,y:.18};try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&Number.isFinite(saved.x)&&Number.isFinite(saved.y))pos=saved;}catch{}
+let frame=null,opened=false,frontmost=false,drag=null,info={width:300,height:445,boxes:[{x:0,y:0,width:300,height:445}]},scale=1;
+const root=el('section');root.id='caseySimPom';root.hidden=true;root.setAttribute('aria-label','SimPom widget');screen.append(root);
+const icon=el('button','icon');icon.id='caseySimPomIcon';icon.type='button';icon.title='SimPom — double-click to open';icon.setAttribute('aria-label','SimPom');const image=el('img');image.src='/assets/images/13248a018e89ed4c982fcdff.png';image.alt='';icon.append(image,el('span','','SimPom'));icons.append(icon);
+const task=el('button','tb');task.id='caseySimPomTask';task.hidden=true;task.type='button';task.append(image.cloneNode(),document.createTextNode('SimPom'));taskbar.insertBefore(task,tray);
+const menu=el('div','simpom-menu');menu.hidden=true;menu.setAttribute('role','menu');screen.append(menu);for(const[label,fn]of[['Minimize',minimize],['Close',close]]){const b=el('button','',label);b.type='button';b.setAttribute('role','menuitem');b.onclick=()=>{menu.hidden=true;fn();};menu.append(b);}
+function api(){return frame?.contentWindow?.SimPomHost;}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(pos));}catch{}}
+function layout(){
+ const sw=screen.clientWidth,sh=Math.max(1,screen.clientHeight-taskbar.offsetHeight);scale=Math.min(1,Math.max(1,sw-12)/info.width,Math.max(1,sh-12)/info.height);
+ root.style.width=info.width+'px';root.style.height=info.height+'px';root.style.transform='scale('+scale+')';
+ root.style.left=Math.round(clamp(pos.x*Math.max(0,sw-300),0,Math.max(0,sw-info.width*scale)))+'px';root.style.top=Math.round(clamp(pos.y*Math.max(0,sh-info.height*scale),0,Math.max(0,sh-info.height*scale)))+'px';
+ // Exclude the empty area above the right dock from the widget's pointer region.
+ const path=info.boxes.map(b=>`M${b.x} ${b.y}h${b.width}v${b.height}h${-b.width}Z`).join('');root.style.clipPath='path("'+path+'")';
+}
+function front(){frontmost=true;root.style.zIndex='14920';task.classList.add('dn');}
+function relay(){front();root.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,button:0}));}
+function applyInfo(value){if(!value||!Number.isFinite(value.width)||!Number.isFinite(value.height))return;info=value;layout();}
+function point(clientX,clientY){const r=screen.getBoundingClientRect(),s=r.width/screen.clientWidth||1;return{x:(clientX-r.left)/s,y:(clientY-r.top)/s};}
+function context(e,child=false){e.preventDefault();const r=frame?.getBoundingClientRect(),q=point(child?r.left+e.clientX*r.width/frame.clientWidth:e.clientX,child?r.top+e.clientY*r.height/frame.clientHeight:e.clientY);menu.hidden=false;menu.style.left=clamp(q.x,0,screen.clientWidth-130)+'px';menu.style.top=clamp(q.y,0,screen.clientHeight-taskbar.offsetHeight-65)+'px';menu.firstElementChild.focus({preventScroll:true});}
+function ensure(){
+ if(frame)return;const current=el('iframe');frame=current;current.title='SimPom';current.setAttribute('allow','autoplay');current.src='/assets/apps/simpom/SimPom.html?v=casey1';
+ current.addEventListener('load',()=>{
+  if(frame!==current)return;const w=current.contentWindow,d=current.contentDocument;if(!w.SimPomHost)return;
+  w.addEventListener('simpom:layout',e=>applyInfo(e.detail));w.SimPomWidget?.layout(true);
+  root.classList.add('ready');api().setVisible(opened&&!root.hidden&&!document.hidden);
+  d.addEventListener('pointerdown',e=>{relay();if(e.button!==0||e.target.closest('button,input,select,a,.sp-settings,.sp-catalog'))return;const r=current.getBoundingClientRect(),s=r.width/current.clientWidth||1;drag={id:e.pointerId,x:r.left+e.clientX*s,y:r.top+e.clientY*s,left:root.offsetLeft,top:root.offsetTop,s,desktopScale:screen.getBoundingClientRect().width/screen.clientWidth||1,moved:false};e.target.setPointerCapture?.(e.pointerId);e.preventDefault();});
+  d.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const r=current.getBoundingClientRect(),dx=(r.left+e.clientX*drag.s-drag.x)/drag.desktopScale,dy=(r.top+e.clientY*drag.s-drag.y)/drag.desktopScale;if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true;const sw=screen.clientWidth,sh=screen.clientHeight-taskbar.offsetHeight,x=clamp(drag.left+dx,0,Math.max(0,sw-info.width*scale)),y=clamp(drag.top+dy,0,Math.max(0,sh-info.height*scale));root.style.left=Math.round(x)+'px';root.style.top=Math.round(y)+'px';pos={x:x/Math.max(1,sw-300),y:y/Math.max(1,sh-info.height*scale)};});
+  for(const type of['pointerup','pointercancel','lostpointercapture'])d.addEventListener(type,()=>{if(drag){drag=null;save();}});
+  d.addEventListener('contextmenu',e=>{if(e.target.closest('input,textarea'))return;context(e,true);});d.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){menu.hidden=true;e.preventDefault();}});
+ });root.append(current);
+}
+function show(){opened=true;root.hidden=false;task.hidden=false;document.querySelectorAll("#icons .icon").forEach(n=>n.classList.remove("sel"));layout();front();ensure();api()?.setVisible(!document.hidden);}
+function minimize(){api()?.setVisible(false);root.hidden=true;frontmost=false;task.classList.remove('dn');menu.hidden=true;save();}
+function close(){api()?.dispose();opened=false;root.hidden=true;root.classList.remove('ready');task.hidden=true;frontmost=false;menu.hidden=true;frame?.remove();frame=null;save();icon.focus({preventScroll:true});}
+icon.addEventListener('dblclick',show);icon.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}e.stopPropagation();});task.onclick=()=>root.hidden||!frontmost?show():minimize();task.addEventListener('contextmenu',e=>context(e));
+document.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))menu.hidden=true;if(opened&&!root.hidden&&!root.contains(e.target)&&!task.contains(e.target)&&!icon.contains(e.target)){frontmost=false;root.style.zIndex='5';task.classList.remove('dn');}},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.hidden=true;});window.addEventListener('resize',layout);new ResizeObserver(layout).observe(screen);document.addEventListener('visibilitychange',()=>api()?.setVisible(!document.hidden&&opened&&!root.hidden));
+window.CaseySimPom={show,minimize,close,frame:()=>frame};
+})();</script>
+<!-- END CASEY SIMPOM PROGRAM -->

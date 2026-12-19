@@ -1,0 +1,24 @@
+{
+  "peteNativeIdlePoses": [
+    "field_pete_idle_0",
+    "field_pete_idle_1",
+    "field_pete_idle_2",
+    "field_pete_idle_3"
+  ],
+  "dogNativeIdlePoses": [
+    "calm_dog_3",
+    "calm_dog_65",
+    "calm_dog_66",
+    "calm_dog_67"
+  ],
+  "peteFootY": [
+    151
+  ],
+  "dogFootY": [
+    148.906
+  ],
+  "feetStayGrounded": true,
+  "continuesWhileTextboxFocused": true,
+  "typedJoyRetained": true,
+  "noPageErrors": true
+}

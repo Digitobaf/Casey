@@ -1,0 +1,62 @@
+{
+  "uploadedAudio": {
+    "step": {
+      "file": "footstep_single.wav",
+      "sha256": "73c766b6f57ad9dfbec2e13f1f8ea8ec2a9b1e7741503a84e4dd68ac14ecee07",
+      "originalBytesRetained": true
+    },
+    "walk_loop": {
+      "file": "footsteps_walk_loop.wav",
+      "sha256": "fbe14510e8106987c16897525de208aefbbde4ed2eb3b56f18b11aa12cc37702",
+      "originalBytesRetained": true
+    },
+    "run_loop": {
+      "file": "footsteps_run_loop.wav",
+      "sha256": "fd9915813d150103683b04ddcf5d576e4959279fed905cb076b86280f3494f76",
+      "originalBytesRetained": true
+    },
+    "jump": {
+      "file": "jump.wav",
+      "sha256": "9d2faaba0f7a6637ac0020b4186a7f520e8d121edb588505b83de96902498c02",
+      "originalBytesRetained": true
+    }
+  },
+  "decodedBuffers": {
+    "step": {
+      "duration": 0.45,
+      "channels": 2
+    },
+    "walk_loop": {
+      "duration": 5.299977324263039,
+      "channels": 2
+    },
+    "run_loop": {
+      "duration": 6.414648526077097,
+      "channels": 2
+    },
+    "jump": {
+      "duration": 0.8,
+      "channels": 2
+    }
+  },
+  "actualFootfallSources": [
+    {
+      "rate": 1,
+      "detune": 0,
+      "duration": 0.45
+    },
+    {
+      "rate": 1,
+      "detune": 0,
+      "duration": 0.45
+    }
+  ],
+  "noPitchOrDetuneChanges": true,
+  "footfallsStopWhenWalkingStops": true,
+  "walkingOnlyPreserved": true,
+  "loopAndJumpFilesImportedButInactive": true,
+  "approvedChickenFramesCyclesAndCadenceRetained": true,
+  "allFarmImagesAndWalkingAndAnimationDataUnchanged": true,
+  "muteWorks": true,
+  "noPageErrors": true
+}

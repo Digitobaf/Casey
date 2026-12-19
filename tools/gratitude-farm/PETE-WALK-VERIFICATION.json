@@ -1,0 +1,51 @@
+{
+  "offline": true,
+  "missingOrModifiedMediaStopBeforeWrite": true,
+  "numberedFilenamesSupported": true,
+  "identicalBuildSafe": true,
+  "unknownComparisonRetained": true,
+  "outdoorHTMLUntouched": true,
+  "storageUntouched": true,
+  "actualGameVideoFramesUsed": true,
+  "completeNativePNGSilhouettesUsed": true,
+  "bootsVisibleInAllPhases": true,
+  "pauseSlowMotionAndFrameStepsWork": true,
+  "mobileFits": true,
+  "noExternalRequests": true,
+  "noPageErrors": true,
+  "clips": {
+    "front": {
+      "recordedFrames": 16,
+      "stridePhases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "distinctRecordedFrames": 16
+    },
+    "back": {
+      "recordedFrames": 24,
+      "stridePhases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "distinctRecordedFrames": 24
+    }
+  },
+  "limitations": [
+    "Closest available PNG poses; not all eight directional cycles.",
+    "Visual comparison for review; the outdoor mockup is not updated.",
+    "Idle, pickup, heart and cluck-only revisions remain queued."
+  ]
+}

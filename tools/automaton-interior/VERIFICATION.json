@@ -1,0 +1,104 @@
+{
+  "baseCommit": "48735f33ed8c56708d470cfd5982a68ef7d8cbb5",
+  "changes": [
+    "Opaque matching cloth behind full tent opening",
+    "AI-restored high-resolution glass sphere from original game reference",
+    "One shared set of bounds for rendered sphere, mist, text and click target",
+    "Coin slot target registered to new glass texture",
+    "White dotted focus ring removed"
+  ],
+  "browser": {
+    "fullOpeningBackedByOpaqueCloth": {
+      "minimumInteriorAlpha": 255,
+      "corners": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sharedBallAndOverlayBounds": {
+      "globe": {
+        "x": 205.25,
+        "y": 371.125,
+        "width": 106.984375,
+        "height": 106.984375
+      },
+      "hit": {
+        "x": 205.25,
+        "y": 371.125,
+        "width": 106.984375,
+        "height": 106.984375
+      },
+      "rootWidth": 520
+    },
+    "actualRenderedCircleAlignment": {
+      "imageCenter": [
+        259,
+        425
+      ],
+      "overlayCenter": [
+        258.7421875,
+        424.6171875
+      ],
+      "imageSize": [
+        106,
+        106
+      ],
+      "overlaySize": 106.984375
+    },
+    "dottedFocusRingRemoved": {
+      "style": "none",
+      "width": "0px"
+    },
+    "aiBallImage": "/assets/images/13a5db74ed87d109b59b8388.png",
+    "coinAndSoundRetained": true,
+    "pageErrors": []
+  },
+  "appIntegration": {
+    "bothProgramsOpenTogether": true,
+    "distinctIconsAndStartEntries": true,
+    "iconSizeMatchesDesktop": true,
+    "independentReadingsAndSvgMaskIds": true,
+    "crystalControlsAndAppearanceRetained": true,
+    "independentPositionStorage": true,
+    "rightClickOnlyAutomatonControls": true,
+    "randomSilentIdlePoses": [
+      "0",
+      "1",
+      "2",
+      "5",
+      "6",
+      "8"
+    ],
+    "spinningCoinStopsWhenHeld": true,
+    "slotDropAndKeyboardCoinWork": true,
+    "allAnswerLayoutsInset": {
+      "count": 20,
+      "minimumRadialMargin": 0.3171736463099788
+    },
+    "minimizedAnimationPauses": true,
+    "reducedMotionUsesStillPoses": true,
+    "transparentCanvasCorners": [
+      0,
+      0,
+      0
+    ],
+    "responsiveFitsScreen": true,
+    "pageErrors": [],
+    "missingAssets": []
+  },
+  "installer": {
+    "worksFromInitialAndDisplayFixedAutomatonVersions": true,
+    "newerAutomatonEditsPreserved": true,
+    "allOtherAppsHtmlAndPrivateDataUnchanged": true,
+    "allExistingManifestRecordsPreserved": true,
+    "corruptPayloadRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 48735f33ed8c56708d470cfd5982a68ef7d8cbb5 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 1460417,
+    "sha256": "84c699dfc77352bdb5b035a34d38c2d91ed57aa3da28c2a1596c6ac2ea1544a2"
+  }
+}

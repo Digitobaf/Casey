@@ -1,0 +1,12 @@
+{
+  "version": "source-buttons-dock-fix-v11",
+  "baseInstalledCommit": "2eee922b52e2d810eeb5f76c9d8483447650dda4",
+  "objects": 127,
+  "media": 2657,
+  "newMedia": 10,
+  "buyHeight": 158,
+  "buildHeight": 158,
+  "sharedBaseStrip": false,
+  "buttonSource": "supplied screenshot crops",
+  "storageKey": "sims-pomodoro-mockup:v3"
+}

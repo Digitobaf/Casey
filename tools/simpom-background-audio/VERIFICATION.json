@@ -1,0 +1,41 @@
+{
+  "baseCommit": "93e337670e6489433c248b1878f06668d551ff1e",
+  "browser": {
+    "wallUsesOriginalLoop": true,
+    "wallKeepsPlayingMinimized": true,
+    "wallKeepsPlayingDuringTabVisibilityChange": true,
+    "nativeTabVisibilityAvailable": false,
+    "loopWrapsInBackground": true,
+    "pauseAndResetStopWallLoop": true,
+    "musicKeepsPlayingMinimized": true,
+    "nextTrackStartsInBackground": true,
+    "singleMusicAudio": true,
+    "volumeAndSoundControlsWork": true,
+    "modeAudioSeparationRetained": true,
+    "hiddenDoorCloseEffectPlays": true,
+    "porcinaDroneStillLoops": true,
+    "timerContinues": true,
+    "closeStopsAllAudio": true,
+    "pageErrors": [],
+    "missingAssets": []
+  },
+  "browserVisibilityTest": "Managed automation keeps physical tabs visible; real native audio was exercised with the document visibility event/host-hidden path explicitly set to hidden. Minimize and close used actual Casey controls.",
+  "installer": {
+    "packagedInstallPassed": true,
+    "newerLocalEditsPreserved": true,
+    "onlyWallDataChanged": true,
+    "exactBytesOutsideWallEntriesPreserved": true,
+    "mainHtmlOtherAppsServerPrivateDataAndRememberedFolderUnchanged": true,
+    "existingManifestRecordsPreserved": true,
+    "exactUploadedMp3Preserved": true,
+    "unknownCodeRefusedBeforeMutation": true,
+    "corruptPayloadRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 93e337670e6489433c248b1878f06668d551ff1e passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 325528,
+    "sha256": "fe32ea467718a8d47dfc9a049e0617f1ffe5ac8430e67d17f3bbb738877e954c"
+  }
+}

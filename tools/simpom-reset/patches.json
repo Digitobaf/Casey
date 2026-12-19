@@ -1,0 +1,14 @@
+{
+  "version": "simpom-reset-v1",
+  "patches": [
+    {
+      "path": "assets/apps/simpom/game-panel-controls.js",
+      "before": "(()=>{const root=document.querySelector('#sims-pomodoro-preview');",
+      "after": "(()=>{const root=document.querySelector('#sims-pomodoro-preview');\n// SimPom native reset v1: use the smaller fast-forward control for Reset.\nroot.querySelector('.sp-native-fast')?.remove();\nconst nativeReset=document.createElement('button');nativeReset.type='button';nativeReset.className='sp-native-reset';nativeReset.dataset.action='reset';nativeReset.setAttribute('aria-label','Reset timer');nativeReset.title='Reset timer';root.querySelector('.sp-actions').append(nativeReset);"
+    },
+    {
+      "path": "assets/apps/simpom/casey-widget.css",
+      "append": "\n/* SimPom native reset v1: retain the original smaller fast-forward artwork. */\n.sp-native-reset{position:absolute;left:123px;top:134px;width:20px;height:15px;z-index:3;margin:0;padding:0;border:0;border-radius:0;background:url(assets/images/b1fb279fa73c96ddcc9133bd.png) 0 0/400% 100% no-repeat;box-shadow:none;opacity:1;image-rendering:pixelated;pointer-events:auto;cursor:pointer}\n.sp-native-reset:hover{background-position:66.666667% 0}.sp-native-reset:active{background-position:33.333333% 0}\n"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "actualInstalledCodeArchived": true,
+  "repositoryArchiveRetained": true,
+  "onlyCrystalBlocksRemoved": true,
+  "unrelatedHtmlAndLocalAdditionsPreserved": true,
+  "crlfAndBomPreserved": true,
+  "manifestAssetsAndCustomMetadataPreserved": true,
+  "mainChecksumUpdated": true,
+  "actualOriginalsBackedUp": true,
+  "repeatHasNoWrites": true,
+  "failureRollsBack": true,
+  "duplicateIdsStopBeforeWrites": true
+}

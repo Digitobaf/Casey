@@ -1,0 +1,14 @@
+{
+  "lazyDesktopLaunch": true,
+  "cowHeadIconDrawn": true,
+  "automaticConsoleBootAndOriginalTitle": true,
+  "childWindowDragAndMaximize": true,
+  "canvasFillsWindow": true,
+  "minimizePausesAudio": true,
+  "closeReopenPreservesSameIframe": true,
+  "threeJoysSaveAndReachHotSpring": true,
+  "hotSpringLoopResumesWithoutDuplicate": true,
+  "diaryKeysUnchanged": true,
+  "unrelatedStoragePreserved": true,
+  "noPageErrors": true
+}

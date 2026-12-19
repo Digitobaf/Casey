@@ -1,0 +1,16 @@
+{
+  "boothSha256": "50d34b823c15a442abe89cdf127be3722d0ed1bf350ac31e62efc49aff24e757",
+  "original1192x1320ImageUntouched": true,
+  "originalAspectRatio": true,
+  "windowClipPreservesForegroundMonitorAndBell": true,
+  "floatingSlipIsNonModalAndDraggable": true,
+  "slipCloseEscapeAndReopenBell": true,
+  "typingWorksWithSlipOpen": true,
+  "physicalBrassStampWorks": true,
+  "smallScreenTerminalExpansion": true,
+  "mobileApprovalReturnsToPhysicalStampWithoutExtraEnter": true,
+  "mobileDenialUsesEnterWithoutStamp": true,
+  "popupStaysInViewportAfterResize": true,
+  "noHorizontalOverflow": true,
+  "pageErrors": []
+}

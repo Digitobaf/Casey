@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "changes": [
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "#penny-returns-view>img{display:block;width:100%;height:100%;pointer-events:none}",
+      "after": "#penny-returns-view>img{display:block;width:100%;height:100%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9)}\n .penny-tea-put-away #end-of-day-tea{visibility:hidden!important}\n #penny-returns-sign{position:absolute;left:3.9%;top:34.2%;width:34.3%;height:6%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}",
+      "finalAfter": "#penny-returns-view>img{display:block;width:100%;height:100%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9)}\n .penny-tea-put-away #end-of-day-tea{visibility:hidden!important}\n #penny-returns-view>img.penny-small-plaque{position:absolute;left:0;top:33.0303%;width:42.3658%;height:7.8788%;object-fit:cover;object-position:center;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}\n #penny-returns-original-sign{position:absolute;left:12.2064%;top:35.8333%;width:16.8624%;height:2.8788%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9) drop-shadow(0 1px 2px #20120880)}\n #penny-returns-sign{position:absolute;left:11.8%;top:35.4%;width:18%;height:3.7%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "#penny-return-terminal h2{",
+      "after": "#penny-return-terminal:focus,#penny-return-terminal:focus-visible{outline:none;box-shadow:none}\n #penny-return-terminal h2{",
+      "finalAfter": "#penny-return-terminal:focus,#penny-return-terminal:focus-visible{outline:none;box-shadow:none}\n #penny-return-terminal h2{"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "const back=document.createElement('button');back.id='penny-return-to-booth';back.type='button';back.setAttribute('aria-label','Turn right to the lending window');view.append(back);stage.append(view);",
+      "after": "const back=document.createElement('button');back.id='penny-return-to-booth';back.type='button';back.setAttribute('aria-label','Turn right to the lending window');view.append(back);stage.append(view);\n const sign=document.createElement('button');sign.id='penny-returns-sign';sign.type='button';sign.setAttribute('aria-label','Return to the loans window and close up shop');view.append(sign);",
+      "finalAfter": "const back=document.createElement('button');back.id='penny-return-to-booth';back.type='button';back.setAttribute('aria-label','Turn right to the lending window');view.append(back);stage.append(view);\n const sign=document.createElement('button');sign.id='penny-returns-sign';sign.type='button';sign.setAttribute('aria-label','Return to the loans window and close up shop');view.append(sign);"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "else{hideReturnSlip(false);trigger.focus({preventScroll:true});}",
+      "after": "else{hideReturnSlip(false);const target=R.snapshot().teaDismissedDay===window.PennyLibrary?.getState()?.day?document.getElementById('new-day'):trigger;target?.focus({preventScroll:true});}",
+      "finalAfter": "else{hideReturnSlip(false);const target=R.snapshot().teaDismissedDay===window.PennyLibrary?.getState()?.day?document.getElementById('new-day'):trigger;target?.focus({preventScroll:true});}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "trigger.addEventListener('click',()=>turn(true));back.addEventListener('click',()=>turn(false));",
+      "after": "trigger.addEventListener('click',()=>turn(true));back.addEventListener('click',()=>turn(false));\n sign.addEventListener('click',()=>{if(turning)return;const s=window.PennyLibrary?.getState();if(!s||!safe(()=>{R.dismissTea(s.day);return true;}))return;stage.classList.add('penny-tea-put-away');trigger.disabled=true;turn(false);});",
+      "finalAfter": "trigger.addEventListener('click',()=>turn(true));back.addEventListener('click',()=>turn(false));\n sign.addEventListener('click',()=>{if(turning)return;const s=window.PennyLibrary?.getState();if(!s||!safe(()=>{R.dismissTea(s.day);return true;}))return;stage.classList.add('penny-tea-put-away');trigger.disabled=true;turn(false);});"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "function sync(){if(stopped)return;processDay();trigger.disabled=!ready()",
+      "after": "function sync(){if(stopped)return;processDay();const s=window.PennyLibrary?.getState(),teaPutAway=Boolean(s?.completed&&R.snapshot().teaDismissedDay===s.day);stage.classList.toggle('penny-tea-put-away',teaPutAway);trigger.disabled=teaPutAway||!ready()",
+      "finalAfter": "function sync(){if(stopped)return;processDay();const s=window.PennyLibrary?.getState(),teaPutAway=Boolean(s?.completed&&R.snapshot().teaDismissedDay===s.day);stage.classList.toggle('penny-tea-put-away',teaPutAway);trigger.disabled=teaPutAway||!ready()"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-ledger.js",
+      "before": "view(value){if(data.view!==value)change(()=>{data.view=value;});}",
+      "after": "view(value){if(data.view!==value)change(()=>{data.view=value;});},\n  dismissTea(day){if(data.teaDismissedDay!==day)change(()=>{data.teaDismissedDay=day;});}",
+      "finalAfter": "view(value){if(data.view!==value)change(()=>{data.view=value;});},\n  dismissTea(day){if(data.teaDismissedDay!==day)change(()=>{data.teaDismissedDay=day;});}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "#penny-returns-sign{position:absolute;left:3.9%;top:34.2%;width:34.3%;height:6%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}",
+      "after": "#penny-returns-view>img.penny-small-plaque{position:absolute;left:0;top:33.0303%;width:42.3658%;height:7.8788%;object-fit:cover;object-position:center;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}\n #penny-returns-original-sign{position:absolute;left:12.2064%;top:35.8333%;width:16.8624%;height:2.8788%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9) drop-shadow(0 1px 2px #20120880)}\n #penny-returns-sign{position:absolute;left:11.8%;top:35.4%;width:18%;height:3.7%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}",
+      "finalAfter": "#penny-returns-view>img.penny-small-plaque{position:absolute;left:0;top:33.0303%;width:42.3658%;height:7.8788%;object-fit:cover;object-position:center;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}\n #penny-returns-original-sign{position:absolute;left:12.2064%;top:35.8333%;width:16.8624%;height:2.8788%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9) drop-shadow(0 1px 2px #20120880)}\n #penny-returns-sign{position:absolute;left:11.8%;top:35.4%;width:18%;height:3.7%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "view.append(image);",
+      "after": "view.append(image);\n const plaque=new Image();plaque.className='penny-small-plaque';plaque.alt='';plaque.src=new URL('art/returns-plaque/9c1dec8a3f09769bb598b77b.webp',script.src).href;view.append(plaque);\n const ns='http://www.w3.org/2000/svg',originalSign=document.createElementNS(ns,'svg');originalSign.id='penny-returns-original-sign';originalSign.setAttribute('viewBox','45 454 402 76');originalSign.setAttribute('preserveAspectRatio','none');originalSign.setAttribute('aria-hidden','true');originalSign.innerHTML='<defs><clipPath id=\"penny-original-sign-cutout\"><rect x=\"45\" y=\"454\" width=\"402\" height=\"76\" rx=\"38\"/></clipPath></defs><image width=\"1192\" height=\"1320\" clip-path=\"url(#penny-original-sign-cutout)\"/>';originalSign.querySelector('image').setAttribute('href',sceneUrl);view.append(originalSign);",
+      "finalAfter": "view.append(image);\n const plaque=new Image();plaque.className='penny-small-plaque';plaque.alt='';plaque.src=new URL('art/returns-plaque/9c1dec8a3f09769bb598b77b.webp',script.src).href;view.append(plaque);\n const ns='http://www.w3.org/2000/svg',originalSign=document.createElementNS(ns,'svg');originalSign.id='penny-returns-original-sign';originalSign.setAttribute('viewBox','45 454 402 76');originalSign.setAttribute('preserveAspectRatio','none');originalSign.setAttribute('aria-hidden','true');originalSign.innerHTML='<defs><clipPath id=\"penny-original-sign-cutout\"><rect x=\"45\" y=\"454\" width=\"402\" height=\"76\" rx=\"38\"/></clipPath></defs><image width=\"1192\" height=\"1320\" clip-path=\"url(#penny-original-sign-cutout)\"/>';originalSign.querySelector('image').setAttribute('href',sceneUrl);view.append(originalSign);"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "toReturns&&(!ready()||!image.complete||!image.naturalWidth)",
+      "after": "toReturns&&(!ready()||!image.complete||!image.naturalWidth||!plaque.complete||!plaque.naturalWidth)",
+      "finalAfter": "toReturns&&(!ready()||!image.complete||!image.naturalWidth||!plaque.complete||!plaque.naturalWidth)"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "trigger.disabled=teaPutAway||!ready()||!image.complete||!image.naturalWidth;",
+      "after": "trigger.disabled=teaPutAway||!ready()||!image.complete||!image.naturalWidth||!plaque.complete||!plaque.naturalWidth;",
+      "finalAfter": "trigger.disabled=teaPutAway||!ready()||!image.complete||!image.naturalWidth||!plaque.complete||!plaque.naturalWidth;"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "!restoredView&&window.PennyLibrary&&image.complete",
+      "after": "!restoredView&&window.PennyLibrary&&image.complete&&plaque.complete&&plaque.naturalWidth",
+      "finalAfter": "!restoredView&&window.PennyLibrary&&image.complete&&plaque.complete&&plaque.naturalWidth"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/apps/penny-library/assets/art/returns-plaque/9c1dec8a3f09769bb598b77b.webp",
+      "bytes": 432078,
+      "sha256": "9c1dec8a3f09769bb598b77b4a01eaebdb5c392356f75bf610918a3ea41f7507",
+      "mime": "image/webp"
+    }
+  ]
+}

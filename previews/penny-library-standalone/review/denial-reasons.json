@@ -1,0 +1,74 @@
+{
+  "notInCatalogFiles": 5,
+  "checkedOutFiles": 5,
+  "reasonSpecificClipsPlayInOrderAndWrap": true,
+  "firstClipOfEachSetActuallyPlayedInFull": true,
+  "independentCursorsSurviveReloadAndNewDay": true,
+  "reloadDoesNotReplayResponse": true,
+  "generalDenialLinesRemoved": true,
+  "onlyMissingOrCheckedOutBooksCanBeDeclined": true,
+  "expiredCardsUseRenewal": true,
+  "played": [
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_17_06_Amelia - Enthusiastic and Expressive_pvc_sp91_s18_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_18_39_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_20_18_Amelia - Enthusiastic and Expressive_pvc_sp96_s18_sb0_se85_m2 (1).mp3",
+      "ended": true
+    },
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_41_28_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_42_03_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "notInCatalog",
+      "name": "ElevenLabs_2026-12-14T07_17_06_Amelia - Enthusiastic and Expressive_pvc_sp91_s18_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-13T23_37_01_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-13T23_38_22_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-14T07_45_52_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-14T07_47_16_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-14T07_49_45_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3",
+      "ended": true
+    },
+    {
+      "kind": "checkedOut",
+      "name": "ElevenLabs_2026-12-13T23_37_01_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3",
+      "ended": true
+    }
+  ],
+  "pageErrors": []
+}

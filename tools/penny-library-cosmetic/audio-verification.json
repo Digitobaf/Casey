@@ -1,0 +1,62 @@
+{
+  "allFiveRevisedClipsDecodedInChromium": [
+    {
+      "file": "assets/sounds/checked-out-revised/862dc1dd2794d75456ab4318.mp3",
+      "duration": 2.5861224489795918,
+      "peak": 0.32643669843673706
+    },
+    {
+      "file": "assets/sounds/checked-out-revised/d058cfdf1d8f0ee4fbde59d8.mp3",
+      "duration": 2.8212244897959184,
+      "peak": 0.4893378019332886
+    },
+    {
+      "file": "assets/sounds/checked-out-revised/84aa349459021fbc6456fefb.mp3",
+      "duration": 4.780408163265306,
+      "peak": 0.4161888659000397
+    },
+    {
+      "file": "assets/sounds/checked-out-revised/f822a1100822adf9ea9fe1e9.mp3",
+      "duration": 3.996734693877551,
+      "peak": 0.4300704300403595
+    },
+    {
+      "file": "assets/sounds/checked-out-revised/8ced1eaaa27fb782e8f7d5ab.mp3",
+      "duration": 3.526530612244898,
+      "peak": 0.48070284724235535
+    }
+  ],
+  "actualUnmodifiedServeLogicCyclesAcrossFiveThenWraps": [
+    {
+      "selected": "assets/sounds/checked-out-revised/862dc1dd2794d75456ab4318.mp3",
+      "cursor": 1,
+      "index": 0
+    },
+    {
+      "selected": "assets/sounds/checked-out-revised/d058cfdf1d8f0ee4fbde59d8.mp3",
+      "cursor": 2,
+      "index": 1
+    },
+    {
+      "selected": "assets/sounds/checked-out-revised/84aa349459021fbc6456fefb.mp3",
+      "cursor": 3,
+      "index": 2
+    },
+    {
+      "selected": "assets/sounds/checked-out-revised/f822a1100822adf9ea9fe1e9.mp3",
+      "cursor": 4,
+      "index": 3
+    },
+    {
+      "selected": "assets/sounds/checked-out-revised/8ced1eaaa27fb782e8f7d5ab.mp3",
+      "cursor": 5,
+      "index": 4
+    },
+    {
+      "selected": "assets/sounds/checked-out-revised/862dc1dd2794d75456ab4318.mp3",
+      "cursor": 6,
+      "index": 0
+    }
+  ],
+  "pageErrors": []
+}

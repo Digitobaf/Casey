@@ -1,0 +1,10 @@
+SIMPOM — SETTINGS BORDER INSETS
+
+1. Close SimPom.
+2. Extract into your existing standalone SimPom folder, keeping all assets.
+3. Run Apply SimPom Settings Inset.cmd. Wait for Done.
+4. Reopen the same SimPom.html.
+
+Build settings have more space inside the border, and the close button is fully inset. The console, catalog, dock size and connection are unchanged. Saved preferences and media are retained.
+
+Requires the prior Pixel Fix update (v16). Unknown newer code is refused; backups are under _simpom-backups.

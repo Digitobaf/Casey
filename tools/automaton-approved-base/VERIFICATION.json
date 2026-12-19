@@ -1,0 +1,31 @@
+{
+  "baseCommit": "26aaae9c2ee400cc998031d03cfdd7d8bc3d9726",
+  "browser": {
+    "renderedAssemblyMatchesApprovedPreviewExactly": true,
+    "canvasDataUrlSha256": "788d6ab893a7ca258ff782ac54ed829c7284d92bc3f90f4885702bd83de6f01a",
+    "originalBallPixelsAboveBaseUnchanged": true,
+    "ballAndClickAreaStillAligned": true,
+    "readingWorks": true,
+    "pageErrors": []
+  },
+  "unchanged": [
+    "Original ball image and all non-base artwork metadata",
+    "Ball size, position, source crop and slot geometry",
+    "JS before paint except base metadata, and all JS after paint",
+    "CSS, main HTML, tent, automaton, coin, audio, smoke, sparkles and readings",
+    "Other programs, private data and existing manifest records"
+  ],
+  "installer": {
+    "worksFromBothMagicAndCurvedBrassUpdates": true,
+    "outputMatchesApprovedAppCode": true,
+    "newerLocalEditsPreserved": true,
+    "corruptPayloadRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 26aaae9c2ee400cc998031d03cfdd7d8bc3d9726 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 969497,
+    "sha256": "8e9f1675a6f935d49b14d168c8dae8f15e52d30f0793eba88670c3c4196990a9"
+  }
+}

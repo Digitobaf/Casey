@@ -1,0 +1,78 @@
+{
+  "ui": {
+    "noPageErrors": true,
+    "savedSettingsRetained": true,
+    "volumeDoesNotScaleSprites": true,
+    "arrowsRotate": true,
+    "equalDockHeights": 138,
+    "rightDocksMatchVisibleShellBase": true,
+    "buyHighlightOnlyInBuy": true,
+    "sixteenTilesAndHoverAbove": true,
+    "editableDurationsPersist": true,
+    "musicTogglePersists": true,
+    "liveStartsAndPauseWorks": true,
+    "closedFootprint": {
+      "x": 24,
+      "y": 20,
+      "width": 300,
+      "height": 511.40625
+    }
+  },
+  "gameControls": {
+    "spinnerEditsUpdateTimer": true,
+    "spinnerBoundsRespected": true,
+    "checkboxAndVolumeControlsWork": true,
+    "bothPagingDirectionsWork": true,
+    "bothCloseButtonsWork": true,
+    "settingsPersist": true,
+    "eightSpinnersAfterReload": true,
+    "pageErrors": []
+  },
+  "music": {
+    "localFolderPlayback": true,
+    "musicPickerInBuildSettings": true,
+    "buildAndBuyBothPlayMusic": true,
+    "parentMusicFolderFiltersBuildBuy": true,
+    "shuffledTracksNoImmediateRepeat": true,
+    "oneActiveBlobUrl": true,
+    "liveModeStopsMusicAndStartsObject": true,
+    "catalogStopsObjectAndResumesMusic": true,
+    "changedPickWaitsForLive": true,
+    "countdownNotResetByModes": true,
+    "muteVolumeVisibilityWork": true,
+    "folderReplacementAndCloseRevokeUrls": true,
+    "noExternalRequests": true,
+    "noMusicInStorageOrIndexedDB": true,
+    "sourceMusicFilesUnchanged": true,
+    "reopenRequiresFolderSelection": true,
+    "timerPreferencesPreserved": true,
+    "desktopWidths": [
+      1000,
+      1240
+    ],
+    "pageErrors": []
+  },
+  "sourceAssets": {
+    "unchangedOriginalPngs": 9,
+    "pixelExactRectangularCrops": 2
+  },
+  "installer": {
+    "newerStylesheetRefused": true,
+    "badMediaRefusedBeforeCodeChanges": true,
+    "backupMatchesPriorCode": true,
+    "repeatIsIdempotent": true,
+    "allInstalledRuntimeHashesMatch": true,
+    "v13UpgradePassed": true,
+    "unknownControlsModuleRefused": true
+  },
+  "installedControls": {
+    "spinnerEditsUpdateTimer": true,
+    "spinnerBoundsRespected": true,
+    "checkboxAndVolumeControlsWork": true,
+    "bothPagingDirectionsWork": true,
+    "bothCloseButtonsWork": true,
+    "settingsPersist": true,
+    "eightSpinnersAfterReload": true,
+    "pageErrors": []
+  }
+}

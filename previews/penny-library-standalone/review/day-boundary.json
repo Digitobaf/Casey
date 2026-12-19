@@ -1,0 +1,31 @@
+{
+  "newDayDoesNotRepeatPreviousLastPatron": true,
+  "summaryReloadPreservesRolloverProtection": true,
+  "newDayReloadPreservesFirstPatron": true,
+  "eachDayStillHasTenDistinctPatrons": true,
+  "nonCollidingShufflePreserved": true,
+  "unrelatedStorageRetained": true,
+  "cases": [
+    {
+      "previousLast": "Sitara Noakes",
+      "nextFirst": "Rufus Abney",
+      "forcedRandomCollision": true
+    },
+    {
+      "previousLast": "Elizabeth Heikens",
+      "nextFirst": "Winnie Hansard",
+      "forcedRandomCollision": true
+    },
+    {
+      "previousLast": "Abigail Lovell",
+      "nextFirst": "Oliver Dunn",
+      "forcedRandomCollision": true
+    },
+    {
+      "previousLast": "Harry Gable",
+      "nextFirst": "Rosie Dawkins",
+      "forcedRandomCollision": false
+    }
+  ],
+  "pageErrors": []
+}

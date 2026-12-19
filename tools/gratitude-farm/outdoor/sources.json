@@ -1,0 +1,881 @@
+{
+  "version": 2,
+  "groups": {
+    "sprites": "gfarm_part1_sprites.zip",
+    "sound": "gfarm_part2_sound_title.zip",
+    "ui": "gfarm_part3_ui.zip",
+    "old": "codex_handoff_hm_gratitude.zip",
+    "animals": "gfarm_part4_animals.zip"
+  },
+  "images": {
+    "down0": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_C/down_left_C_03.png",
+      "mime": "image/png",
+      "bytes": 1550,
+      "sha256": "0d5129131b4c45e6aa8a530c88266d5ab6adfde977be4a73adf5d725f397d76a"
+    },
+    "down1": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_C/down_left_C_00.png",
+      "mime": "image/png",
+      "bytes": 1596,
+      "sha256": "5f99f8559aaf4a73bafa8f67ad65859c710891e42ba90de48953805e63fe9f66"
+    },
+    "down2": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_00.png",
+      "mime": "image/png",
+      "bytes": 1717,
+      "sha256": "08ffa2a5548028d35777d3556a0555fde033ba1e13c23f52db43629e0f197400"
+    },
+    "down3": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/left_A/left_A_01.png",
+      "mime": "image/png",
+      "bytes": 1718,
+      "sha256": "49d66f3ed69ed60419a208b519e62f10f3f6224276bac6e44ac743166c832e87"
+    },
+    "down4": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/left_A/left_A_00.png",
+      "mime": "image/png",
+      "bytes": 1669,
+      "sha256": "cac0bd7b918b36b21e6645071469f5c44de72d5a98713e95eef7f95b72a45fdc"
+    },
+    "down5": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/left_A/left_A_01.png",
+      "mime": "image/png",
+      "bytes": 1718,
+      "sha256": "49d66f3ed69ed60419a208b519e62f10f3f6224276bac6e44ac743166c832e87"
+    },
+    "down6": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_00.png",
+      "mime": "image/png",
+      "bytes": 1717,
+      "sha256": "08ffa2a5548028d35777d3556a0555fde033ba1e13c23f52db43629e0f197400"
+    },
+    "down7": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_C/down_left_C_00.png",
+      "mime": "image/png",
+      "bytes": 1596,
+      "sha256": "5f99f8559aaf4a73bafa8f67ad65859c710891e42ba90de48953805e63fe9f66"
+    },
+    "up0": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_00.png",
+      "mime": "image/png",
+      "bytes": 1514,
+      "sha256": "6501452540ec36eebc8790a16c0fa4bf02cfe88626176e6cbd0477c1b0989701"
+    },
+    "up1": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_01.png",
+      "mime": "image/png",
+      "bytes": 1493,
+      "sha256": "72702e8f34eb2923e1c290c3a8060a90109cf76e511414a6353a4f6f0bdc6464"
+    },
+    "up2": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_C/up_left_C_00.png",
+      "mime": "image/png",
+      "bytes": 1552,
+      "sha256": "3ee24688c1aa41044c21d9df33008bfeff792b449cc2760c485424d6d556319b"
+    },
+    "up3": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_04.png",
+      "mime": "image/png",
+      "bytes": 1626,
+      "sha256": "e04fa8c3934eeff745f2e1a32e389e80cc417263d3966007ca30f7d98dcc4129"
+    },
+    "up4": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_05.png",
+      "mime": "image/png",
+      "bytes": 1652,
+      "sha256": "fb940e06d2985876c837b922bc7785addc3a6568849e3f240640f3ccde4621f9"
+    },
+    "up5": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_04.png",
+      "mime": "image/png",
+      "bytes": 1626,
+      "sha256": "e04fa8c3934eeff745f2e1a32e389e80cc417263d3966007ca30f7d98dcc4129"
+    },
+    "up6": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_C/up_left_C_00.png",
+      "mime": "image/png",
+      "bytes": 1552,
+      "sha256": "3ee24688c1aa41044c21d9df33008bfeff792b449cc2760c485424d6d556319b"
+    },
+    "up7": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_01.png",
+      "mime": "image/png",
+      "bytes": 1493,
+      "sha256": "72702e8f34eb2923e1c290c3a8060a90109cf76e511414a6353a4f6f0bdc6464"
+    },
+    "idleDown": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_A/down_left_A_00.png",
+      "mime": "image/png",
+      "bytes": 1706,
+      "sha256": "794e8940a0a4f340845b0fa02982fb0987a4efc4cd03e90cd5e308bf65c87f0f"
+    },
+    "idleUp": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/up_left_C/up_left_C_00.png",
+      "mime": "image/png",
+      "bytes": 1552,
+      "sha256": "3ee24688c1aa41044c21d9df33008bfeff792b449cc2760c485424d6d556319b"
+    },
+    "brush0": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_handsforward_01.png",
+      "mime": "image/png",
+      "bytes": 1385,
+      "sha256": "5abadd700424cc5ef656781c0d6544b0083fa2e72bc86d32e6d772726e0c1b57"
+    },
+    "brush1": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_01.png",
+      "mime": "image/png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870"
+    },
+    "brush2": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_03.png",
+      "mime": "image/png",
+      "bytes": 1771,
+      "sha256": "dca01d724420bdc2048df759a6635e1094d961ec27414266a10c30d5939d37c3"
+    },
+    "horse": {
+      "group": "animals",
+      "path": "gratitude_farm_pack/animals/horse/horse_33.png",
+      "mime": "image/png",
+      "bytes": 1734,
+      "sha256": "f2e58c57fe4f7118412ba2d1dd17ec342824854f794109635957ea7dcac14e16"
+    },
+    "cow_a": {
+      "group": "old",
+      "path": "mockup/assets/cow_a.png",
+      "mime": "image/png",
+      "bytes": 1904,
+      "sha256": "ce4737c31a37304967c97fb86ba4d928b8977759bb74a06ced6dc5dee605f6cd"
+    },
+    "sheep_a": {
+      "group": "old",
+      "path": "mockup/assets/sheep_a.png",
+      "mime": "image/png",
+      "bytes": 1175,
+      "sha256": "b623cea59646189efe123722de77a82a868f9ddd05fc1078a3e2aa4e124df7a8"
+    },
+    "hen_a": {
+      "group": "old",
+      "path": "mockup/assets/hen_a.png",
+      "mime": "image/png",
+      "bytes": 476,
+      "sha256": "be2fe145190b12a2bcbb62536d27ffd63206015b1b5b3d1175ab5b4d13adde1d"
+    },
+    "hen_c": {
+      "group": "old",
+      "path": "mockup/assets/hen_c.png",
+      "mime": "image/png",
+      "bytes": 491,
+      "sha256": "14ab88c34b9efa89fc9c8618ca53d59539d3a87e4769c282760142fb6a82c002"
+    },
+    "heart": {
+      "group": "old",
+      "path": "mockup/assets/heart.png",
+      "mime": "image/png",
+      "bytes": 165,
+      "sha256": "d9953e2a94341acf5ca6edef81112bf6d6874fa86cd7402b275cccbbfb860b6d"
+    },
+    "title": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/menu_061.png",
+      "mime": "image/png",
+      "bytes": 161291,
+      "sha256": "ea1383311a4283f69d6ab8fbb6012ba53a1fcc792e3a517589be1c2606ddfe82"
+    },
+    "farm": {
+      "group": "kit",
+      "path": "tools/gratitude-farm/outdoor/media/e36300efa55e6926a344b7df.png",
+      "mime": "image/png",
+      "bytes": 2097701,
+      "sha256": "e36300efa55e6926a344b7dfb6a50e2086dbe4995290491e53734c551bce560c"
+    }
+  },
+  "audio": {
+    "cow_moo": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/cow_moo.ogg",
+      "mime": "audio/ogg",
+      "bytes": 31545,
+      "sha256": "cd61a67ed0ef1e10186f387f3990e5604129c865e80b24073c706a06bcb16db0"
+    },
+    "sheep_baa": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/sheep_baa.ogg",
+      "mime": "audio/ogg",
+      "bytes": 17654,
+      "sha256": "42ed72594c3d9b4511a7a4a2a785ef0efe0cb02caeb4247e3de0fb612ba34736"
+    },
+    "chicken_cluck": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/chicken_cluck.ogg",
+      "mime": "audio/ogg",
+      "bytes": 13940,
+      "sha256": "a2573cfb915f769a6da8cdb1b59bf30dc1a2500c042d48f127f6a9166ad64468"
+    },
+    "menu_select": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/menu_select.ogg",
+      "mime": "audio/ogg",
+      "bytes": 9189,
+      "sha256": "0584f4e816f645d4f3a18ea19b8b2cef217c89159276cc57c5890466d7d9b155"
+    }
+  },
+  "code": {
+    "app.js": {
+      "bytes": 25872,
+      "sha256": "82869c04502028100c69cfe2957ed26426b5c0d0743014f7b8c2f9d13d592462"
+    },
+    "template.html": {
+      "bytes": 2762,
+      "sha256": "daf1f7d91a253382134d068d400a51883393e6912a911ab32a10ab628f57e320"
+    }
+  },
+  "upgradeFromSha256": [
+    "965d950cf49714b34fb428bd7b3de21b8adc8cc705f4c7325294b3a4da831b36",
+    "b92eeb7def8486aaead626158c6016d87b42d64653913c9bfccbe2b2845d9e0b",
+    "d67d9a65775436c9869418540d4e4aa188c30ec0b8e5bd8296d7817ce18fabe7"
+  ],
+  "brush": [
+    {
+      "file": "farmer_actions/farmer_brush/farmer_brush_back_handsforward_01.png",
+      "anchor_feet": [
+        10,
+        44
+      ],
+      "draw_size": [
+        25,
+        45
+      ],
+      "reference_s": 478.85,
+      "key": "brush0"
+    },
+    {
+      "file": "farmer_actions/farmer_brush/farmer_brush_back_item_01.png",
+      "anchor_feet": [
+        14,
+        44
+      ],
+      "draw_size": [
+        31,
+        45
+      ],
+      "reference_s": 479.03,
+      "key": "brush1"
+    },
+    {
+      "file": "farmer_actions/farmer_brush/farmer_brush_back_item_03.png",
+      "anchor_feet": [
+        19,
+        41
+      ],
+      "draw_size": [
+        36,
+        42
+      ],
+      "reference_s": 479.2,
+      "key": "brush2"
+    }
+  ],
+  "walk": {
+    "down": [
+      {
+        "file": "walk/down_left_C/down_left_C_03.png",
+        "anchor_feet": [
+          19,
+          37
+        ],
+        "draw_size": [
+          34,
+          34
+        ],
+        "reference_s": 84.25,
+        "key": "down0"
+      },
+      {
+        "file": "walk/down_left_C/down_left_C_00.png",
+        "anchor_feet": [
+          19,
+          38
+        ],
+        "draw_size": [
+          31,
+          35
+        ],
+        "reference_s": 84.32,
+        "key": "down1"
+      },
+      {
+        "file": "walk/idle_emote_front/idle_emote_front_00.png",
+        "anchor_feet": [
+          18,
+          39
+        ],
+        "draw_size": [
+          30,
+          40
+        ],
+        "reference_s": 84.39,
+        "key": "down2"
+      },
+      {
+        "file": "walk/left_A/left_A_01.png",
+        "anchor_feet": [
+          18,
+          38
+        ],
+        "draw_size": [
+          33,
+          38
+        ],
+        "reference_s": 84.45,
+        "key": "down3"
+      },
+      {
+        "file": "walk/left_A/left_A_00.png",
+        "anchor_feet": [
+          20,
+          37
+        ],
+        "draw_size": [
+          36,
+          36
+        ],
+        "reference_s": 84.52,
+        "key": "down4"
+      },
+      {
+        "file": "walk/left_A/left_A_01.png",
+        "anchor_feet": [
+          18,
+          38
+        ],
+        "draw_size": [
+          33,
+          38
+        ],
+        "reference_s": 84.59,
+        "key": "down5"
+      },
+      {
+        "file": "walk/idle_emote_front/idle_emote_front_00.png",
+        "anchor_feet": [
+          18,
+          39
+        ],
+        "draw_size": [
+          30,
+          40
+        ],
+        "reference_s": 84.65,
+        "key": "down6"
+      },
+      {
+        "file": "walk/down_left_C/down_left_C_00.png",
+        "anchor_feet": [
+          19,
+          38
+        ],
+        "draw_size": [
+          31,
+          35
+        ],
+        "reference_s": 84.72,
+        "key": "down7"
+      }
+    ],
+    "up": [
+      {
+        "file": "walk/up_left_B/up_left_B_00.png",
+        "anchor_feet": [
+          12,
+          41
+        ],
+        "draw_size": [
+          28,
+          39
+        ],
+        "reference_s": 124.99,
+        "key": "up0"
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_01.png",
+        "anchor_feet": [
+          11,
+          41
+        ],
+        "draw_size": [
+          28,
+          41
+        ],
+        "reference_s": 125.09,
+        "key": "up1"
+      },
+      {
+        "file": "walk/up_left_C/up_left_C_00.png",
+        "anchor_feet": [
+          11,
+          42
+        ],
+        "draw_size": [
+          28,
+          42
+        ],
+        "reference_s": 125.19,
+        "key": "up2"
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_04.png",
+        "anchor_feet": [
+          15,
+          41
+        ],
+        "draw_size": [
+          30,
+          43
+        ],
+        "reference_s": 125.29,
+        "key": "up3"
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_05.png",
+        "anchor_feet": [
+          15,
+          40
+        ],
+        "draw_size": [
+          33,
+          42
+        ],
+        "reference_s": 125.39,
+        "key": "up4"
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_04.png",
+        "anchor_feet": [
+          15,
+          41
+        ],
+        "draw_size": [
+          30,
+          43
+        ],
+        "reference_s": 124.69,
+        "key": "up5"
+      },
+      {
+        "file": "walk/up_left_C/up_left_C_00.png",
+        "anchor_feet": [
+          11,
+          43
+        ],
+        "draw_size": [
+          28,
+          42
+        ],
+        "reference_s": 124.79,
+        "key": "up6"
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_01.png",
+        "anchor_feet": [
+          11,
+          41
+        ],
+        "draw_size": [
+          28,
+          41
+        ],
+        "reference_s": 124.89,
+        "key": "up7"
+      }
+    ]
+  },
+  "idleDown": {
+    "key": "idleDown",
+    "anchor_feet": [
+      16,
+      39
+    ]
+  },
+  "idleUp": {
+    "key": "idleUp",
+    "anchor_feet": [
+      9,
+      43
+    ]
+  },
+  "motion": {
+    "version": 2,
+    "source": "Complete native PNGs in the Pete walking comparison approved by the owner (54f648a). Both views now use the walking cadence.",
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "front": [
+      {
+        "file": "walk/down_left_C/down_left_C_03.png",
+        "anchor_feet": [
+          19,
+          37
+        ],
+        "draw_size": [
+          34,
+          34
+        ],
+        "reference_s": 84.25
+      },
+      {
+        "file": "walk/down_left_C/down_left_C_00.png",
+        "anchor_feet": [
+          19,
+          38
+        ],
+        "draw_size": [
+          31,
+          35
+        ],
+        "reference_s": 84.32
+      },
+      {
+        "file": "walk/idle_emote_front/idle_emote_front_00.png",
+        "anchor_feet": [
+          18,
+          39
+        ],
+        "draw_size": [
+          30,
+          40
+        ],
+        "reference_s": 84.39
+      },
+      {
+        "file": "walk/left_A/left_A_01.png",
+        "anchor_feet": [
+          18,
+          38
+        ],
+        "draw_size": [
+          33,
+          38
+        ],
+        "reference_s": 84.45
+      },
+      {
+        "file": "walk/left_A/left_A_00.png",
+        "anchor_feet": [
+          20,
+          37
+        ],
+        "draw_size": [
+          36,
+          36
+        ],
+        "reference_s": 84.52
+      },
+      {
+        "file": "walk/left_A/left_A_01.png",
+        "anchor_feet": [
+          18,
+          38
+        ],
+        "draw_size": [
+          33,
+          38
+        ],
+        "reference_s": 84.59
+      },
+      {
+        "file": "walk/idle_emote_front/idle_emote_front_00.png",
+        "anchor_feet": [
+          18,
+          39
+        ],
+        "draw_size": [
+          30,
+          40
+        ],
+        "reference_s": 84.65
+      },
+      {
+        "file": "walk/down_left_C/down_left_C_00.png",
+        "anchor_feet": [
+          19,
+          38
+        ],
+        "draw_size": [
+          31,
+          35
+        ],
+        "reference_s": 84.72
+      }
+    ],
+    "back": [
+      {
+        "file": "walk/up_left_B/up_left_B_00.png",
+        "anchor_feet": [
+          12,
+          41
+        ],
+        "draw_size": [
+          28,
+          39
+        ],
+        "reference_s": 124.99
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_01.png",
+        "anchor_feet": [
+          11,
+          41
+        ],
+        "draw_size": [
+          28,
+          41
+        ],
+        "reference_s": 125.09
+      },
+      {
+        "file": "walk/up_left_C/up_left_C_00.png",
+        "anchor_feet": [
+          11,
+          42
+        ],
+        "draw_size": [
+          28,
+          42
+        ],
+        "reference_s": 125.19
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_04.png",
+        "anchor_feet": [
+          15,
+          41
+        ],
+        "draw_size": [
+          30,
+          43
+        ],
+        "reference_s": 125.29
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_05.png",
+        "anchor_feet": [
+          15,
+          40
+        ],
+        "draw_size": [
+          33,
+          42
+        ],
+        "reference_s": 125.39
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_04.png",
+        "anchor_feet": [
+          15,
+          41
+        ],
+        "draw_size": [
+          30,
+          43
+        ],
+        "reference_s": 124.69
+      },
+      {
+        "file": "walk/up_left_C/up_left_C_00.png",
+        "anchor_feet": [
+          11,
+          43
+        ],
+        "draw_size": [
+          28,
+          42
+        ],
+        "reference_s": 124.79
+      },
+      {
+        "file": "walk/up_left_B/up_left_B_01.png",
+        "anchor_feet": [
+          11,
+          41
+        ],
+        "draw_size": [
+          28,
+          41
+        ],
+        "reference_s": 124.89
+      }
+    ],
+    "pixelsPerPose": 10.062305898749054,
+    "speed": 100.5225364510395,
+    "nativeSourceCadence": {
+      "front": {
+        "framesPerPose": 3,
+        "fps": 29.97002997002997,
+        "kind": "Approved complete front PNG cycle at the walking cadence"
+      },
+      "back": {
+        "framesPerPose": 3,
+        "fps": 29.97002997002997,
+        "kind": "Walking cadence matched to the supplied recording"
+      }
+    },
+    "limitations": [
+      "The four game views are the two approved three-quarter PNG cycles and their horizontal mirrors.",
+      "No running mode. Other requested animation and sound revisions are queued."
+    ],
+    "title": {
+      "loopStart": 20,
+      "loopEnd": 54.58648526077098,
+      "videoLoopStart": 15,
+      "videoLoopEnd": 65.8
+    },
+    "brush": {
+      "frames": [
+        {
+          "file": "farmer_actions/farmer_brush/farmer_brush_back_handsforward_01.png",
+          "anchor_feet": [
+            10,
+            44
+          ],
+          "draw_size": [
+            25,
+            45
+          ],
+          "reference_s": 478.85
+        },
+        {
+          "file": "farmer_actions/farmer_brush/farmer_brush_back_item_01.png",
+          "anchor_feet": [
+            14,
+            44
+          ],
+          "draw_size": [
+            31,
+            45
+          ],
+          "reference_s": 479.03
+        },
+        {
+          "file": "farmer_actions/farmer_brush/farmer_brush_back_item_03.png",
+          "anchor_feet": [
+            19,
+            41
+          ],
+          "draw_size": [
+            36,
+            42
+          ],
+          "reference_s": 479.2
+        }
+      ],
+      "durations": [
+        0.2,
+        0.1,
+        0.3
+      ],
+      "repeats": 2,
+      "source": "btn_gameplay_ImItpMcTDFo_640x480.mp4, 478.8\u2013480.0 and 482.2\u2013483.4; frame matches verified",
+      "audio_note": "Old brush_stroke sample matches milking at 467.115 and 489.928; excluded. No supplied sample matched the verified brush actions."
+    },
+    "dogCapture": {
+      "time": 430,
+      "crop": [
+        104,
+        129,
+        36,
+        36
+      ],
+      "anchor": [
+        19,
+        31
+      ],
+      "source": "Original dog rendered in the owner-supplied gameplay recording, 430 s. Clean texture pages may replace this cutout later."
+    },
+    "walkOnly": true,
+    "directions": {
+      "ArrowUp": [
+        -2,
+        -1
+      ],
+      "ArrowDown": [
+        2,
+        1
+      ],
+      "ArrowLeft": [
+        -2,
+        1
+      ],
+      "ArrowRight": [
+        2,
+        -1
+      ]
+    }
+  },
+  "titleRecording": {
+    "name": "btn_title_640x480.mp4",
+    "bytes": 28847485,
+    "sha256": "c9d778222266c2a8de38a861e13f89254a28221dcda7329be6f75c93e160da10",
+    "duration": 212.426304,
+    "fps": 29.97,
+    "loopStart": 20,
+    "loopEnd": 54.58648526077098,
+    "videoLoopStart": 15,
+    "videoLoopEnd": 65.8
+  },
+  "font": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/font_page_indexed.png",
+    "mime": "image/png",
+    "bytes": 5828,
+    "sha256": "0738f84885e3226504ac9e2b1be6a8ecadb43a77b348103c3d981ffd01a48436"
+  },
+  "palette": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/palettes.json",
+    "mime": "application/json",
+    "bytes": 2354,
+    "sha256": "7c1d68d1a926cb90bb99d0ac67d80f5d25fc20fa18534086496a8a2a7fc14b22"
+  },
+  "charmap": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/charmap.json",
+    "mime": "application/json",
+    "bytes": 26735,
+    "sha256": "99c857f66a3bbaff7dcbaecac67f494e7eaf9eb9efad3a5144ccb68f2e366e07"
+  },
+  "gameplayRecording": {
+    "name": "btn_gameplay_ImItpMcTDFo_640x480.mp4",
+    "bytes": 23495324,
+    "sha256": "bb3cfab01fe28e4010d43927482592d4e217d71ea6eff2b03aceb8ee2667ef39"
+  }
+}

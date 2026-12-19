@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "patches": [
+    {
+      "move": "pistols_draw",
+      "view": "side",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 5,
+          "name": "LARA_DRAW",
+          "files": [
+            "/assets/lara/audio/c514a788bba51a71e9e82496.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_draw",
+      "view": "front",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 5,
+          "name": "LARA_DRAW",
+          "files": [
+            "/assets/lara/audio/c514a788bba51a71e9e82496.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_draw",
+      "view": "back",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 5,
+          "name": "LARA_DRAW",
+          "files": [
+            "/assets/lara/audio/c514a788bba51a71e9e82496.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_fire",
+      "view": "side",
+      "frames": 5,
+      "loop": true,
+      "sounds": [
+        {
+          "frame": 0,
+          "name": "LARA_FIRE",
+          "files": [
+            "/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_fire",
+      "view": "front",
+      "frames": 5,
+      "loop": true,
+      "sounds": [
+        {
+          "frame": 0,
+          "name": "LARA_FIRE",
+          "files": [
+            "/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_fire",
+      "view": "back",
+      "frames": 5,
+      "loop": true,
+      "sounds": [
+        {
+          "frame": 0,
+          "name": "LARA_FIRE",
+          "files": [
+            "/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_holster",
+      "view": "side",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 8,
+          "name": "LARA_HOLSTER",
+          "files": [
+            "/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_holster",
+      "view": "front",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 8,
+          "name": "LARA_HOLSTER",
+          "files": [
+            "/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "move": "pistols_holster",
+      "view": "back",
+      "frames": 13,
+      "loop": false,
+      "sounds": [
+        {
+          "frame": 8,
+          "name": "LARA_HOLSTER",
+          "files": [
+            "/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3"
+          ]
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "source": "sounds/mp3/009_LARA_DRAW.mp3",
+      "path": "assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+      "sha256": "c514a788bba51a71e9e8249604f048b6f3b923f0475fbaeb709d14a4704b60a0",
+      "bytes": 3533,
+      "mime": "audio/mpeg"
+    },
+    {
+      "source": "sounds/mp3/011_LARA_FIRE.mp3",
+      "path": "assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+      "sha256": "8a696c99cd2d3073024f17e26d57fead2f515a9b97897c70c151879724c19ced",
+      "bytes": 3556,
+      "mime": "audio/mpeg"
+    },
+    {
+      "source": "sounds/mp3/010_LARA_HOLSTER.mp3",
+      "path": "assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+      "sha256": "b65ac7aea3ee5e6b04577d8dededc43d0d62a54a20b330efff0b9952278f8dd5",
+      "bytes": 2912,
+      "mime": "audio/mpeg"
+    }
+  ]
+}

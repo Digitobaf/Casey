@@ -1,0 +1,18 @@
+{
+  "deleteRequiresExplicitEnter": true,
+  "escapeCancelsWithoutWrites": true,
+  "navigationCannotChangePendingTarget": true,
+  "onlySelectedIdRemovedIncludingSameDateEntries": true,
+  "deletionPersistsAfterReload": true,
+  "unrelatedDraftAndPreferencesRetained": true,
+  "failedWriteRetainsEntryInMemoryAndStorage": true,
+  "emptyDiarySafe": true,
+  "noNewButtons": true,
+  "windowControlEnterDoesNotDelete": true,
+  "typingDeleteStillEditsText": true,
+  "deletingCompletedDayClearsOnlyItsMatchingDraft": true,
+  "hotSpringStayContinues": true,
+  "unsavedReviewNotDeletable": true,
+  "unrelatedStorageRetained": true,
+  "noPageErrors": true
+}

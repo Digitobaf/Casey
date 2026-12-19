@@ -1,0 +1,24 @@
+{
+  "focusBefore": "00:11",
+  "focusAfter": "00:12",
+  "focusRunningAfter": false,
+  "doneCountRetained": 3,
+  "cycleLengthRetained": 5,
+  "keyboardBreakBefore": "16:59",
+  "keyboardBreakAfter": "17:00",
+  "breakRunningAfter": false,
+  "resetButtonSize": [
+    20,
+    15
+  ],
+  "nextTrackButtonSize": [
+    32,
+    15
+  ],
+  "pageErrors": [],
+  "unknownInstalledControlEditRefused": true,
+  "repeatInstallIsIdempotent": true,
+  "existing3031RepositoryMediaValidated": true,
+  "noNewMedia": true,
+  "polluxTamaAndManifestNotWritten": true
+}

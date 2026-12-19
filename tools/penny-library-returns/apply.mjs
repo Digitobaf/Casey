@@ -1,0 +1,31 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import{fileURLToPath}from'node:url';
+import{install as closingPlan,findCasey,verifyServed}from'../penny-library-closing/apply.mjs';
+const kitRoot=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),htmlPath='assets/apps/penny-library/The-Penny-Library.html',modulePath='assets/apps/penny-library/assets/returns-station.js',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const gamePath='assets/apps/penny-library/assets/game.js',ledgerPath='assets/apps/penny-library/assets/returns-ledger.js',ledgerHook='<script id="penny-returns-ledger-script" src="assets/returns-ledger.js?v=1"></script>';
+const hook='<script id="penny-returns-station-script" src="assets/returns-station.js?v=1"></script>';
+export function install(root,{payloadRoot=kitRoot,failAfterWrites=Infinity}={}){
+ const spec=JSON.parse(fs.readFileSync(path.join(payloadRoot,'updates/penny-library-returns/manifest.json'),'utf8'));
+ if(spec.version!==2||spec.assets?.length!==7||spec.gameChanges?.length!==7||spec.assets[0].path!==modulePath||spec.assets[1].path!==ledgerPath||spec.assets.some(r=>![modulePath,ledgerPath].includes(r.path)&&!/^assets\/apps\/penny-library\/assets\/(art\/(returns-station|return-slip|returns-plaque)|sounds\/returns)\/[a-f0-9]{24}\.(png|mp3|webp)$/.test(r.path)))throw Error('Incomplete returns station update. No files changed.');
+ const before=fs.readFileSync(path.join(root,htmlPath));let html=before.toString('utf8');
+ if(!html.includes('id="end-of-day-tea"')||!html.includes('class="booth-stage"')||html.split('</body>').length!==2)throw Error('Unrecognized Penny Library page. No files changed.');
+ if(html.includes('id="penny-returns-station-script"')){if(html.split(hook).length!==2)throw Error('Different existing returns scene hook. No files changed.');}else html=html.replace('</body>',hook+(html.includes('\r\n')?'\r\n':'\n')+'</body>');
+ if(html.includes('id="penny-returns-ledger-script"')){if(html.split(ledgerHook).length!==2)throw Error('Different existing returns inventory hook. No files changed.');}
+ else{const tags=[...html.matchAll(/<script src="assets\/game\.js(?:\?[^"<>]*)?"><\/script>/g)];if(tags.length!==1)throw Error('Unrecognized lending script registration. No files changed.');html=html.replace(tags[0][0],ledgerHook+(html.includes('\r\n')?'\r\n':'\n')+tags[0][0]);}
+ const gameBefore=fs.readFileSync(path.join(root,gamePath));let game=gameBefore.toString('utf8');
+ for(const change of spec.gameChanges){if(game.split(change.after).length===2)continue;if(game.split(change.before).length!==2)throw Error('The current lending catalog differs from the supplied version. No files changed.');game=game.replace(change.before,change.after);}
+ const gameAfter=Buffer.from(game);
+ const htmlAfter=Buffer.from(html),plan=closingPlan(root,{payloadRoot,dryRun:true}),writes=plan.writes.filter(w=>w.file!==path.join(root,'assets/manifest.json'));
+ function queue(relative,after){const file=path.join(root,relative),before=fs.existsSync(file)?fs.readFileSync(file):null;if(!before||!before.equals(after))writes.push({file,before,after});}
+ queue(htmlPath,htmlAfter);queue(gamePath,gameAfter);
+ for(const record of spec.assets){const bytes=fs.readFileSync(path.join(payloadRoot,record.payload||record.path));if(hash(bytes)!==record.sha256||bytes.length!==record.bytes)throw Error('Returns station payload verification failed. No files changed.');const current=path.join(root,record.path);if(fs.existsSync(current)&&!fs.readFileSync(current).equals(bytes)&&!(record.previousSha256s||[]).includes(hash(fs.readFileSync(current))))throw Error('Different existing returns scene file. No files changed.');queue(record.path,bytes);}
+ const mf=path.join(root,'assets/manifest.json');if(fs.existsSync(mf)){
+  const prior=plan.writes.find(w=>w.file===mf)?.after||fs.readFileSync(mf),raw=prior.toString('utf8'),bom=raw.startsWith('\uFEFF')?'\uFEFF':'',manifest=JSON.parse(raw.replace(/^\uFEFF/,''));
+  for(const r of [{path:htmlPath,sha256:hash(htmlAfter),bytes:htmlAfter.length},{path:gamePath,sha256:hash(gameAfter),bytes:gameAfter.length},...spec.assets]){const found=manifest.assets.filter(x=>x.path===r.path);if(found.length>1)throw Error('Duplicate returns manifest record. No files changed.');if(found.length)Object.assign(found[0],{sha256:r.sha256,bytes:r.bytes});else if(![htmlPath,gamePath].includes(r.path)){const{payload,previousSha256s,...record}=r;manifest.assets.push(record);}}
+  queue('assets/manifest.json',Buffer.from(bom+JSON.stringify(manifest,null,2)+'\n'));
+ }
+ const applied=[];try{for(const w of writes){fs.mkdirSync(path.dirname(w.file),{recursive:true});applied.push(w);fs.writeFileSync(w.file,w.after);if(!fs.readFileSync(w.file).equals(w.after))throw Error('Write verification failed.');if(applied.length>=failAfterWrites)throw Error('Simulated write failure.');}}catch(error){for(const w of applied.reverse()){if(w.before)fs.writeFileSync(w.file,w.before);else fs.rmSync(w.file,{force:true});}throw Error(error.message+' Previous files restored.');}
+ return{root,changed:writes.length,closingVariants:plan.closingVariants};
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ try{const result=install(findCasey(process.argv[2]||kitRoot));console.log(JSON.stringify(result));const served=await verifyServed(result.root);if(served.serverReachable){const spec=JSON.parse(fs.readFileSync(path.join(kitRoot,'updates/penny-library-returns/manifest.json'),'utf8'));for(const rel of [htmlPath,gamePath,...spec.assets.map(a=>a.path)]){const response=await fetch('http://127.0.0.1:43187/'+rel+'?returns-check='+Date.now(),{signal:AbortSignal.timeout(5000)});if(!response.ok||hash(Buffer.from(await response.arrayBuffer()))!==hash(fs.readFileSync(path.join(result.root,rel))))throw Error('The running Casey did not serve the current returns file: '+rel);}}else console.log('Start Casey with the existing launcher and rerun this updater to verify the served files.');console.log('Done. Ctrl+F5 on the whole Casey page, then reopen Penny Library. Click the tea after the ending to turn left. Escape turns back.');}catch(error){console.error(error.message);process.exitCode=1;}
+}

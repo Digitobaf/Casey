@@ -1,0 +1,252 @@
+{
+  "version": "local-music-v1",
+  "checks": {
+    "LOCAL-MUSIC-VERIFICATION.json": {
+      "localFolderPlayback": true,
+      "musicPickerInBuildSettings": true,
+      "buildAndBuyBothPlayMusic": true,
+      "parentMusicFolderFiltersBuildBuy": true,
+      "shuffledTracksNoImmediateRepeat": true,
+      "oneActiveBlobUrl": true,
+      "liveModeStopsMusicAndStartsObject": true,
+      "catalogStopsObjectAndResumesMusic": true,
+      "changedPickWaitsForLive": true,
+      "countdownNotResetByModes": true,
+      "muteVolumeVisibilityWork": true,
+      "folderReplacementAndCloseRevokeUrls": true,
+      "noExternalRequests": true,
+      "noMusicInStorageOrIndexedDB": true,
+      "sourceMusicFilesUnchanged": true,
+      "reopenRequiresFolderSelection": true,
+      "timerPreferencesPreserved": true,
+      "responsiveWidths": [
+        320,
+        480,
+        1000
+      ],
+      "pageErrors": []
+    },
+    "UI-VERIFICATION.json": {
+      "catalogObjects": 127,
+      "allPagesReachable": true,
+      "desktopGrid": "8 by 2",
+      "thumbnailNamesHidden": true,
+      "hoverUsesOriginalNameDescriptionAndPrice": true,
+      "hoverDoesNotSelectOrPlayAudio": true,
+      "previewHoverableAndDismissible": true,
+      "keyboardFocusAndSelection": true,
+      "searchAndEmptyResults": true,
+      "previewClampedToViewport": true,
+      "touchSelectionAndDismissal": true,
+      "pageErrors": []
+    },
+    "SELECTION-VERIFICATION.json": {
+      "actualSelectionAudioPlayback": true,
+      "itemStartsOnlyAfterCueEnds": true,
+      "staticIdleDuringCue": true,
+      "rapidSelectionCancelsOldCueAndActivation": true,
+      "resetCancelsPendingActivation": true,
+      "muteSkipsCueAndContinuesSilentActivity": true,
+      "pausedPickDoesNotAutostartTimerOrAnimation": true,
+      "returnFromBackgroundReleasesPendingCue": true,
+      "timerExpiryCancelsUnstartedItem": true,
+      "pageErrors": []
+    },
+    "TIMER-UI-VERIFICATION.json": {
+      "gameStyleGreenClock": true,
+      "liveModeStartsResumesWithoutSeparateStart": true,
+      "clickingActiveLiveDoesNotResetTimer": true,
+      "liveClosesBuyMode": true,
+      "pauseAndResetWork": true,
+      "accessibleStartResumeLabels": true,
+      "customDurationsPersist": true,
+      "phaseSelectionWorks": true,
+      "rotationAndBuyModeToggleWork": true
+    },
+    "VERIFICATION-v3.json": {
+      "version": "pollux-picks-v7",
+      "objects": 127,
+      "removedObjectsAbsent": true,
+      "catalogCount": 127,
+      "doubledOriginals": [
+        "d191aff7",
+        "d191ff6a",
+        "bb626ef3",
+        "2a3d8714"
+      ],
+      "channelImages": {
+        "1b833d24": {
+          "name": "Action",
+          "audioStatus": "supplied",
+          "soundEvent": "tv_action_exp",
+          "frames": [
+            1,
+            2,
+            3
+          ]
+        },
+        "5fa381c1": {
+          "name": "Cartoons",
+          "audioStatus": "supplied",
+          "soundEvent": "tv_cartoon_cheap",
+          "frames": [
+            10,
+            11,
+            12
+          ]
+        },
+        "fc8d548b": {
+          "name": "Romance",
+          "audioStatus": "supplied",
+          "soundEvent": "tv_romance_exp",
+          "frames": [
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "pendingAudio": [],
+      "rejectedFireAudioUnreachable": true,
+      "mudPourStreamOmitted": true,
+      "boggsHoldsChoppedApplesAndFilledPot": true,
+      "boggsBoilingAudioPlaysAndLoops": true,
+      "steamerStaysClosedAndLoopsAudio": true,
+      "playhouseInterior": [
+        {
+          "view": "NE",
+          "changes": 83020,
+          "protectedChanges": 0
+        },
+        {
+          "view": "SE",
+          "changes": 53420,
+          "protectedChanges": 0
+        },
+        {
+          "view": "SW",
+          "changes": 72105,
+          "protectedChanges": 0
+        },
+        {
+          "view": "NW",
+          "changes": 63131,
+          "protectedChanges": 0
+        }
+      ],
+      "poseViewDraws": 4112,
+      "scaleChanges": 0,
+      "mediaChecksums": 2551,
+      "allReferencedMediaPresent": true,
+      "customDurationsPersistAfterTimerExpiry": true,
+      "responsiveWidths": [
+        320,
+        480,
+        920
+      ],
+      "seamChecks": [
+        {
+          "id": "645542df",
+          "view": "NE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "645542df",
+          "view": "SE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "645542df",
+          "view": "SW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "645542df",
+          "view": "NW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "dbeb6614",
+          "view": "NE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "dbeb6614",
+          "view": "SE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "dbeb6614",
+          "view": "SW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "dbeb6614",
+          "view": "NW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "42c078b3",
+          "view": "NE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "42c078b3",
+          "view": "SE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "42c078b3",
+          "view": "SW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "42c078b3",
+          "view": "NW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "eea95801",
+          "view": "NE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "eea95801",
+          "view": "SE",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "eea95801",
+          "view": "SW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        },
+        {
+          "id": "eea95801",
+          "view": "NW",
+          "changedChannels": 0,
+          "maxDifference": 0
+        }
+      ],
+      "pageErrors": []
+    }
+  },
+  "installer": "Selective edits, newer skin kept, backup, idempotence and unknown-code rejection passed.",
+  "caseyPackager": "Passed on unchanged canonical Casey checkout.",
+  "noNewMedia": true,
+  "uiRedesign": "Still paused"
+}

@@ -1,0 +1,27 @@
+SIMPOM — LOCAL BUILD/BUY MUSIC
+
+INSTALL
+1. Close SimPom.
+2. Extract this ZIP into your EXISTING SimPom folder, beside SimPom.html.
+3. Double-click Apply SimPom Music.cmd and wait for Done.
+4. Reopen the same SimPom.html.
+
+USE
+Open Build Mode (the settings button previously called Durations).
+Click Music folder... and select your Sims Music folder. If it contains
+Build and Buy subfolders, only those tracks are used. You can also choose
+just Build, just Buy, or your own folder of supported music files.
+
+Music plays and shuffles in Buy/Build Mode. Object sounds stop there.
+Live Mode stops music and starts/resumes object sounds. The timer keeps
+counting while you browse. Sound and Volume control both modes.
+
+Choose the folder again after reopening SimPom. Firefox does not retain
+folder access. Music stays in its original location: no upload, copy,
+base64 embedding, IndexedDB or music files in browser storage.
+
+The installer uses the Node.js already installed for your local launcher.
+It backs up SimPom.html and player.js under _simpom-backups, then makes
+specific edits. It keeps your current skin, object data, media and saves.
+If it does not recognize the installed code it stops before changing it.
+Running it again is safe. The visual UI redesign remains paused.

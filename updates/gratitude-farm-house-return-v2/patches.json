@@ -1,0 +1,25 @@
+{
+  "path": "assets/apps/gratitude-farm/farm.js",
+  "changes": [
+    {
+      "before": "const farmhouse=[[26,57],[118,0],[142,16],[174,51],[172,105],[79,123],[35,103]];",
+      "after": "const farmhouse=[[24,57],[118,0],[145,16],[176,51],[176,108],[160,125],[79,128],[34,105]];let farmReturn=null;"
+    },
+    {
+      "before": " function visitFarm(){\n  if(scene!=='spring'||stage!=='spring'||!savedDay())return;\n  FarmActors.reset();farmer.x=158;farmer.y=137;if(!allowed(farmer.x,farmer.y)){farmer.x=187;farmer.y=164;}farmer.facing='SW';farmer.flip=false;FarmActors.placeDog(farmer.x+18,farmer.y+10);FarmActors.resetTrail();\n  scene='farm';care=null;pendingJoy=null;reaction=null;animals.forEach(a=>{a.carried=false;});farmVisit();syncSceneAudio();canvas.focus();\n }",
+      "after": " function visitFarm(){\n  if(scene!=='spring'||stage!=='spring'||(!savedDay()&&!farmReturn))return;\n  const back=farmReturn;farmReturn=null;\n  FarmActors.reset();farmer.x=158;farmer.y=137;if(!allowed(farmer.x,farmer.y)){farmer.x=187;farmer.y=164;}farmer.facing='SW';farmer.flip=false;FarmActors.placeDog(farmer.x+18,farmer.y+10);FarmActors.resetTrail();\n  scene='farm';care=null;pendingJoy=null;reaction=null;animals.forEach(a=>{a.carried=false;});\n  if(back&&back.stage!=='spring'){savedEntry=back.savedEntry&&book.entries.find(e=>e.id===back.savedEntry.id)||null;const next=draft().done.findIndex(v=>!v);if(next<0)diaryMenu();else{joyIndex=next;beginJoy();}}else farmVisit();\n  syncSceneAudio();if(stage==='joy')focusJoy();else canvas.focus();\n }"
+    },
+    {
+      "before": "const entry=savedDay();if(scene!=='farm'||stage!=='spring'||!entry)return;\n  animals.forEach(a=>{a.carried=false;});FarmSpring.captureArrival();goSpring(entry);canvas.focus();",
+      "after": "const entry=savedDay()||book.entries.at(-1);if(scene!=='farm'||!entry)return;\n  farmReturn={stage:stage==='saving'?'spring':stage,savedEntry};animals.forEach(a=>{a.carried=false;});FarmSpring.captureArrival();goSpring(entry);canvas.focus();"
+    },
+    {
+      "before": "function newEntry(){book.draft={id:Date.now().toString(36),date:today(),joys:['','',''],done:[false,false,false]};savedEntry=null;",
+      "after": "function newEntry(){book.draft={id:Date.now().toString(36),date:today(),joys:['','',''],done:[false,false,false]};savedEntry=null;farmReturn=null;"
+    },
+    {
+      "before": "if(stage==='spring'&&savedDay()&&hitBuilding(farmhouse,x,y)){returnToSpring();return;}",
+      "after": "if(hitBuilding(farmhouse,x,y)){if(savedDay()||book.entries.length)returnToSpring();else setHelp('Write a day in the diary before visiting the hot spring.');return;}"
+    }
+  ]
+}

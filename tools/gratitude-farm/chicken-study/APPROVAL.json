@@ -1,0 +1,9 @@
+{
+  "approvedOn": "2026-12-11",
+  "approvedCommit": "e070f82",
+  "userStatement": "the chicken looks right.",
+  "scope": "Chicken movement preview: selected calm frames, anchors, scale and cadence.",
+  "framesCyclesMotionSha256": "7e7a81987e2da272b7f87bee3e7fa0ef5b2538714c3ead5932a2ba21106e4d9c",
+  "constraint": "Never use bug-eyed, hurt or alarmed animal poses.",
+  "otherAnimalsApproved": false
+}

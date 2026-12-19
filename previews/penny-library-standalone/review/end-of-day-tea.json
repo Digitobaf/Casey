@@ -1,0 +1,34 @@
+{
+  "teaOnlyAfterCompletedDay": true,
+  "teaSurvivesCompletedDayReload": true,
+  "teaClearsOnOpeningNextDay": true,
+  "completionStillCollectsExactlyTenPennies": true,
+  "originalBoothImageUnchanged": true,
+  "pageErrors": [],
+  "teaClearOfSummaryAtMobileSizes": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "summaryBottom": 421.1875,
+      "teaTop": 523.0625
+    },
+    {
+      "viewport": [
+        320,
+        740
+      ],
+      "summaryBottom": 382.390625,
+      "teaTop": 447.984375
+    },
+    {
+      "viewport": [
+        640,
+        360
+      ],
+      "summaryBottom": 223.328125,
+      "teaTop": 236.734375
+    }
+  ]
+}

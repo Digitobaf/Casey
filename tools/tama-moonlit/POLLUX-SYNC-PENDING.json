@@ -1,0 +1,26 @@
+{
+  "status": "Reported installed; actual files not yet received for repository reconciliation",
+  "reportedBy": "Pollux",
+  "reportedTime": "2026-11-29 21:06 Asia/Manila",
+  "installedRoot": "C:\\Users\\ADMIN\\Documents\\Casey's Room\\",
+  "newerThanRepositoryTamaCommit": "f73ba464df545a61afb79a35ccff23373dc09e6e",
+  "files": [
+    {
+      "path": "assets/apps/tamascape.html",
+      "bytes": 35791,
+      "sha256": "97440daff5f2a228330f92a63ecba9384bbc6064e96157282cb51ad9ebe74628"
+    },
+    {
+      "path": "assets/tamascape/audio/6086b1c29b8150edec94aff9.ogg",
+      "bytes": 1351251,
+      "sha256": "6086b1c29b8150edec94aff9bb5eba9c5d9ec2ce19908a118512a7ab10cf7ec4"
+    },
+    {
+      "path": "assets/manifest.json",
+      "sha256": "d015beba0c8ee97facdae08975d51a35a5864779a80488dd789ad760b3d46862"
+    }
+  ],
+  "references343": "Original split-migration reference count, not current asset count; leave unchanged.",
+  "preserveInstalledAnimationAndAudio": true,
+  "simPomUpdateDoesNotWriteTamaOrReplaceManifestAssets": true
+}

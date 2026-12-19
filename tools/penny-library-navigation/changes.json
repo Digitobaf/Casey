@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "changes": [
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "trigger.addEventListener('click',()=>turn(true));",
+      "after": "const flowers=document.createElement('button');flowers.id='penny-returns-flowers';flowers.type='button';flowers.setAttribute('aria-label','Turn toward the returns station');flowers.style.cssText='position:absolute;left:61.5%;top:53.5%;width:23.5%;height:24%;z-index:5;border:0;padding:0;background:transparent;outline:none;box-shadow:none;cursor:pointer';flowers.disabled=true;flowers.style.pointerEvents='none';lending.append(flowers);flowers.addEventListener('click',()=>turn(true));\n trigger.addEventListener('click',()=>turn(true));"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "else if(event.key==='\\\\'||event.code==='ShiftRight'){event.preventDefault();event.stopImmediatePropagation();}",
+      "after": "else if(event.key==='\\\\'){event.preventDefault();event.stopImmediatePropagation();if(safe(()=>R.collect())){const data=R.snapshot(),q=data.queue.find(q=>q.id===data.selection?.id&&!q.done)||data.queue.find(q=>q.onStack&&!q.done);if(q&&safe(()=>R.select(q.id))){uiSignature='';refreshReturns();}else status.textContent='All returns checked in.';}}else if(event.code==='ShiftRight'){event.preventDefault();event.stopImmediatePropagation();}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "trigger.disabled=teaPutAway||!ready()",
+      "after": "flowers.disabled=!ready();flowers.style.pointerEvents=flowers.disabled?'none':'auto';trigger.disabled=teaPutAway||!ready()"
+    },
+    {
+      "before": "if(slot==='checkedOut'){for(const k of coKeys){used.delete(k);used.served?.delete(k);}used.coRound=(used.coRound||1)+1;}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;}\n  options=pool();",
+      "after": "if(slot==='checkedOut'){options=catalog.filter(b=>coKeys.has(titleKey(b.title))&&!pending.has(titleKey(b.title)));}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;options=pool();}",
+      "target": "assets/apps/penny-library/assets/game.js"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+/* Test-only server: use Casey's actual public asset handler without chat credentials. */
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
+const root=path.resolve(process.argv[2]),{serveAsset}=await import(pathToFileURL(path.join(root,'aim-local/asset-server.mjs')));
+http.createServer(async(req,res)=>{if(await serveAsset(req,res,path.join(root,'Caseys-Room-with-Mood-Ring.html')))return;if(req.url==='/'||req.url?.startsWith('/Caseys-Room-with-Mood-Ring.html')){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'});fs.createReadStream(path.join(root,'Caseys-Room-with-Mood-Ring.html')).pipe(res);return;}res.writeHead(503,{'Content-Type':'application/json'});res.end(JSON.stringify({error:{message:'Offline test fixture'},connected:false}));}).listen(0,'127.0.0.1',function(){console.log(this.address().port);});

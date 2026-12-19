@@ -1,0 +1,69 @@
+{
+  "baseCommit": "2649c891a06970d497497e6ca63704ecc4251b98",
+  "protectedFilesByteIdentical": [
+    "Caseys-Room-with-Mood-Ring.html",
+    "assets/runtime/asset-loader.js",
+    "assets/manifest.json",
+    "assets/apps/corkboard.js",
+    "assets/apps/corkboard.json",
+    "assets/apps/lara-pet.js",
+    "assets/apps/lara-pet.css",
+    "assets/apps/lara-manifest.json",
+    "assets/apps/simpom/player.js",
+    "assets/apps/tamascape.html",
+    "assets/apps/automaton.js",
+    "aim-local/server.mjs"
+  ],
+  "polluxCssBlockPreservedByteForByte": true,
+  "tvSpritePathRetainedAndExistingFileNotReplaced": true,
+  "actualUploadChecks": {
+    "actualUploadedInstallerRejectionReproduced": true,
+    "actualUploadedFilesUpgradeWithSmallRepair": true,
+    "polluxAnimationCssPreservedByteForByte": true,
+    "existingSpriteFileAndPathUnchanged": true,
+    "all76DesignsInstalled": true,
+    "tvBreathingTransformsAnimate": true,
+    "tvImportClickRemainsAvailable": true,
+    "ceramicSelectionTrayWorks": true,
+    "mainAndLaraUnchanged": true,
+    "browserCheckUsesSyntheticSpriteBecauseOriginalBinaryWasNotUploaded": true,
+    "pageErrors": []
+  },
+  "recovery": {
+    "validEarlierPartialFixesAccepted": [
+      "d3a3234+notes",
+      "3a6b481+notes",
+      "new-board+sharp-without-notes",
+      "Windows-CRLF-with-BOM"
+    ],
+    "oldInstallerRejectionReproduced": true,
+    "nestedFullKitFindsInstalledParent": true,
+    "smallRepairReusesNestedFullPayload": true,
+    "resultFileWritten": true,
+    "activeServedFilesVerified": true,
+    "differentServedCopyDetected": true
+  },
+  "installerPreservation": {
+    "htmlLoaderLaraOtherAppsAndPrivateFilesByteIdentical": true,
+    "existingCatalogAndLocalDesignsRetained": true,
+    "customFontAndOtherConfigFieldsRetained": true,
+    "existingMediaAndManifestMetadataRetained": true,
+    "payloadChecksumsVerified": true,
+    "corruptMediaRejectedBeforeWrites": true,
+    "rollback": true,
+    "idempotent": true,
+    "unknownNewerCorkBoardCodePreserved": true,
+    "noFontOrHtmlInPublicKit": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 2649c891a06970d497497e6ca63704ecc4251b98 passed; generic ZIPs restored, not delivered.",
+  "smallRepair": {
+    "path": "previews/Caseys-Room-Cork-Board-Installer-Fix.zip",
+    "bytes": 9897,
+    "sha256": "283c4da5245a088dfc3bb528659adf15ad8f9984dc91f723b4fe6a69abb089de"
+  },
+  "correctedFullUpdate": {
+    "path": "previews/Caseys-Room-Cork-Board-Revisions.zip",
+    "bytes": 11386511,
+    "sha256": "85024c8cb853c3c236cb9d05493f6850aca4611b28a85c69506bbac7cadb345a"
+  }
+}

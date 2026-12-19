@@ -1,0 +1,15 @@
+{
+  "keyboardApostropheRecognizesKingSolomonsMines": true,
+  "plainKeyboardThereseRaquinAccepted": true,
+  "acuteGraveAndDecomposedAccentsAccepted": true,
+  "wrongLettersStillRejectedWithAccentFolding": true,
+  "straightAndCurlyAcceptedInBothDirections": true,
+  "checkedOutClassificationPreservedAcrossQuoteStyles": true,
+  "straightAndCurlyDoubleQuotesAccepted": true,
+  "missingApostropheWrongSpellingAndWrongCaseStillRejected": true,
+  "actualMisspelledRequestRemainsNotInCatalog": true,
+  "draftAndPrintedTitlePreservedAcrossReload": true,
+  "recognizedCheckedOutTitleCanBeCorrectlyDenied": true,
+  "unrelatedStorageRetained": true,
+  "pageErrors": []
+}

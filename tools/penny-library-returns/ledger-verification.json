@@ -1,0 +1,10 @@
+{
+  "randomTwoThreeAndFourBooksVerified": true,
+  "distinctOutstandingLoansAndSlots": true,
+  "queueAndStackSurviveReload": true,
+  "wrongTitleNameAndStorageFailureKeepBookCheckedOut": true,
+  "successfulReturnUpdatesBothCatalogSets": true,
+  "realApprovedBorrowerAndCardRetained": true,
+  "returnedBookCanBeBorrowedAgain": true,
+  "originalGameSaveUntouched": true
+}

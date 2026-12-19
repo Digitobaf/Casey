@@ -1,0 +1,17 @@
+{
+  "path": "assets/apps/gratitude-farm/farm.js",
+  "changes": [
+    {
+      "before": "async function boot(){while(!FarmActors.status().ready)await new Promise(resolve=>requestAnimationFrame(resolve));makeIcons();",
+      "after": "async function boot(){while(!IM.glossy_heart||!IM.day_diary_ui)await new Promise(resolve=>requestAnimationFrame(resolve));makeIcons();while(!FarmActors.status().ready)await new Promise(resolve=>requestAnimationFrame(resolve));"
+    },
+    {
+      "before": "const root=document.querySelector('main'),box=document.querySelector('.display'),toolbar=document.querySelector('nav'),help=document.querySelector('#help');",
+      "after": "const root=document.querySelector('main'),box=document.querySelector('.display'),toolbar=document.querySelector('nav'),help=document.querySelector('#help');\n // Reveal the XP chrome only after its real heart has been painted.\n root.style.visibility='hidden';"
+    },
+    {
+      "before": "q.drawImage(glyph,Math.round((c.width-w)/2),Math.round((c.height-h)/2),w,h);}}",
+      "after": "q.drawImage(glyph,Math.round((c.width-w)/2),Math.round((c.height-h)/2),w,h);}root.style.visibility='visible';}"
+    }
+  ]
+}

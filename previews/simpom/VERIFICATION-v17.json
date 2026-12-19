@@ -1,0 +1,32 @@
+{
+  "settingsInsets": {
+    "dockSizeRetained": [
+      420,
+      100
+    ],
+    "controlsInsetAtLeast6px": true,
+    "closeFullyInset": true,
+    "closeDoesNotOverlapEnhanced": true,
+    "spinnerEditsWork": true,
+    "closeWorks": true,
+    "preferencesPersist": true,
+    "pageErrors": []
+  },
+  "nativeLayout": {
+    "nativeSpriteSizes": true,
+    "integerSpriteOrigins": true,
+    "connectorJoinMaxChannelDelta": 6,
+    "matchingNative100pxBands": true,
+    "catalogArrows49pxTallOnBothSides": true,
+    "searchInBuildFiltersCatalog": true,
+    "selectionAndPlaybackAfterFiltering": true,
+    "pageErrors": []
+  },
+  "installer": {
+    "v16UpgradePassed": true,
+    "unknownNewerCodeRefused": true,
+    "priorCodeBackedUp": true,
+    "repeatIsIdempotent": true,
+    "installedHashesMatch": true
+  }
+}

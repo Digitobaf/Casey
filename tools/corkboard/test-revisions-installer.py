@@ -1,0 +1,24 @@
+"""Retain installed Casey/private bytes and merge only the queued Cork Board additions."""
+from pathlib import Path
+import json,subprocess,tempfile,zipfile,hashlib
+repo=Path(__file__).resolve().parents[2];base='1d156b979b72fbab777d3b2650e050f7a283fd4a';kit=repo/'previews/Caseys-Room-Cork-Board-Revisions.zip'
+with tempfile.TemporaryDirectory(prefix='corkboard-revisions-')as temp:
+ root=Path(temp);original={n:subprocess.check_output(['git','show',base+':'+n],cwd=repo)for n in ['assets/apps/corkboard.js','assets/apps/corkboard.css','assets/apps/corkboard.json','assets/runtime/asset-loader.js','assets/manifest.json','Caseys-Room-with-Mood-Ring.html','assets/apps/lara-pet.js','assets/apps/lara-pet.css','assets/apps/lara-manifest.json','assets/apps/simpom/player.js','aim-local/server.mjs']};original["CASEY'S ROOM MAIN.html"]=b'NEWER INSTALLED MAIN';original['aim-local/.env']=b'PRIVATE TEST SENTINEL';original['assets/corkboard/fonts/local.ttf']=b'PRIVATE FONT SENTINEL'
+ config=json.loads(original['assets/apps/corkboard.json']);config['font']='/assets/corkboard/fonts/local.ttf';config['customMetadata']={'preserve':True};config['decorations'].append(dict(id='newer-local-design',name='Newer local design',src='/local.png',rect=[0,0,50,50],size=68,group='Local'));original['assets/apps/corkboard.json']=(json.dumps(config,indent=2)+'\n').encode();manifest=json.loads(original['assets/manifest.json']);manifest['localMetadata']={'preserve':True};manifest['assets'].append(dict(path='assets/tamascape/audio/newer-local.ogg',mime='audio/ogg',sha256='local',bytes=4));original['assets/manifest.json']=(json.dumps(manifest,indent=2)+'\n').encode()
+ for n,b in original.items():p=root/n;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b)
+ with zipfile.ZipFile(kit)as z:assert z.testzip()is None;assert not any(n.endswith(('.ttf','.html','.env'))for n in z.namelist());z.extractall(root)
+ spec=json.loads((root/'updates/corkboard-revisions-v1/install.json').read_text());helper=root/'tools/corkboard/apply-revisions.mjs';command=['node',str(helper),str(root)]
+ def unchanged():
+  for n,b in original.items():assert(root/n).read_bytes()==b,n
+  for f in spec['media']:assert not(root/f['path']).exists()
+ media=root/'updates/corkboard-revisions-v1'/spec['media'][0]['path'];good=media.read_bytes();media.write_bytes(good+b'corrupt');r=subprocess.run(command,capture_output=True,text=True);assert r.returncode and'Incomplete Cork Board download'in r.stderr;media.write_bytes(good);unchanged()
+ code=f"import {{apply}} from {json.dumps(helper.as_uri())};try{{apply({json.dumps(str(root))},{{failAfterWrites:5}});process.exitCode=9}}catch(e){{if(!e.message.includes('Original files were restored'))throw e}}";r=subprocess.run(['node','--input-type=module','-e',code],capture_output=True,text=True);assert r.returncode==0,r.stderr;unchanged()
+ r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==0,r.stderr
+ for n,b in original.items():
+  if n not in ['assets/apps/corkboard.js','assets/apps/corkboard.css','assets/apps/corkboard.json','assets/manifest.json']:assert(root/n).read_bytes()==b,n
+ after=json.loads((root/'assets/apps/corkboard.json').read_text());assert after['decorations'][:len(config['decorations'])]==config['decorations'];assert after['decorations'][len(config['decorations']):]==spec['configPatch']['decorations'];assert{k:v for k,v in after.items()if k not in ['decorations','pinPickerArt','discardSound']}=={k:v for k,v in config.items()if k!='decorations'}
+ after=json.loads((root/'assets/manifest.json').read_text());assert after['assets']==manifest['assets']+spec['media'];assert{k:v for k,v in after.items()if k!='assets'}=={k:v for k,v in manifest.items()if k!='assets'}
+ for f in spec['files']+spec['media']:assert hashlib.sha256((root/f['path']).read_bytes()).hexdigest()==f['sha256']
+ count=len(list((root/'_migration-backups').iterdir()));r=subprocess.run(command,capture_output=True,text=True);assert r.returncode==0 and'already installed'in r.stdout;assert len(list((root/'_migration-backups').iterdir()))==count
+ js=root/'assets/apps/corkboard.js';js.write_bytes(js.read_bytes()+b'\n// newer local Cork Board code');unknown=js.read_bytes();r=subprocess.run(command,capture_output=True,text=True);assert r.returncode and'needs reconciliation'in r.stderr;assert js.read_bytes()==unknown
+ report=dict(htmlLoaderLaraOtherAppsAndPrivateFilesByteIdentical=True,existingCatalogAndLocalDesignsRetained=True,customFontAndOtherConfigFieldsRetained=True,existingMediaAndManifestMetadataRetained=True,payloadChecksumsVerified=True,corruptMediaRejectedBeforeWrites=True,rollback=True,idempotent=True,unknownNewerCorkBoardCodePreserved=True,noFontOrHtmlInPublicKit=True);(repo/'tools/corkboard/revisions-installer-verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))

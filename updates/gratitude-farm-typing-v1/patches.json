@@ -1,0 +1,21 @@
+{
+  "path": "assets/apps/gratitude-farm/farm.js",
+  "changes": [
+    {
+      "before": "Pete is watering the tomatoes. Press Enter or click to start writing.",
+      "after": "Pete is watering the tomatoes. Start typing a joy whenever you are ready."
+    },
+    {
+      "before": " function beginJoy(){stage='joy';hooks.petePose=null;input.value=joys[joyIndex];input.hidden=false;setHelp('Joy '+(joyIndex+1)+' of 3. Write a joy, then press Enter to visit '+labels[joyIndex].toLowerCase()+'.');updateControls();}",
+      "after": " function focusJoy(){\n  if(stage!=='joy'||phase!=='farm'||!document.hasFocus()||document.querySelector('main').hidden)return;\n  route=[];keys.clear();farmer.moving=false;input.focus({preventScroll:true});\n }\n function beginJoy(){stage='joy';hooks.petePose=null;input.value=joys[joyIndex];input.hidden=false;setHelp('Joy '+(joyIndex+1)+' of 3. Write a joy, then press Enter to visit '+labels[joyIndex].toLowerCase()+'.');updateControls();focusJoy();}"
+    },
+    {
+      "before": "stage=returnStage;input.hidden=stage!=='joy';updateControls();canvas.focus();",
+      "after": "stage=returnStage;input.hidden=stage!=='joy';updateControls();if(stage==='joy')focusJoy();else canvas.focus();"
+    },
+    {
+      "before": "  if(stage==='diaryMenu'){if(e.key",
+      "after": "  if((stage==='watering'||stage==='joy')&&(e.target===canvas||e.target===document.body)&&!e.isComposing){\n   const typing=!e.ctrlKey&&!e.metaKey&&!e.altKey&&(e.key.length===1||e.key==='Dead');\n   const pasting=!e.altKey&&((e.key.toLowerCase()==='v'&&(e.ctrlKey||e.metaKey))||(e.key==='Insert'&&e.shiftKey));\n   if(typing||pasting){if(stage==='watering')beginJoy();focusJoy();e.stopImmediatePropagation();return;}\n  }\n  if(stage==='diaryMenu'){if(e.key"
+    }
+  ]
+}

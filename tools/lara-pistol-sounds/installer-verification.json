@@ -1,0 +1,13 @@
+{
+  "onlyNinePistolSoundArraysChanged": true,
+  "newerLocalLaraMetadataPreserved": true,
+  "allOtherProgramsHtmlRuntimeAndPrivateFilesByteIdentical": true,
+  "threeClipsHashVerified": true,
+  "allPreviousMediaRecordsAndOtherManifestFieldsPreserved": true,
+  "corruptSourceRejectedBeforeWrites": true,
+  "customPistolCuesPreserved": true,
+  "failedWritesRolledBack": true,
+  "idempotent": true,
+  "publicKitContainsNoGameAudio": true,
+  "windowsZipPickerReviewedButNotExecutedOnLinux": true
+}

@@ -1,0 +1,296 @@
+{
+  "selectedCount": 9,
+  "other41Preserved": true,
+  "originalFilesPreserved": true,
+  "method": "Original portrait above y=1140 kept intact; generated clothing below, sixty-pixel clothing-only join; all originals retained.",
+  "sprites": [
+    {
+      "id": "angus-moorhouse",
+      "name": "Angus Moorhouse",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 1/Angus Moorhouse.png",
+      "file": "assets/art/patrons-extended/Angus Moorhouse.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-3.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          87.0,
+          5,
+          1212.0,
+          1600
+        ],
+        "visibleHeight": 0.83,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        3930,
+        2620
+      ],
+      "atlasSize": [
+        1536,
+        1024
+      ],
+      "atlasColumn": 0,
+      "sourceSha256": "cfef78d00f16a1c59a2c84ab37d4100a0c2da28cf849380cf3453913e09fbe39"
+    },
+    {
+      "id": "bernard-caldwell",
+      "name": "Bernard Caldwell",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 1/Bernard Caldwell.png",
+      "file": "assets/art/patrons-extended/Bernard Caldwell.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-3.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          132.0,
+          6,
+          1210.0,
+          1600
+        ],
+        "visibleHeight": 0.84,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        3930,
+        2620
+      ],
+      "atlasSize": [
+        1536,
+        1024
+      ],
+      "atlasColumn": 1,
+      "sourceSha256": "20a0a6880e27e54062e287eecec1702a97de002c56c7cc1df44a0d7ee161498b"
+    },
+    {
+      "id": "gabrielle-faber",
+      "name": "Gabrielle Faber",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 1/Gabrielle Faber.png",
+      "file": "assets/art/patrons-extended/Gabrielle Faber.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-3.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          219.0,
+          20,
+          1174.0,
+          1600
+        ],
+        "visibleHeight": 0.77,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        3930,
+        2620
+      ],
+      "atlasSize": [
+        1536,
+        1024
+      ],
+      "atlasColumn": 2,
+      "sourceSha256": "49b88636515a44f2f905c7246f270afc76aee7a5ad83f0b2a5820fd9737947fe"
+    },
+    {
+      "id": "madeline-albrecht",
+      "name": "Madeline Albrecht",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 1/Madeline Albrecht.png",
+      "file": "assets/art/patrons-extended/Madeline Albrecht.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-4.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          260.0,
+          6,
+          1083.0,
+          1600
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        3930,
+        2620
+      ],
+      "atlasSize": [
+        1536,
+        1024
+      ],
+      "atlasColumn": 2,
+      "sourceSha256": "82f296377517c7bd228662a34fb44696d742afaa7255186f2db8fd52c0a00506"
+    },
+    {
+      "id": "matteo-russo",
+      "name": "Matteo Russo",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 1/Matteo Russo.png",
+      "file": "assets/art/patrons-extended/Matteo Russo.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-9.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          1.0,
+          18,
+          1310.0,
+          1600
+        ],
+        "visibleHeight": 0.77,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        2620,
+        2620
+      ],
+      "atlasSize": [
+        1254,
+        1254
+      ],
+      "atlasColumn": 0,
+      "sourceSha256": "80338dd78b98a709371e330827a36631664fcc73e1229fcfdda95d35571e5f05"
+    },
+    {
+      "id": "sadie-meriweather",
+      "name": "Sadie Meriweather",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 2/Sadie Meriweather.png",
+      "file": "assets/art/patrons-extended/Sadie Meriweather.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-9.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          122.0,
+          12,
+          1155.0,
+          1600
+        ],
+        "visibleHeight": 0.8,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        2620,
+        2620
+      ],
+      "atlasSize": [
+        1254,
+        1254
+      ],
+      "atlasColumn": 1,
+      "sourceSha256": "c2b79ca4339b939b811d7aafc1ea24a2656e405889e792f77f3d73c7991f7a49"
+    },
+    {
+      "id": "sophia-paget",
+      "name": "Sophia Paget",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 2/Sophia Paget.png",
+      "file": "assets/art/patrons-extended/Sophia Paget.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-10.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          177.0,
+          3,
+          1161.0,
+          1600
+        ],
+        "visibleHeight": 0.84,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        2620,
+        2620
+      ],
+      "atlasSize": [
+        1254,
+        1254
+      ],
+      "atlasColumn": 0,
+      "sourceSha256": "ee1793adde1327c4e5480e65488a8e29ebbc1fc653e404fffacc8389796848db"
+    },
+    {
+      "id": "stella-glasco",
+      "name": "Stella Glasco",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 2/Stella Glasco.png",
+      "file": "assets/art/patrons-extended/Stella Glasco.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-10.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          126.0,
+          1,
+          1181.0,
+          1600
+        ],
+        "visibleHeight": 0.79,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        2620,
+        2620
+      ],
+      "atlasSize": [
+        1254,
+        1254
+      ],
+      "atlasColumn": 1,
+      "sourceSha256": "c652e4ce486844d192980e3f8f16beba506f8d67819894015ba2e5cc7a36867c"
+    },
+    {
+      "id": "vivienne-towry",
+      "name": "Vivienne Towry",
+      "original": "assets/art/patrons-second-batch/Next Character Sprites 2/Vivienne Towry.png",
+      "file": "assets/art/patrons-extended/Vivienne Towry.svg",
+      "atlas": "assets/art/patrons-extended/body-atlas-11.png",
+      "layout": {
+        "size": [
+          1310,
+          1600
+        ],
+        "bounds": [
+          72.0,
+          11,
+          1234.0,
+          1600
+        ],
+        "visibleHeight": 0.79,
+        "child": false
+      },
+      "faceProtectedAbove": 1140,
+      "referenceCanvas": [
+        1310,
+        1965
+      ],
+      "atlasSize": [
+        1024,
+        1536
+      ],
+      "atlasColumn": 0,
+      "sourceSha256": "36a88f05fb64c4ad103d0af7fbe9d52e9ab7e4bef75e9bc5a7b1f4cc3b3d4820"
+    }
+  ]
+}

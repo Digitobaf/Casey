@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "target": "assets/apps/penny-library/assets/config.js",
+  "before": "\"checkedOut\": [\n        \"assets/sounds/checked-out/ElevenLabs_2026-12-13T23_37_01_Amelia%20-%20Enthusiastic%20and%20Expressive_pvc_sp100_s50_sb4_se61_m2.mp3\",\n        \"assets/sounds/checked-out/ElevenLabs_2026-12-13T23_38_22_Amelia%20-%20Enthusiastic%20and%20Expressive_pvc_sp100_s50_sb4_se61_m2.mp3\",\n        \"assets/sounds/checked-out/ElevenLabs_2026-12-14T07_45_52_Amelia%20-%20Enthusiastic%20and%20Expressive_pvc_sp96_s7_sb0_se85_m2.mp3\",\n        \"assets/sounds/checked-out/ElevenLabs_2026-12-14T07_47_16_Amelia%20-%20Enthusiastic%20and%20Expressive_pvc_sp96_s7_sb0_se85_m2.mp3\",\n        \"assets/sounds/checked-out/ElevenLabs_2026-12-14T07_49_45_Amelia%20-%20Enthusiastic%20and%20Expressive_pvc_sp96_s7_sb0_se85_m2.mp3\"\n]",
+  "after": "\"checkedOut\": [\n        \"assets/sounds/checked-out-revised/862dc1dd2794d75456ab4318.mp3\",\n        \"assets/sounds/checked-out-revised/d058cfdf1d8f0ee4fbde59d8.mp3\",\n        \"assets/sounds/checked-out-revised/84aa349459021fbc6456fefb.mp3\",\n        \"assets/sounds/checked-out-revised/f822a1100822adf9ea9fe1e9.mp3\",\n        \"assets/sounds/checked-out-revised/8ced1eaaa27fb782e8f7d5ab.mp3\"\n]",
+  "assets": [
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out-revised/862dc1dd2794d75456ab4318.mp3",
+      "bytes": 58314,
+      "sha256": "862dc1dd2794d75456ab431837c8ef597d8929fb824efc0c6435b65985d6753d",
+      "mime": "audio/mpeg",
+      "sourceName": "ElevenLabs_2026-12-13T23_37_01_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out-revised/d058cfdf1d8f0ee4fbde59d8.mp3",
+      "bytes": 62076,
+      "sha256": "d058cfdf1d8f0ee4fbde59d8bc89807aa009ecb0a91cc75e93ebc1c90ba37348",
+      "mime": "audio/mpeg",
+      "sourceName": "ElevenLabs_2026-12-13T23_38_22_Amelia - Enthusiastic and Expressive_pvc_sp100_s50_sb4_se61_m2.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out-revised/84aa349459021fbc6456fefb.mp3",
+      "bytes": 93423,
+      "sha256": "84aa349459021fbc6456fefbd6ed1e181cd630612f6929606de35d3b1d1bb6d0",
+      "mime": "audio/mpeg",
+      "sourceName": "ElevenLabs_2026-12-14T07_45_52_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out-revised/f822a1100822adf9ea9fe1e9.mp3",
+      "bytes": 80884,
+      "sha256": "f822a1100822adf9ea9fe1e954a33aa010d51e36fb801c90c50021f4fdf3c2f0",
+      "mime": "audio/mpeg",
+      "sourceName": "ElevenLabs_2026-12-14T07_47_16_Amelia - Enthusiastic and Expressive_pvc_sp96_s7_sb0_se85_m2.mp3"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/checked-out-revised/8ced1eaaa27fb782e8f7d5ab.mp3",
+      "bytes": 73361,
+      "sha256": "8ced1eaaa27fb782e8f7d5abe003d3ccd2c1ab8bec03b8dd2eeeae34ddb4064e",
+      "mime": "audio/mpeg",
+      "sourceName": "new.mp3"
+    }
+  ]
+}

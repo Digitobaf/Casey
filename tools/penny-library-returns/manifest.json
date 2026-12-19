@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "gameChanges": [
+    {
+      "before": "RENEWALS_PER_DAY=2;",
+      "after": "RENEWALS_PER_DAY=2;\nwindow.PennyLibraryReturns?.registerCatalog(checked,coKeys);"
+    },
+    {
+      "before": "state.results.push(result);",
+      "after": "state.results.push(result);if(choice==='APPROVED')window.PennyLibraryReturns?.recordLoan(p,state.day,state.index);"
+    },
+    {
+      "before": "C.sounds?.paper,...(C.sounds?.notInCatalog",
+      "after": "C.sounds?.paper,C.sounds?.returnThud,C.sounds?.returnCheckIn,...(C.sounds?.notInCatalog"
+    },
+    {
+      "before": "window.PennyLibrary=Object.freeze({getCatalogInfo:",
+      "after": "window.PennyLibrary=Object.freeze({playReturnThud:()=>sounds.play('returnThud'),playReturnPaper:()=>sounds.play('paper'),playReturnCheckIn:()=>sounds.play('returnCheckIn'),getCatalogInfo:"
+    },
+    {
+      "before": "if(state.completed){state.stage='summary';if(state.closingAudio?.teaVisible===false){state.closingAudio.teaVisible=true;state.closingAudio.status='interrupted';}}",
+      "after": "if(state.completed){state.stage='summary';if(state.closingAudio&&(state.closingAudio.teaVisible===false||state.closingAudio.status==='started')){state.closingAudio.teaVisible=true;state.closingAudio.status='interrupted';}}"
+    },
+    {
+      "before": "$('.booth-stage').insertBefore(loanBook,$('.terminal-foreground'));",
+      "after": "$('.terminal-foreground').parentNode.insertBefore(loanBook,$('.terminal-foreground'));"
+    },
+    {
+      "before": "if(slot==='checkedOut'){for(const k of coKeys){used.delete(k);used.served?.delete(k);}used.coRound=(used.coRound||1)+1;}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;}\n  options=pool();",
+      "after": "if(slot==='checkedOut'){options=catalog.filter(b=>coKeys.has(titleKey(b.title))&&!pending.has(titleKey(b.title)));}\n  else{used.clear();used.served?.clear();used.cycle=(used.cycle||1)+1;used.coRound=1;options=pool();}"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/apps/penny-library/assets/returns-station.js",
+      "payload": "updates/penny-library-returns/returns-station.js",
+      "bytes": 19842,
+      "sha256": "fc9fe20c12a0ee36ed98eb1160da9244ab982af32f1fe31e10b303f1cd89e6ec",
+      "mime": "application/javascript",
+      "previousSha256s": [
+        "f7077793a3ded6c9610f80b9b75f33d7172b21f89cc38584aef717fcd0e7cb5e",
+        "0dfd9528f258e32f488161a8bd1ed4be2e7b7b6ec69bedd66e76a8c41097487d",
+        "75e0d4016486f76397538f216c2ea6b8a29bb414969ccdd59e1d2dd71ed2d747"
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/returns-ledger.js",
+      "payload": "updates/penny-library-returns/returns-ledger.js",
+      "bytes": 5588,
+      "sha256": "c9ef7ef768961cf110b8e3e0997267a71e8bb4f7b9b0e204d9a76375d081c6fa",
+      "mime": "application/javascript",
+      "previousSha256s": [
+        "c7598ea592664c39e86ba1f863584ca9cbbc9bcc1e47f83d7d8e7fc05aa3be43",
+        "c9ef7ef768961cf110b8e3e0997267a71e8bb4f7b9b0e204d9a76375d081c6fa"
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/returns-station/41ca5dcd4cacf6899981dce5.png",
+      "sha256": "41ca5dcd4cacf6899981dce5206118a5e29ce5bf9387800959d70bf30a59e956",
+      "bytes": 2168191,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/returns/d23c7ca1f5c5faf84886ea0f.mp3",
+      "sha256": "d23c7ca1f5c5faf84886ea0fb51fe301add67b3867853825950610f43270b213",
+      "bytes": 20781,
+      "mime": "audio/mpeg"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/return-slip/5171986e8f887316432bcd1f.png",
+      "sha256": "5171986e8f887316432bcd1f540c8266c3a7e27d05cae3dce5a174add6af7a3a",
+      "bytes": 2690509,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/sounds/returns/e8a2cca879208f6e40f29780.mp3",
+      "sha256": "e8a2cca879208f6e40f29780d62b699c1b9b7e651df52969b50334d5ae6b9120",
+      "bytes": 49319,
+      "mime": "audio/mpeg"
+    },
+    {
+      "path": "assets/apps/penny-library/assets/art/returns-plaque/9c1dec8a3f09769bb598b77b.webp",
+      "bytes": 432078,
+      "sha256": "9c1dec8a3f09769bb598b77b4a01eaebdb5c392356f75bf610918a3ea41f7507",
+      "mime": "image/webp"
+    }
+  ]
+}

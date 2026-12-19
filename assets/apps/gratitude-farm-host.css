@@ -1,0 +1,8 @@
+#caseyGratitudeFarm{position:absolute;display:block;left:0;top:0;width:790px;height:685px;max-width:none;min-width:0;min-height:0;margin:0;padding:0;border:0;background:transparent;box-shadow:none;z-index:14740;isolation:isolate;overflow:hidden}
+#caseyGratitudeFarm[hidden],#caseyGratitudeFarmTask[hidden]{display:none!important}
+#caseyGratitudeFarm iframe{display:block;border:0;margin:0;padding:0;width:100%;height:100%;background:transparent}
+#caseyGratitudeFarm .gf-loading{position:absolute;inset:0;display:grid;place-items:center;background:#000;color:#eee;font:13px Tahoma,Arial,sans-serif;pointer-events:none}
+#caseyGratitudeFarmIcon{appearance:none;background:transparent;border:0;border-radius:0;box-shadow:none;color:#fff;font:13px/13px Tahoma,"Segoe UI","MS Sans Serif",Arial,sans-serif;text-shadow:1px 1px #000;padding:2px;cursor:default;user-select:none;-moz-user-select:none;outline:none}
+#caseyGratitudeFarmIcon span{background:transparent;color:inherit}
+#caseyGratitudeFarmIcon canvas{display:block;width:32px;height:32px;margin:0 auto 3px;image-rendering:pixelated}
+#caseyGratitudeFarmTask canvas{width:16px;height:16px;margin-right:5px;vertical-align:middle;image-rendering:pixelated}

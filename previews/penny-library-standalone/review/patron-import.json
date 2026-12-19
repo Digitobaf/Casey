@@ -1,0 +1,534 @@
+{
+  "source": "Character Sprites.7z",
+  "sprites": [
+    {
+      "id": "abigail-lovell",
+      "name": "Abigail Lovell",
+      "file": "assets/art/patrons-original/Character Sprites/Abigail Lovell.png",
+      "sha256": "33b684e382504d67a2445087443910804da8f747ac9b4fbb95080485dafd1343",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          159,
+          12,
+          1112,
+          1200
+        ],
+        "visibleHeight": 0.73,
+        "child": false
+      }
+    },
+    {
+      "id": "alex-foster",
+      "name": "Alex Foster",
+      "file": "assets/art/patrons-original/Character Sprites/Alex Foster.png",
+      "sha256": "6aaa4c973fd26c44a4d64f6128e268bbc8519ca6465112a0a9886f9891eafa77",
+      "mode": "RGB",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          40,
+          16,
+          1063,
+          1402
+        ],
+        "visibleHeight": 0.82,
+        "child": false,
+        "clip": "alex-foster-outline"
+      }
+    },
+    {
+      "id": "alice-gilliam",
+      "name": "Alice Gilliam",
+      "file": "assets/art/patrons-original/Character Sprites/Alice Gilliam.png",
+      "sha256": "1e009f66abb0e3ff8feecb8206a7f39d00507454a6210f24502c0dd4779a0619",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          3,
+          9,
+          1086,
+          1448
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      }
+    },
+    {
+      "id": "arthur-sudworth",
+      "name": "Arthur Sudworth",
+      "file": "assets/art/patrons-original/Character Sprites/Arthur Sudworth.png",
+      "sha256": "56501b02970b229892641523126be9c965c5928597c2737648f9d9816bd34d67",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          8,
+          17,
+          1081,
+          1448
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      }
+    },
+    {
+      "id": "audrey-ramirez",
+      "name": "Audrey Ramirez",
+      "file": "assets/art/patrons-original/Character Sprites/Audrey Ramirez.png",
+      "sha256": "ca2bcdc6dcec24f8dd3dbc3cee894f599ae6bd99d0340e8670d58961783fd29b",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          199,
+          20,
+          1112,
+          1200
+        ],
+        "visibleHeight": 0.65,
+        "child": false
+      }
+    },
+    {
+      "id": "caroline-radcliff",
+      "name": "Caroline Radcliff",
+      "file": "assets/art/patrons-original/Character Sprites/Caroline Radcliff.png",
+      "sha256": "188a8df40ce3b0538b18d53c3336bea8c156ca295f1e1c2069a66ca2dde345cf",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          229,
+          8,
+          905,
+          1448
+        ],
+        "visibleHeight": 0.68,
+        "child": false
+      }
+    },
+    {
+      "id": "charlotte-wainwright",
+      "name": "Charlotte Wainwright",
+      "file": "assets/art/patrons-original/Character Sprites/Charlotte Wainwright.png",
+      "sha256": "2eb0e9c1b7d9af960726fc43ed45cbb7d4a3ef7d0e32dadcce6e153255cbedbd",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          291,
+          521,
+          821,
+          1310
+        ],
+        "visibleHeight": 0.46,
+        "child": true
+      }
+    },
+    {
+      "id": "curtis-thatch",
+      "name": "Curtis Thatch",
+      "file": "assets/art/patrons-original/Character Sprites/Curtis Thatch.png",
+      "sha256": "e78d188993ceac0d1eb40f29cef320558cd277d5e306101d96f84f654c854a72",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          53,
+          11,
+          1248,
+          1200
+        ],
+        "visibleHeight": 0.75,
+        "child": false
+      }
+    },
+    {
+      "id": "elizabeth-heikens",
+      "name": "Elizabeth Heikens",
+      "file": "assets/art/patrons-original/Character Sprites/Elizabeth Heikens.png",
+      "sha256": "afab13b3b0feebd9b424799f7b117fac1bdfd6afb08e9c3a5b26e6ebb65c7eef",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          131,
+          12,
+          932,
+          1448
+        ],
+        "visibleHeight": 0.79,
+        "child": false
+      }
+    },
+    {
+      "id": "emma-powell",
+      "name": "Emma Powell",
+      "file": "assets/art/patrons-original/Character Sprites/Emma Powell.png",
+      "sha256": "318aa81a1c9e06c992c313c498bd1191093698571af5f8933c9ebc0d946951a7",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          235,
+          16,
+          1120,
+          1200
+        ],
+        "visibleHeight": 0.72,
+        "child": false
+      }
+    },
+    {
+      "id": "evangeline-warren",
+      "name": "Evangeline Warren",
+      "file": "assets/art/patrons-original/Character Sprites/Evangeline Warren.png",
+      "sha256": "1599362aef202102cc67f878f093145b667f3214a3dc0c943f94f79806cb65da",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          71,
+          5,
+          1041,
+          1448
+        ],
+        "visibleHeight": 0.8,
+        "child": false
+      }
+    },
+    {
+      "id": "grace-collins",
+      "name": "Grace Collins",
+      "file": "assets/art/patrons-original/Character Sprites/Grace Collins.png",
+      "sha256": "509c31a650cbdc7d9028eb50d52b77858d52f26cae555584e6b3f002b43c304f",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          235,
+          17,
+          1054,
+          1200
+        ],
+        "visibleHeight": 0.7,
+        "child": false
+      }
+    },
+    {
+      "id": "harry-gable",
+      "name": "Harry Gable",
+      "file": "assets/art/patrons-original/Character Sprites/Harry Gable.png",
+      "sha256": "6325c2297946d64616b3e4a57a697441dd822e7d92df7268cbef41b049ee4db5",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          4,
+          12,
+          1079,
+          1448
+        ],
+        "visibleHeight": 0.65,
+        "child": true
+      }
+    },
+    {
+      "id": "liam-york",
+      "name": "Liam York",
+      "file": "assets/art/patrons-original/Character Sprites/Liam York.png",
+      "sha256": "16814a928b71d9fe6249ae183a73e32cba7fe9c56af964b4fc7375b6d5babc0f",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          146,
+          15,
+          899,
+          1448
+        ],
+        "visibleHeight": 0.6,
+        "child": true
+      }
+    },
+    {
+      "id": "lian-zhang",
+      "name": "Lian Zhang",
+      "file": "assets/art/patrons-original/Character Sprites/Lian Zhang.png",
+      "sha256": "c705fed879130f2c095229ca21eebefb26d19965b5b3194d6f05b46c29292554",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          122,
+          13,
+          935,
+          1448
+        ],
+        "visibleHeight": 0.76,
+        "child": false
+      }
+    },
+    {
+      "id": "libby-talbot",
+      "name": "Libby Talbot",
+      "file": "assets/art/patrons-original/Character Sprites/Libby Talbot.png",
+      "sha256": "48970b3fa88496fd137d31b7bf310cb523bffc8b99f636e1809b57d8e395440f",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          54,
+          28,
+          1067,
+          1402
+        ],
+        "visibleHeight": 0.74,
+        "child": false
+      }
+    },
+    {
+      "id": "oliver-dunn",
+      "name": "Oliver Dunn",
+      "file": "assets/art/patrons-original/Character Sprites/Oliver Dunn.png",
+      "sha256": "5237000886b3ff762d474f7e5fc2a9c3a37f8cc9951ca6a394eb3219e387c0e4",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1122,
+          1402
+        ],
+        "bounds": [
+          3,
+          16,
+          1120,
+          1402
+        ],
+        "visibleHeight": 0.84,
+        "child": false
+      }
+    },
+    {
+      "id": "quinn-abbott",
+      "name": "Quinn Abbott",
+      "file": "assets/art/patrons-original/Character Sprites/Quinn Abbott.png",
+      "sha256": "4077ed9a62927f48b1339484371ca663d91c62550d48337e38bfaaf127662280",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          70,
+          5,
+          942,
+          1448
+        ],
+        "visibleHeight": 0.79,
+        "child": false
+      }
+    },
+    {
+      "id": "rosie-dawkins",
+      "name": "Rosie Dawkins",
+      "file": "assets/art/patrons-original/Character Sprites/Rosie Dawkins.png",
+      "sha256": "96b765edc09fe827e94e2e67a9563097a6eb4a6b97e5caa995a3a43a713cf94e",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          95,
+          39,
+          976,
+          1448
+        ],
+        "visibleHeight": 0.74,
+        "child": false
+      }
+    },
+    {
+      "id": "ruby-bartlett",
+      "name": "Ruby Bartlett",
+      "file": "assets/art/patrons-original/Character Sprites/Ruby Bartlett.png",
+      "sha256": "05958d67e66aa6f03f67e5a467ff017e23fcb07a8688d3d9218f542c4e2a9f63",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1199,
+          1312
+        ],
+        "bounds": [
+          52,
+          19,
+          1148,
+          1312
+        ],
+        "visibleHeight": 0.75,
+        "child": false
+      }
+    },
+    {
+      "id": "rufus-abney",
+      "name": "Rufus Abney",
+      "file": "assets/art/patrons-original/Character Sprites/Rufus Abney.png",
+      "sha256": "7211563d7c631be23c598d3321a8b4313ea2be95b063073ba7db5720cd230ce0",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1310,
+          1200
+        ],
+        "bounds": [
+          7,
+          42,
+          1307,
+          1200
+        ],
+        "visibleHeight": 0.65,
+        "child": false
+      }
+    },
+    {
+      "id": "sitara-noakes",
+      "name": "Sitara Noakes",
+      "file": "assets/art/patrons-original/Character Sprites/Sitara Noakes.png",
+      "sha256": "90d82c54ad6fa53074812287767b0aeec6fdd59bd8783f7d55a25d9f71dbd2b7",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          72,
+          71,
+          1003,
+          1448
+        ],
+        "visibleHeight": 0.78,
+        "child": false
+      }
+    },
+    {
+      "id": "thomas-cavendish",
+      "name": "Thomas Cavendish",
+      "file": "assets/art/patrons-original/Character Sprites/Thomas Cavendish.png",
+      "sha256": "97ec479ea6498f2238f169af91257b70c8184a31a0530f30e030bd9446ea94fe",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          0,
+          13,
+          1086,
+          1448
+        ],
+        "visibleHeight": 0.85,
+        "child": false
+      }
+    },
+    {
+      "id": "veronica-teasley",
+      "name": "Veronica Teasley",
+      "file": "assets/art/patrons-original/Character Sprites/Veronica Teasley.png",
+      "sha256": "439722415c9d3aa52a6d37325b2b3d8bbaa9887a9934b482f5d163ded377f180",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          22,
+          20,
+          972,
+          1448
+        ],
+        "visibleHeight": 0.79,
+        "child": false
+      }
+    },
+    {
+      "id": "winnie-hansard",
+      "name": "Winnie Hansard",
+      "file": "assets/art/patrons-original/Character Sprites/Winnie Hansard.png",
+      "sha256": "13536a602241544593627f04b73a65aa028eed213dea8aed13fe939cf30d8fef",
+      "mode": "RGBA",
+      "layout": {
+        "size": [
+          1086,
+          1448
+        ],
+        "bounds": [
+          156,
+          19,
+          905,
+          1448
+        ],
+        "visibleHeight": 0.77,
+        "child": false
+      }
+    }
+  ],
+  "allOriginalPngsUnchanged": true,
+  "opaqueBackgroundDisplayMask": "alex-foster",
+  "outlineVertices": 1163
+}

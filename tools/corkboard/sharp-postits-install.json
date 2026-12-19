@@ -1,0 +1,23 @@
+{
+  "patches": [
+    {
+      "before": "const noteCanvas=make('canvas');noteSource.append(noteCanvas);",
+      "after": "const noteCanvas=make('canvas'),noteArt=new Image();noteCanvas.style.imageRendering='auto';noteSource.append(noteCanvas);"
+    },
+    {
+      "before": "drawIcons(art);}if(config.font)",
+      "after": "drawIcons(art);}if(config.postItArt){noteArt.src=config.postItArt;await noteArt.decode();}if(config.font)"
+    },
+    {
+      "before": "function drawPad(){if(!art.complete||!art.naturalWidth)return;const [x,y,w,h]=config.postItRect||[1234,458,182,179];noteCanvas.width=w;noteCanvas.height=h;Object.assign(noteSource.style,{left:100*x/art.naturalWidth+'%',top:100*y/art.naturalHeight+'%',width:100*w/art.naturalWidth+'%',height:100*h/art.naturalHeight+'%'});const g=noteCanvas.getContext('2d',{willReadFrequently:true});g.drawImage(art,x,y,w,h,0,0,w,h);if(state.noteColor!==4){const d=g.getImageData(0,0,w,h),hex=COLORS[state.noteColor][1],target=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));for(let i=0;i<d.data.length;i+=4){const r=d.data[i],green=d.data[i+1],b=d.data[i+2];if(green>75&&green-r>18&&green-b>18){const shade=(.2126*r+.7152*green+.0722*b)/171;for(let c=0;c<3;c++)d.data[i+c]=Math.min(255,target[c]*shade);}}g.putImageData(d,0,0);}}",
+      "after": "function drawPad(){if(!art.complete||!art.naturalWidth)return;const [x,y,w,h]=config.postItRect||[1234,458,182,179],sprite=noteArt.complete&&noteArt.naturalWidth?noteArt:null;noteCanvas.width=sprite?sprite.naturalWidth:w;noteCanvas.height=sprite?sprite.naturalHeight:h;Object.assign(noteSource.style,{left:100*x/art.naturalWidth+'%',top:100*y/art.naturalHeight+'%',width:100*w/art.naturalWidth+'%',height:100*h/art.naturalHeight+'%'});const g=noteCanvas.getContext('2d',{willReadFrequently:true});if(sprite)g.drawImage(sprite,0,0);else g.drawImage(art,x,y,w,h,0,0,w,h);if(sprite||state.noteColor!==4){const d=g.getImageData(0,0,noteCanvas.width,noteCanvas.height),hex=COLORS[state.noteColor][1],target=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)),reference=sprite?(config.postItPaperLuma||200):171;for(let i=0;i<d.data.length;i+=4){const r=d.data[i],green=d.data[i+1],b=d.data[i+2];if(green>75&&green-r>18&&green-b>18){const shade=(.2126*r+.7152*green+.0722*b)/reference;for(let c=0;c<3;c++)d.data[i+c]=Math.min(255,target[c]*shade);}}g.putImageData(d,0,0);}}"
+    }
+  ],
+  "media": {
+    "path": "assets/corkboard/images/a3d98abbd96c7786baad810c.png",
+    "sha256": "a3d98abbd96c7786baad810c49833d414305f9cd21f8a029e2968a2023edde82",
+    "bytes": 1443100,
+    "mime": "image/png"
+  },
+  "paperLuma": 199.0
+}

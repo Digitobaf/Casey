@@ -1,0 +1,51 @@
+{
+  "baseCommit": "2917b7e3c44aacb5113004e4d36e71245f920248",
+  "objectId": "42c078b3",
+  "sourcePngsUnchanged": 18,
+  "derivedDoorOcclusionPngs": 8,
+  "sharedRendererAndPlayerUnchanged": true,
+  "assetChecksumAndPackageVerification": "python tools/build-caseys-room.py --base 2917b7e3c44aacb5113004e4d36e71245f920248; passed; generic ZIPs restored and not delivered",
+  "installer": {
+    "other126ObjectsUnchanged": true,
+    "otherBehaviorsUnchanged": true,
+    "exactBytesOutsidePorcinaPreserved": true,
+    "newerTamaAndTavilyPreserved": true,
+    "privateFilesUnchanged": true,
+    "originalManifestEntriesPreserved": true,
+    "payloadCorruptionRefused": true,
+    "unfamiliarSpritesRefused": true,
+    "failedWritesRolledBack": true,
+    "existingMediaReusedWithoutOverwrite": true,
+    "conflictingMediaRefused": true,
+    "idempotent": true,
+    "mediaHashesVerified": 26
+  },
+  "browser": {
+    "nativeViewsAndDoorStates": 24,
+    "closedPixelsUnchanged": true,
+    "originalDoorPixelsProtected": 6800,
+    "visibleFoodPixels": 3920,
+    "correctForwardAndReverseLayers": true,
+    "realAudioLoop": {
+      "same": true,
+      "loop": true,
+      "paused": false,
+      "wraps": 2,
+      "duration": 3.787664,
+      "error": null
+    },
+    "ambientRetainedAcrossWholeClick": true,
+    "openCloseEffectsRemainOneShot": true,
+    "pauseResetAndBuyStopDrone": true,
+    "liveResumesDrone": true,
+    "pausedClickDoesNotStartDrone": true,
+    "actualCaseyIframe": true,
+    "pageErrors": [],
+    "missingMedia": []
+  },
+  "delivery": {
+    "path": "previews/Caseys-Room-SimPom-Porcina-Food.zip",
+    "bytes": 59825,
+    "sha256": "a95a1d7d30ebb387f3a16b7dfd1e7fc4e7de90d264edfe6b09391bbc5d18f3ab"
+  }
+}

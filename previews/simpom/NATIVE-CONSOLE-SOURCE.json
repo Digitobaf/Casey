@@ -1,0 +1,412 @@
+{
+  "sourcePack": "Pollux original UIGraphics extraction",
+  "assets": {
+    "back": {
+      "source": "cpanel/Backgrounds/UniversalBack.png",
+      "file": "assets/images/62a2d13a6ec5d46559fa4303.png",
+      "sourceSha256": "62a2d13a6ec5d46559fa4303ad926dc86a49f0a50ad02408f099f2d38ffb0ebc",
+      "colorKey": null
+    },
+    "livePatch": {
+      "source": "cpanel/Backgrounds/LivePatch.png",
+      "file": "assets/images/8f9ed53c6edf74903257d1f1.png",
+      "sourceSha256": "8f9ed53c6edf74903257d1f1253b56b1c686965416601735dde6527b317160ef",
+      "colorKey": null
+    },
+    "buyPatch": {
+      "source": "cpanel/Backgrounds/BuyPatch.png",
+      "file": "assets/images/863ed1c9b5407e48a8f669cd.png",
+      "sourceSha256": "863ed1c9b5407e48a8f669cdde45502cdda85b2e248903b4df8ba7d625bc3c41",
+      "colorKey": null
+    },
+    "buildPatch": {
+      "source": "cpanel/Backgrounds/BuildPatch.png",
+      "file": "assets/images/641966096058ee520a1619c0.png",
+      "sourceSha256": "641966096058ee520a1619c0a3bb376709f537ad66073504a8977bb986034d7f",
+      "colorKey": null
+    },
+    "live": {
+      "source": "cpanel/Buttons/people.png",
+      "file": "assets/images/98af4314e448779029cf2533.png",
+      "sourceSha256": "98af4314e448779029cf2533ca028d040220e541da1f2d6dc6e7928b5daf05d7",
+      "colorKey": null
+    },
+    "buy": {
+      "source": "cpanel/Buttons/objects.png",
+      "file": "assets/images/3941949fd9f20fa7f749f1f2.png",
+      "sourceSha256": "3941949fd9f20fa7f749f1f2bc8940a72478858175ea43474ba37ad3bd948204",
+      "colorKey": null
+    },
+    "build": {
+      "source": "cpanel/Buttons/arch.png",
+      "file": "assets/images/bf74d017b90d251747b1990f.png",
+      "sourceSha256": "bf74d017b90d251747b1990fb97e1fa443d8dfe1d51af8d1aba5ceb15f6096fd",
+      "colorKey": null
+    },
+    "zoomIn": {
+      "source": "cpanel/Buttons/zoomin.png",
+      "file": "assets/images/01376c391effd7442965dcd3.png",
+      "sourceSha256": "01376c391effd7442965dcd373052b06d6e37c72924f78257d0b7482f5b25420",
+      "colorKey": null
+    },
+    "zoomOut": {
+      "source": "cpanel/Buttons/zoomout.png",
+      "file": "assets/images/7e174dc6301806fc5275a8f3.png",
+      "sourceSha256": "7e174dc6301806fc5275a8f3dc2f22e697c2d4786325d43b30123d98998ee70d",
+      "colorKey": null
+    },
+    "left": {
+      "source": "cpanel/Buttons/rotleft.png",
+      "file": "assets/images/60575e37e6902a60e2c18db6.png",
+      "sourceSha256": "60575e37e6902a60e2c18db6d2ddcc29510acdebfb709dee7da9bdce71c7cd40",
+      "colorKey": null
+    },
+    "right": {
+      "source": "cpanel/Buttons/rotright.png",
+      "file": "assets/images/96799c4720a3486419aeb287.png",
+      "sourceSha256": "96799c4720a3486419aeb2876b26b8337aeb81e1b4d2bfa99f55c14171f74307",
+      "colorKey": null
+    },
+    "camera": {
+      "source": "cpanel/Buttons/Camera.png",
+      "file": "assets/images/1425f635072f20e1552c45e3.png",
+      "sourceSha256": "1425f635072f20e1552c45e3074a3348f3aec92dbad05ff2d34214dbb609ec28",
+      "colorKey": null
+    },
+    "options": {
+      "source": "cpanel/Buttons/options.png",
+      "file": "assets/images/4766b5f1d6cb335cfddd0a5e.png",
+      "sourceSha256": "4766b5f1d6cb335cfddd0a5ea6c663e6eea5432e7b700a043672ef16be7eb939",
+      "colorKey": null
+    },
+    "pause": {
+      "source": "cpanel/Buttons/pause.png",
+      "file": "assets/images/6212842183a51789c05ac450.png",
+      "sourceSha256": "6212842183a51789c05ac4508dad02a098b73298553fe0d2f6dacb6dd72301aa",
+      "colorKey": null
+    },
+    "play": {
+      "source": "cpanel/Buttons/Speed1.png",
+      "file": "assets/images/784f812e71fde48c5a2c54ce.png",
+      "sourceSha256": "784f812e71fde48c5a2c54ce4f3de4a095220cd2a17621e49f3110905782aff8",
+      "colorKey": null
+    },
+    "fast": {
+      "source": "cpanel/Buttons/Speed2.png",
+      "file": "assets/images/b1fb279fa73c96ddcc9133bd.png",
+      "sourceSha256": "b1fb279fa73c96ddcc9133bd9f1aae103450ff74fae931e775f193908bd9707f",
+      "colorKey": null
+    },
+    "fastest": {
+      "source": "cpanel/Buttons/Speed3.png",
+      "file": "assets/images/5da08ce1b823ca8d28ec4ebd.png",
+      "sourceSha256": "5da08ce1b823ca8d28ec4ebd3671ed22805d2c53a8afeaaee0a0d181658e4c71",
+      "colorKey": null
+    },
+    "level1": {
+      "source": "cpanel/Buttons/Lev1.png",
+      "file": "assets/images/590db711e316e47dafbb9b37.png",
+      "sourceSha256": "590db711e316e47dafbb9b37bf6486da4262e87cd5e9f6bc9d91afd7b59db968",
+      "colorKey": null
+    },
+    "level2": {
+      "source": "cpanel/Buttons/Lev2.png",
+      "file": "assets/images/a2d90dc47b59aec3dac58223.png",
+      "sourceSha256": "a2d90dc47b59aec3dac58223d902de865854800c192533f0f93908c965ac8084",
+      "colorKey": null
+    },
+    "wallOff": {
+      "source": "cpanel/Buttons/nowall.png",
+      "file": "assets/images/80387760ac0fdc709e273b17.png",
+      "sourceSha256": "80387760ac0fdc709e273b17ba5d85928521d959e6682e33c8f3884d90f5a6e8",
+      "colorKey": null
+    },
+    "wallCut": {
+      "source": "cpanel/Buttons/dynacut.png",
+      "file": "assets/images/bb77391e6b37ecb0c8acd49a.png",
+      "sourceSha256": "bb77391e6b37ecb0c8acd49a3d26f12c6de8516f3f15886c9932ca769e4d9dd9",
+      "colorKey": null
+    },
+    "wallOn": {
+      "source": "cpanel/Buttons/nocut.png",
+      "file": "assets/images/e11b3678dab614b337ffc3d0.png",
+      "sourceSha256": "e11b3678dab614b337ffc3d0493a2ca6166f9adb54001b9e0f5628b2d08c06c9",
+      "colorKey": null
+    },
+    "roof": {
+      "source": "cpanel/Buttons/LevRoof.png",
+      "file": "assets/images/e94d18ccc081cc2705af76e0.png",
+      "sourceSha256": "e94d18ccc081cc2705af76e0b3f5a8fba512c39a21ee6f610b67067146f49930",
+      "colorKey": null
+    },
+    "help": {
+      "source": "cpanel/Buttons/HelpButton.png",
+      "file": "assets/images/b047fdb7279c744860f279fa.png",
+      "sourceSha256": "b047fdb7279c744860f279fa34f2e29179b8a996ed30a8af8083dd27c991a268",
+      "colorKey": [
+        107,
+        107,
+        152
+      ]
+    },
+    "connector": {
+      "source": "cpanel/Backgrounds/BackPatch.png",
+      "file": "assets/images/4040777fd5f09cce46387e61.png",
+      "sourceSha256": "4040777fd5f09cce46387e61361faa1b8ee0e1380b726e67bd884bbd9f83f4f8",
+      "colorKey": null
+    }
+  },
+  "layout": {
+    "nativeCanvas": [
+      220,
+      183
+    ],
+    "displayScale": 1,
+    "spritePositions": {
+      "people": {
+        "x": 11,
+        "photoY": 49,
+        "width": 50,
+        "height": 50,
+        "y": 5
+      },
+      "objects": {
+        "x": 70,
+        "photoY": 63,
+        "width": 45,
+        "height": 47,
+        "y": 19
+      },
+      "arch": {
+        "x": 118,
+        "photoY": 88,
+        "width": 39,
+        "height": 39,
+        "y": 44
+      },
+      "zoomin": {
+        "x": 27,
+        "photoY": 148,
+        "width": 27,
+        "height": 27,
+        "y": 104
+      },
+      "zoomout": {
+        "x": 27,
+        "photoY": 192,
+        "width": 27,
+        "height": 27,
+        "y": 148
+      },
+      "rotleft": {
+        "x": 10,
+        "photoY": 170,
+        "width": 27,
+        "height": 27,
+        "y": 126
+      },
+      "rotright": {
+        "x": 44,
+        "photoY": 170,
+        "width": 27,
+        "height": 27,
+        "y": 126
+      },
+      "Camera": {
+        "x": 176,
+        "photoY": 138,
+        "width": 29,
+        "height": 29,
+        "y": 94
+      },
+      "options": {
+        "x": 194,
+        "photoY": 168,
+        "width": 23,
+        "height": 23,
+        "y": 124
+      }
+    },
+    "patchPositions": {
+      "live": [
+        8,
+        30,
+        213,
+        153
+      ],
+      "buy": [
+        65,
+        34,
+        156,
+        148
+      ],
+      "build": [
+        114,
+        50,
+        107,
+        132
+      ]
+    },
+    "extras": [
+      [
+        "camera",
+        176,
+        94,
+        29,
+        29,
+        0
+      ],
+      [
+        "options",
+        194,
+        124,
+        23,
+        23,
+        0
+      ],
+      [
+        "level2",
+        8,
+        79,
+        22,
+        15,
+        0
+      ],
+      [
+        "level1",
+        8,
+        93,
+        21,
+        11,
+        1
+      ],
+      [
+        "wallOff",
+        34,
+        80,
+        22,
+        15,
+        0
+      ],
+      [
+        "wallCut",
+        57,
+        80,
+        21,
+        21,
+        0
+      ],
+      [
+        "wallOn",
+        80,
+        85,
+        21,
+        21,
+        1
+      ],
+      [
+        "roof",
+        103,
+        92,
+        22,
+        19,
+        0
+      ],
+      [
+        "fast",
+        123,
+        134,
+        20,
+        15,
+        0
+      ],
+      [
+        "fastest",
+        146,
+        134,
+        32,
+        15,
+        0
+      ],
+      [
+        "help",
+        7,
+        167,
+        10,
+        15,
+        0
+      ]
+    ],
+    "panelPosition": [
+      221,
+      82
+    ],
+    "sourcePositionMethod": "Sprite matching against supplied game screenshot; original art unchanged",
+    "connector": [
+      169,
+      82,
+      52,
+      100
+    ],
+    "consoleOrigin": [
+      40,
+      0
+    ],
+    "containerSize": [
+      221,
+      183
+    ],
+    "panelSize": [
+      420,
+      100
+    ]
+  },
+  "selectedFrames": {
+    "modeButtons": 1,
+    "pause": [
+      1,
+      1
+    ]
+  },
+  "artwork": "All native source PNGs; HelpButton only has its gray transparency key removed. No screenshot console/circle crops are active.",
+  "pixelPolicy": "Native sprite dimensions and integer origins; PanelBack starts immediately after the 52px BackPatch connector, using its source pixels without stretching.",
+  "buttonFrameCrops": {
+    "source": "Shared/Sys/WinBtn.png",
+    "frameSize": [
+      65,
+      33
+    ],
+    "frames": {
+      "normal": "assets/images/9cc5f24544bb627f16669d1c.png",
+      "pressed": "assets/images/2d91a180f1279539535042f6.png",
+      "hover": "assets/images/9cc5f24544bb627f16669d1c.png",
+      "disabled": "assets/images/9cc5f24544bb627f16669d1c.png"
+    },
+    "rectangles": [
+      [
+        0,
+        0,
+        65,
+        33
+      ],
+      [
+        65,
+        0,
+        130,
+        33
+      ],
+      [
+        130,
+        0,
+        195,
+        33
+      ],
+      [
+        195,
+        0,
+        260,
+        33
+      ]
+    ]
+  }
+}

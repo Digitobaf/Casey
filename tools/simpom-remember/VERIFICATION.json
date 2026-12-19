@@ -1,0 +1,62 @@
+{
+  "browser": {
+    "folderRestoredOnWidgetReopen": true,
+    "folderRestoredOnPageReload": true,
+    "folderRestoredAfterHelperRestart": true,
+    "newSessionTokenHandled": true,
+    "noFolderPickerOnRestore": true,
+    "twoBuildBuyTracksRestored": true,
+    "originalFilesStreamedWithoutBlobCopy": true,
+    "nextTrackAndShuffleWork": true,
+    "singleMusicAudio": true,
+    "minimizeRestoreWorks": true,
+    "liveModeStopsCatalogMusic": true,
+    "skipDoesNotResetTimer": true,
+    "resetButtonStillWorks": true,
+    "noMusicFolderPathInBrowserStorage": true,
+    "actualCaseyServerUsed": true,
+    "pageErrors": []
+  },
+  "installedBrowser": {
+    "folderRestoredOnWidgetReopen": true,
+    "folderRestoredOnPageReload": true,
+    "folderRestoredAfterHelperRestart": true,
+    "newSessionTokenHandled": true,
+    "noFolderPickerOnRestore": true,
+    "twoBuildBuyTracksRestored": true,
+    "originalFilesStreamedWithoutBlobCopy": true,
+    "nextTrackAndShuffleWork": true,
+    "singleMusicAudio": true,
+    "minimizeRestoreWorks": true,
+    "liveModeStopsCatalogMusic": true,
+    "skipDoesNotResetTimer": true,
+    "resetButtonStillWorks": true,
+    "noMusicFolderPathInBrowserStorage": true,
+    "actualCaseyServerUsed": true,
+    "pageErrors": []
+  },
+  "installer": {
+    "payloadCorruptionRefused": true,
+    "newerMusicModuleRefused": true,
+    "unknownServerBindingsRefused": true,
+    "failedWritesRolledBack": true,
+    "newerUnrelatedServerCodePreserved": true,
+    "privateProfilesKeysRomAndSavedFolderUnchanged": true,
+    "mainManifestTamaPlayerAndControlsUnchanged": true,
+    "runtimeHashesMatch": true,
+    "repeatedInstallIsIdempotent": true
+  },
+  "nodeTests": {
+    "passed": 22,
+    "failed": 0,
+    "files": [
+      "aim-local/simpom-music.test.mjs",
+      "aim-local/server.test.mjs",
+      "aim-local/asset-server.test.mjs"
+    ]
+  },
+  "nativeWindowsPicker": "WinForms picker; backend selection tested with injected fixture selector; OS dialog is not executed on Linux",
+  "browserEngine": "Chromium",
+  "newMedia": 0,
+  "privateConfigurationExcludedFromDelivery": true
+}

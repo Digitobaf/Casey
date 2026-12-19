@@ -1,0 +1,49 @@
+{
+  "catalogTitles": 1001,
+  "totalRequestTitles": 1335,
+  "dailyRenewalWorksWithAllCardsPreviouslyRenewed": true,
+  "sixDaysEachHaveAvailableBookAndExpiredCard": [
+    {
+      "day": 1,
+      "patron": "Olive Mortimer",
+      "card": "001427",
+      "position": 5
+    },
+    {
+      "day": 2,
+      "patron": "Graham Irving",
+      "card": "095470",
+      "position": 4
+    },
+    {
+      "day": 3,
+      "patron": "Caroline Radcliff",
+      "card": "030864",
+      "position": 4
+    },
+    {
+      "day": 4,
+      "patron": "Madeline Albrecht",
+      "card": "058124",
+      "position": 5
+    },
+    {
+      "day": 5,
+      "patron": "Oliver Dunn",
+      "card": "058124",
+      "position": 2
+    },
+    {
+      "day": 6,
+      "patron": "Olive Mortimer",
+      "card": "004892",
+      "position": 0
+    }
+  ],
+  "dailyExpiryAndCompletedRenewalSurviveReload": true,
+  "renewalSoundCursorNotDuplicatedByReload": true,
+  "usedTitlesBeyond120PersistAcrossReloadAndNewDay": true,
+  "legacyActiveTitleAndPartialCardPreserved": true,
+  "missingMainCatalogDoesNotUseSmallFallback": true,
+  "pageErrors": []
+}

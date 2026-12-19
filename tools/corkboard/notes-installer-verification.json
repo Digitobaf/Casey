@@ -1,0 +1,14 @@
+{
+  "supportedPreviousCommits": [
+    "d3a3234b744403d98463a1bd56e5e31b957efd8e",
+    "3a6b48185510c715f8f50814943fe5ee6df843d4",
+    "cea0a4e620233f07141f212345934678c0351a31"
+  ],
+  "onlyTargetedInstalledJsLinesChanged": true,
+  "unrelatedNewerLocalCodeRetained": true,
+  "allOtherFilesPreserved": true,
+  "rollback": true,
+  "unknownLayoutPreserved": true,
+  "idempotent": true,
+  "publicZipContainsNoArtworkFontsOrPrivateData": true
+}

@@ -1,0 +1,214 @@
+{
+  "baseCommit": "8ccfc84d0c89413fd1a6c7f788fa45114e3ac028",
+  "scope": {
+    "ninePistolSoundArraysOnly": true,
+    "runtimeSpritesMovementMenuSizeAndOtherMovesUnchanged": true,
+    "otherProgramsAndMainHtmlUnchanged": true
+  },
+  "installer": {
+    "onlyNinePistolSoundArraysChanged": true,
+    "newerLocalLaraMetadataPreserved": true,
+    "allOtherProgramsHtmlRuntimeAndPrivateFilesByteIdentical": true,
+    "threeClipsHashVerified": true,
+    "allPreviousMediaRecordsAndOtherManifestFieldsPreserved": true,
+    "corruptSourceRejectedBeforeWrites": true,
+    "customPistolCuesPreserved": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true,
+    "publicKitContainsNoGameAudio": true,
+    "windowsZipPickerReviewedButNotExecutedOnLinux": true
+  },
+  "soundChecks": [
+    {
+      "view": "front",
+      "drawFireHolsterCues": [
+        {
+          "move": "pistols_draw",
+          "view": "front",
+          "frame": 5,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "front",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "front",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "front",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_holster",
+          "view": "front",
+          "frame": 8,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "volume": 0.25
+        }
+      ],
+      "threeMuzzleFlashesThreeShots": true,
+      "existingMuteAndUnmutePassed": true,
+      "pickupUnchanged": true,
+      "decodedClips": [
+        {
+          "path": "assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "duration": 0.39396825396825397,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "duration": 0.5476190476190477,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "duration": 0.19224489795918367,
+          "channels": 1
+        }
+      ],
+      "pageErrors": [],
+      "failedAssetRequests": []
+    },
+    {
+      "view": "side",
+      "drawFireHolsterCues": [
+        {
+          "move": "pistols_draw",
+          "view": "side",
+          "frame": 5,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "side",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "side",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "side",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_holster",
+          "view": "side",
+          "frame": 8,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "volume": 0.25
+        }
+      ],
+      "threeMuzzleFlashesThreeShots": true,
+      "existingMuteAndUnmutePassed": true,
+      "pickupUnchanged": true,
+      "decodedClips": [
+        {
+          "path": "assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "duration": 0.39396825396825397,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "duration": 0.5476190476190477,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "duration": 0.19224489795918367,
+          "channels": 1
+        }
+      ],
+      "pageErrors": [],
+      "failedAssetRequests": []
+    },
+    {
+      "view": "back",
+      "drawFireHolsterCues": [
+        {
+          "move": "pistols_draw",
+          "view": "back",
+          "frame": 5,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "back",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "back",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_fire",
+          "view": "back",
+          "frame": 0,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "volume": 0.25
+        },
+        {
+          "move": "pistols_holster",
+          "view": "back",
+          "frame": 8,
+          "src": "http://127.0.0.1:41555/assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "volume": 0.25
+        }
+      ],
+      "threeMuzzleFlashesThreeShots": true,
+      "existingMuteAndUnmutePassed": true,
+      "pickupUnchanged": true,
+      "decodedClips": [
+        {
+          "path": "assets/lara/audio/c514a788bba51a71e9e82496.mp3",
+          "duration": 0.39396825396825397,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/8a696c99cd2d3073024f17e2.mp3",
+          "duration": 0.5476190476190477,
+          "channels": 1
+        },
+        {
+          "path": "assets/lara/audio/b65ac7aea3ee5e6b04577d8d.mp3",
+          "duration": 0.19224489795918367,
+          "channels": 1
+        }
+      ],
+      "pageErrors": [],
+      "failedAssetRequests": []
+    }
+  ],
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 8ccfc84d0c89413fd1a6c7f788fa45114e3ac028 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 4788,
+    "sha256": "30cad9c903be735a950163a8352dab77348098bb20a8f494d7dbb30df4c28d0f"
+  }
+}

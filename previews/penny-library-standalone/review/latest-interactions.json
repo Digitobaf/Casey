@@ -1,0 +1,30 @@
+{
+  "slipSound": {
+    "decodedBeforeUse": true,
+    "clickWithoutDragSilent": true,
+    "movementCooldownMs": 900,
+    "noIdleRepeat": true,
+    "escapeAndCloseButtonPlayOnce": true,
+    "mutedDraggingAndClosingSilent": true,
+    "fulfilledSlipClosesWithOneSound": true
+  },
+  "terminalMetadata": {
+    "authors": 1001,
+    "publicationYears": 913,
+    "missingYearsBlank": 88,
+    "aboveBookStatus": true,
+    "accentFreeTitleAccepted": true,
+    "reloadRetainsMetadata": true,
+    "unknownTitlesDoNotInventMetadata": true,
+    "desktopAndLongestAuthorFit": true,
+    "mobileExpandedTerminalFits": true
+  },
+  "closing": {
+    "teaHiddenDuringClose1": true,
+    "teaVisibleWhenClose2Starts": true,
+    "teaRetainedForRestOfClosingAndReload": true,
+    "crankOpensNextDay": true,
+    "footerDayButtonRemoved": true,
+    "newDayClearsTeaAndDoors": true
+  }
+}

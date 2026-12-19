@@ -1,0 +1,15 @@
+{
+  "name": "caseys-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Casey's Room development checkout and Cloud preview",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "postinstall": "npm ci --prefix aim-local --no-audit --no-fund",
+    "start": "node tools/cloud-preview.mjs",
+    "preview": "node tools/cloud-preview.mjs",
+    "test": "node --test aim-local/*.test.mjs tools/cloud-preview.test.mjs",
+    "verify:assets": "python3 tools/verify-repository-assets.py",
+    "verify": "npm run verify:assets && npm test"
+  }
+}

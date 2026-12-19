@@ -1,0 +1,12 @@
+{
+  "htmlLoaderLaraOtherAppsAndPrivateFilesByteIdentical": true,
+  "existingCatalogAndLocalDesignsRetained": true,
+  "customFontAndOtherConfigFieldsRetained": true,
+  "existingMediaAndManifestMetadataRetained": true,
+  "payloadChecksumsVerified": true,
+  "corruptMediaRejectedBeforeWrites": true,
+  "rollback": true,
+  "idempotent": true,
+  "unknownNewerCorkBoardCodePreserved": true,
+  "noFontOrHtmlInPublicKit": true
+}

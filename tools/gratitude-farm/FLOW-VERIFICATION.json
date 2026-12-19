@@ -1,0 +1,20 @@
+{
+  "firstTypingKeyStartsJoyWithoutLoss": true,
+  "nativeSpacesAndPastePreserved": true,
+  "nextPromptFocusesAutomatically": true,
+  "otherProgramKeepsFocus": true,
+  "diaryReturnResumesTyping": true,
+  "threeJoysStillSaveNormally": true,
+  "hutReturnsToFarm": true,
+  "farmhouseReturnsToSpring": true,
+  "twoRoundTripsWithoutJournalWrites": true,
+  "savedEntryAndDraftUnchangedDuringVisits": true,
+  "noExtraButtons": true,
+  "farmVisitAllowsWalkingAndDogLoveWithoutLogging": true,
+  "originalSpringEntranceReplays": true,
+  "musicSwitchesOncePerTrip": true,
+  "waterAnimationKept": true,
+  "houseReturnsUsingSavedDayWithoutSavingNewDraft": true,
+  "explicitNewEntryStillWorks": true,
+  "noPageErrors": true
+}

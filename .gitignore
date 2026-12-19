@@ -1,0 +1,29 @@
+
+# Local migration backups, private ROMs, and optional generated full bundles.
+
+
+/_migration-backups/
+/Caseys-Room-full.zip
+/Caseys-Room.zip
+*.[gG][bB][aA]
+*.sav
+_simpom-backups/
+
+# Lara artwork is imported locally from Pollux’s supplied zip.
+/assets/lara/
+
+/assets/corkboard/fonts/
+
+# Original game media is imported locally for Gratitude Farm.
+/assets/gratitude-farm/
+
+# Development caches and private local configuration.
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.aim-runtime/
+abby-profile.txt
+mercer-profile.txt

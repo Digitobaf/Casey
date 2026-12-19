@@ -1,0 +1,21 @@
+ABBY AND MERCER: DIRECT REACTIONS
+
+1. Close the black Start AIM launcher window.
+2. Extract this ZIP into C:\Users\ADMIN\Documents\Casey's Room\,
+   keeping the tools folder.
+3. Run Apply Abby and Mercer Direct Reactions.cmd.
+4. Restart Start AIM.cmd. Continue your existing conversations.
+
+Adds a shared delivery rule discouraging filler like "that's honestly...",
+"honestly", "to be honest", "genuinely" and "not gonna lie" as stock
+reaction openers. It asks them to state their opinion or feeling directly
+instead of swapping in another catchphrase. Ordinary meaningful uses of
+those words and both characters' individual voices are retained.
+
+This patches only the final delivery instruction in the character-voice.mjs
+already installed on your PC. It preserves newer edits in that file and
+backs it up under _migration-backups/aim-direct-reactions-*.
+Profiles, server.mjs, Tavily search, API keys, chat history, main HTML,
+TamaScape and SimPom are untouched. Running the update again is safe.
+
+This changes instructions for new replies; existing messages are retained.

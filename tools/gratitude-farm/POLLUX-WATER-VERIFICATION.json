@@ -1,0 +1,37 @@
+{
+  "state": {
+    "version": 4,
+    "regions": [
+      {
+        "kind": "pool",
+        "pixels": 6283
+      },
+      {
+        "kind": "river",
+        "pixels": 5049
+      }
+    ],
+    "frames": 16
+  },
+  "saved": true,
+  "animation": {
+    "pool": {
+      "framesSampled": 16,
+      "distinctLayers": 16,
+      "minAnimatedPixels": 1218,
+      "maxAnimatedPixels": 1425
+    },
+    "river": {
+      "framesSampled": 16,
+      "distinctLayers": 16,
+      "minAnimatedPixels": 906,
+      "maxAnimatedPixels": 1248
+    }
+  },
+  "settled": true,
+  "heartPixels": 144,
+  "workingFarmSha256": "e29c2ebf34d8e9e2762dc93eea17395e53b3fb33effee9f72c2b5e3eb55ec3cc",
+  "onlyWaterColoredPixelsRepainted": true,
+  "solidPixelColors": true,
+  "noPageErrors": true
+}

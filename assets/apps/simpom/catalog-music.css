@@ -1,0 +1,9 @@
+/* Add-on controls; does not replace the installed SimPom skin or layout. */
+#sims-pomodoro-preview .sp-local-music{display:flex;align-items:center;gap:6px;min-width:0;width:100%;margin:0 0 10px;font-size:11px}
+#sims-pomodoro-preview .sp-local-music-choose{font:inherit;color:inherit;border:1px solid #737ba8;border-radius:5px;background:#ffffff18;padding:4px 7px;white-space:nowrap;min-height:27px;cursor:pointer}
+#sims-pomodoro-preview .sp-local-music-choose:focus-visible{outline:2px solid #43f3ff;outline-offset:2px}
+#sims-pomodoro-preview .sp-local-music-status{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}
+#sims-pomodoro-preview .sp-local-music input[hidden]{display:none!important}
+@media(max-width:420px){#sims-pomodoro-preview .sp-local-music-status{max-width:70px}}
+
+#sims-pomodoro-preview .sp-local-music{margin:3px 0 6px;font-size:12px}#sims-pomodoro-preview .sp-local-music-choose{min-height:25px;background:linear-gradient(#3d599a,#19377a);border:1px outset #99aaca;border-radius:4px;padding:2px 8px}#sims-pomodoro-preview .sp-local-music-status{font-size:11px;max-width:250px}

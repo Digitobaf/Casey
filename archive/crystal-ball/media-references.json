@@ -1,0 +1,26 @@
+[
+  {
+    "path": "assets/audio/59b834072203fbcac7cb06a7.mp3",
+    "mime": "audio/mpeg",
+    "bytes": 96000,
+    "sha256": "59b834072203fbcac7cb06a7cafd74bfdb93a8cdfcb065c7e00870c851c12533"
+  },
+  {
+    "path": "assets/fonts/ba2f562b0e610d7dd684d865.woff",
+    "mime": "font/woff",
+    "bytes": 36892,
+    "sha256": "ba2f562b0e610d7dd684d865581b7c9e9658ae9663786c1785c7aa34b7f0c551"
+  },
+  {
+    "path": "assets/images/7593d3410abb0e48b9c80a51.svg",
+    "mime": "image/svg+xml",
+    "bytes": 937,
+    "sha256": "7593d3410abb0e48b9c80a51d4bdd1d84c800f26280a3c16b49607a30643c84d"
+  },
+  {
+    "path": "assets/images/da34ff0ac5f1fcea60ff48aa.webp",
+    "mime": "image/webp",
+    "bytes": 154454,
+    "sha256": "da34ff0ac5f1fcea60ff48aa6deed397872084cd7690ed15d3341cc3af497b4a"
+  }
+]

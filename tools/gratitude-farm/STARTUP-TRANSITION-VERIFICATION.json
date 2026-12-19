@@ -1,0 +1,8 @@
+{
+  "staleTitlePosterAt20SecondsForced": true,
+  "audioDecodeDelayedByMilliseconds": 2000,
+  "transitionScreenshotInteriorEntirelyBlack": true,
+  "firstPresentedOpeningFrame": 0.0664,
+  "noVisiblePosterBeforeNatsume": true,
+  "noPageErrors": true
+}

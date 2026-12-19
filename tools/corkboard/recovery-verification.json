@@ -1,0 +1,14 @@
+{
+  "validEarlierPartialFixesAccepted": [
+    "d3a3234+notes",
+    "3a6b481+notes",
+    "new-board+sharp-without-notes",
+    "Windows-CRLF-with-BOM"
+  ],
+  "oldInstallerRejectionReproduced": true,
+  "nestedFullKitFindsInstalledParent": true,
+  "smallRepairReusesNestedFullPayload": true,
+  "resultFileWritten": true,
+  "activeServedFilesVerified": true,
+  "differentServedCopyDetected": true
+}

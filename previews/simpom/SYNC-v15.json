@@ -1,0 +1,16 @@
+{
+  "version": "native-game-console-v15",
+  "baseInstalledCommit": "16025e60d0d9b32ecba1e773b607ef02a8b71088",
+  "newMedia": 25,
+  "media": 2695,
+  "consoleDisplayWidth": 300,
+  "nativeConsole": [
+    220,
+    183
+  ],
+  "displayScale": 1.3636363636363635,
+  "dockHeight": 136.36363636363637,
+  "activeCMarker": "Native LivePatch/BuyPatch/BuildPatch",
+  "connector": "Native BackPatch under UniversalBack",
+  "storageKey": "sims-pomodoro-mockup:v3"
+}

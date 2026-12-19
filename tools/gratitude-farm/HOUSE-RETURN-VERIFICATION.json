@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "case": "blank-draft",
+      "journalUnchanged": true,
+      "passed": true
+    },
+    {
+      "case": "unfinished-draft",
+      "journalUnchanged": true,
+      "passed": true
+    },
+    {
+      "case": "during-visit",
+      "journalUnchanged": true,
+      "passed": true
+    },
+    {
+      "case": "saved-visit",
+      "journalUnchanged": true,
+      "passed": true
+    },
+    {
+      "case": "no-saved-days",
+      "journalUnchanged": true,
+      "passed": true
+    }
+  ],
+  "doorAndStepsClickable": true,
+  "unfinishedDraftResumesWithoutSaving": true,
+  "olderSavedDayWorksWithoutSessionLink": true,
+  "noNewButtons": true
+}

@@ -1,0 +1,3 @@
+Extract into your existing Casey's Room folder, run Fix Penny Library Plaque.cmd, then Ctrl+F5 on the whole Casey page and reopen Penny Library.
+
+Fixes the doubled border by replacing the mistakenly retained background plaque with actual clean brick. Keeps exactly one original plaque at half size. Only one image path in the current returns script, the correct background texture and their manifest records change. No tea animation or other pending feature is included. Existing returns behavior, other code, resizing, dragging, original media and saves stay intact. Repeat runs are safe; unknown code stops before writing.

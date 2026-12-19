@@ -1,0 +1,132 @@
+{
+  "source": "gfarm_pete_dog_animals.zip",
+  "studyOnly": true,
+  "farmHTMLRetainedByteForByte": true,
+  "fourDirectionMovement": [
+    {
+      "direction": "NW",
+      "distance": 19.286086305935687,
+      "poses": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "direction": "NE",
+      "distance": 19.284409254952564,
+      "poses": [
+        2,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "direction": "SE",
+      "distance": 19.006018791753846,
+      "poses": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "direction": "SW",
+      "distance": 19.006018791753842,
+      "poses": [
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "observedPeckPoses": [
+    1,
+    15,
+    16,
+    17
+  ],
+  "groundContactAndOriginalSize": [
+    {
+      "frame": 1,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 2,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 3,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 4,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 5,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 6,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 7,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 8,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 15,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 16,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 17,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 18,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 19,
+      "nativeSize": true,
+      "groundAnchor": true
+    },
+    {
+      "frame": 20,
+      "nativeSize": true,
+      "groundAnchor": true
+    }
+  ],
+  "reactionAlarmAndWideEyedPosesExcluded": true,
+  "pauseAndResumeWork": true,
+  "clickToWalkWorks": true,
+  "referenceLoopsBeforePickupAndIsMuted": true,
+  "noStorageWrites": true,
+  "noExternalRequests": true,
+  "noPageErrors": true,
+  "mobileFitsViewport": true,
+  "qualification": "Candidate cycle order and cadence, not yet declared an exact match to in-game locomotion."
+}

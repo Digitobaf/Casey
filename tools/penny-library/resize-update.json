@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "sourceCommit": "10388c0434676c397113ea4fd33c499f7e292c5c",
+  "downloadBase": "https://raw.githubusercontent.com/Digitobaf/RandomProjects/10388c0434676c397113ea4fd33c499f7e292c5c/previews/penny-library-standalone/",
+  "loaderSha256": "b1349eb12ec8c8864a91a821ef0ba699d01a9b3b86ef051366835f8dc03035ec",
+  "files": [
+    {
+      "path": "assets/apps/penny-library/Penny-Library-Window.html",
+      "source": "Penny-Library-Window.html",
+      "sha256": "bc640ba09bdc8b97c5add56f98535771daf9382fc4d0e39cc6f7c6916ca57d2e",
+      "bytes": 1326,
+      "mime": "text/html",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "f80b503c2195b42cd6973cc49279841543613a9bd172f9c9e0d27c7a725b2390",
+          "bytes": 1326,
+          "mime": "text/html"
+        },
+        {
+          "sha256": "20cc00f66c53087cd1dc8c60afb4190b3c8df2edea0077b940e0e1932e600e84",
+          "bytes": 1326,
+          "mime": "text/html"
+        },
+        {
+          "sha256": "05e934d58363384f01ca3e9456e1bb2f471e3ed6335be710152ac2625cabce88",
+          "bytes": 1035,
+          "mime": "text/html"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/host/penny-library-host.css",
+      "source": "assets/host/penny-library-host.css",
+      "sha256": "fc440fe257250bd23938c01fd35a0b79b098e5b3a24b2386dcbcd408f33e15b9",
+      "bytes": 2365,
+      "mime": "text/css",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "db647832085b881d9536136b70ad71335d85e7b355b1e051c9d0f296debbfa35",
+          "bytes": 2040,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "9b0d6198c5c9829c0d701142584c8abac52d5298d2f38058976ce3c78bbf99e1",
+          "bytes": 1025,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "c4585a9ae639b4bad12b919b1b740106075fc73d01d68924d1c97b3b8f6f17a0",
+          "bytes": 807,
+          "mime": "text/css"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/host/penny-library-host.js",
+      "source": "assets/host/penny-library-host.js",
+      "sha256": "734f25f7911c5261ab953b9a7c44ba196d7528b713828bde2a0403179e9fefd8",
+      "bytes": 10193,
+      "mime": "text/javascript",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "9759418ae911b72f68e8743c3bc4d57e8696dcf4bb57dcc8651c4de69753eba6",
+          "bytes": 9622,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "505ad85c4e5a265bdcb4d190172e89a671e2b14159bace5a69b59ef22a9738ba",
+          "bytes": 7939,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "5ffde758a1824b357cfb18893a6098d7b0186389e5ec634160eea6089c9e9caa",
+          "bytes": 5593,
+          "mime": "text/javascript"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/window/window.css",
+      "source": "assets/window/window.css",
+      "sha256": "fda0d545393d04854208a4ec11008a8a021e9461eae63b48848d46635e7c25fc",
+      "bytes": 1720,
+      "mime": "text/css",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "21dabeda2f51d61e838f16b7105c944f6dd1020fb42cbf61cdbceec69f5551e2",
+          "bytes": 1598,
+          "mime": "text/css"
+        },
+        {
+          "sha256": "b8eeb07d8c2b5c45e0f8290179bd3ca0a32fb4f6c1521879fb8635d05bbd5aaf",
+          "bytes": 1116,
+          "mime": "text/css"
+        }
+      ]
+    },
+    {
+      "path": "assets/apps/penny-library/assets/window/window.js",
+      "source": "assets/window/window.js",
+      "sha256": "446e21cb9d3760c145eb6d17eb687dbf22541fe1110cd2e00f093f974ba04fc1",
+      "bytes": 3809,
+      "mime": "text/javascript",
+      "bundled": true,
+      "allowed": [
+        {
+          "sha256": "315e98e5773e12039c156fe5539ebfe78b6a2e96e64e9807246ef19d263303d2",
+          "bytes": 2862,
+          "mime": "text/javascript"
+        },
+        {
+          "sha256": "84b056fdbb15c36f8a0f7d406df347b762c9e10957187a3cd80fd81120674f0b",
+          "bytes": 2005,
+          "mime": "text/javascript"
+        }
+      ]
+    }
+  ],
+  "updateOnly": true
+}

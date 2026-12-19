@@ -1,0 +1,167 @@
+
+/* Henny Penny font and lettering, SIL Open Font License.
+Copyright (c) 2011, BrownFox (gayaneh.b@gmail.com|www.brownfox.org),
+with Reserved Font Names "Henny Penny"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Hide details
+Change log
+19ca6107e016 by Dave Crossland <d.crossland> on Dec 5, 2011   Diff
+Adding Original Surfer
+Go to:
+Project members, sign in to write a code review
+Older revisions
+All revisions of this file
+File info
+Size: 4531 bytes, 94 lines
+View raw file
+
+*/
+@font-face{font-family:AutomatonHenny;src:url('/assets/fonts/ba2f562b0e610d7dd684d865.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+#caseyAutomaton{position:absolute;width:360px;height:450px;z-index:14600;isolation:isolate;--automaton-unit:1px;color:#edfaff;user-select:none;-webkit-user-select:none;pointer-events:none}
+#caseyAutomaton[hidden],#caseyAutomatonTask[hidden]{display:none!important}
+#caseyAutomaton *{box-sizing:border-box}
+#caseyAutomaton .automaton-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+#caseyAutomaton .automaton-globe{position:absolute;left:9%;top:5.2%;width:80%;aspect-ratio:1;border-radius:50%;overflow:hidden;pointer-events:none;contain:paint}
+#caseyAutomaton .automaton-sky{display:block;position:absolute;inset:0;width:100%;height:100%;border-radius:50%;pointer-events:none;mask-image:linear-gradient(to bottom,#000 94.5%,transparent 96.5%)}
+#caseyAutomaton .automaton-hit{position:absolute;left:9%;top:5.2%;width:80%;aspect-ratio:1;padding:0;background:transparent;border:0;border-radius:50%;cursor:pointer;z-index:3;color:inherit;font:inherit;outline:none;touch-action:manipulation;pointer-events:auto}
+#caseyAutomaton .automaton-hit:focus-visible{outline:1px dotted #e5f6ff;outline-offset:calc(-10 * var(--automaton-unit))}
+#caseyAutomaton .automaton-answer{position:absolute;left:4%;right:4%;top:50%;aspect-ratio:320/270;transform:translateY(-50%);pointer-events:none;color:#edfaff;font-family:AutomatonHenny,serif}
+#caseyAutomaton .automaton-writing{display:block;overflow:visible;filter:drop-shadow(0 0 calc(2 * var(--automaton-unit)) #c7e9ff55)}
+#caseyAutomaton .automaton-answer.fallback{font:400 calc(36 * var(--automaton-unit))/1.35 AutomatonHenny,serif;text-align:center;display:grid;align-items:center}
+#caseyAutomaton .automaton-stand{position:absolute;left:16%;right:16%;top:70%;bottom:2.5%;cursor:grab;touch-action:none;z-index:2;pointer-events:auto}
+#caseyAutomaton[data-dragging=true] .automaton-stand{cursor:grabbing}
+#caseyAutomaton .automaton-controls{position:absolute;right:1%;top:0;display:flex;gap:calc(5 * var(--automaton-unit));z-index:4;pointer-events:auto}
+#caseyAutomaton .automaton-control{height:calc(28 * var(--automaton-unit));width:calc(28 * var(--automaton-unit));padding:0;border:0;border-radius:50%;color:#e5f8ff;background:transparent;text-shadow:0 1px 3px #061522,0 0 3px #061522;font:calc(25 * var(--automaton-unit))/1 Arial,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#caseyAutomaton .automaton-control:hover{background:#08264a66;color:#fff}
+#caseyAutomaton .automaton-control:focus-visible{outline:1px dotted #e5f6ff;outline-offset:-2px}
+#caseyAutomatonIcon{background:none;border:0;font-family:inherit;cursor:default}
+#caseyAutomatonIcon img{object-fit:contain}
+#caseyAutomaton .automaton-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+
+/* The original booth is a transparent object on Casey's desktop. */
+#caseyAutomaton[data-fortune-booth] .automaton-art{visibility:hidden}
+#caseyAutomaton .automaton-booth-art,#caseyAutomaton .automaton-falling-coin{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#caseyAutomaton .automaton-falling-coin{z-index:8}
+#caseyAutomaton[data-fortune-booth] .automaton-globe,#caseyAutomaton[data-fortune-booth] .automaton-hit{left:39.95%;top:71.37%;width:19.62%}
+#caseyAutomaton[data-fortune-booth] .automaton-globe{z-index:1}
+#caseyAutomaton[data-fortune-booth] .automaton-answer{left:14%;right:14%;top:50%;overflow:hidden}
+#caseyAutomaton[data-fortune-booth] .automaton-writing{overflow:hidden}
+#caseyAutomaton[data-fortune-booth] .automaton-answer.fallback{font-size:calc(9 * var(--automaton-unit));line-height:1.2;overflow-wrap:normal}
+#caseyAutomaton[data-fortune-booth] .automaton-stand{left:0;right:0;top:0;bottom:0;clip-path:polygon(50% 0,57% 12%,85% 30%,92% 33%,92% 92%,96% 98%,7% 98%,10% 93%,12% 33%,42% 13%)}
+#caseyAutomaton[data-fortune-booth] .automaton-controls{display:none}
+#caseyAutomaton .automaton-coin{position:absolute;z-index:7;width:calc(44 * var(--automaton-unit));height:calc(44 * var(--automaton-unit));min-width:28px;min-height:28px;padding:0;border:0;background:transparent;border-radius:50%;transform:translate(-50%,-50%);touch-action:none;cursor:grab;pointer-events:auto;filter:drop-shadow(0 1px 2px #0008)}
+#caseyAutomaton .automaton-coin canvas{display:block;width:75%;height:75%;margin:12.5%;pointer-events:none}
+#caseyAutomaton .automaton-coin:focus-visible{outline:1px dotted #ffe9a1;outline-offset:2px}
+#caseyAutomaton .automaton-coin:disabled{cursor:default}
+#caseyAutomaton[data-coin-dragging] .automaton-coin{cursor:grabbing}
+#caseyAutomaton .automaton-coin-slot{position:absolute;left:47.6%;top:75.1%;width:4.5%;height:.22%;z-index:6;border-radius:50%;background:#402139aa;box-shadow:0 -1px 1px #ffe6f077;pointer-events:none;opacity:.65}
+#caseyAutomaton[data-coin-dragging] .automaton-coin-slot{opacity:1;outline:1px dotted #ffe5aa;outline-offset:3px}
+#caseyAutomaton .automaton-context-menu{position:absolute;z-index:40;min-width:128px;padding:3px;background:#c0c0c0;border:2px outset #eee;box-shadow:1px 1px #000;color:#111;font:13px Tahoma,Arial,sans-serif;pointer-events:auto;user-select:none}
+#caseyAutomaton .automaton-context-menu[hidden]{display:none}
+#caseyAutomaton .automaton-context-menu button{display:block;width:100%;padding:5px 20px 5px 12px;border:0;text-align:left;background:transparent;color:inherit;font:inherit;cursor:default}
+#caseyAutomaton .automaton-context-menu button:hover,#caseyAutomaton .automaton-context-menu button:focus-visible{background:#000080;color:#fff;outline:0}
+@media(prefers-reduced-motion:reduce){#caseyAutomaton .automaton-coin{filter:none}}
+
+/* Automaton full-resolution rendering v1 */
+#caseyAutomaton canvas,#caseyAutomaton img{image-rendering:auto}
+
+/* Automaton cloth interior and centered glass v1 */
+#caseyAutomaton .automaton-hit:focus,#caseyAutomaton .automaton-hit:focus-visible{outline:0;outline-offset:0}
+#caseyAutomaton .automaton-coin-slot{opacity:0;background:transparent;box-shadow:none}
+#caseyAutomaton[data-coin-dragging] .automaton-coin-slot{opacity:1;outline:1px dotted #ffe5aa;outline-offset:3px}
+#caseyAutomaton:has(.automaton-hit:focus-visible) .automaton-coin-slot{opacity:1;outline:none;background:#e6c77688;box-shadow:0 0 3px #f6dfa688}
+
+/* Automaton foreground cradle and stronger interior effects v1 */
+#caseyAutomaton .automaton-sky{mask-image:linear-gradient(to bottom,#000 91%,transparent 94%)}

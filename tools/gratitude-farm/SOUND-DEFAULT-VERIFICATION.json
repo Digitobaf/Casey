@@ -1,0 +1,10 @@
+{
+  "defaultsOnWithPreviouslyMutedLegacyAndJournal": true,
+  "suspendedContextResumed": "suspended",
+  "ordinaryClickUnlocksWithoutSoundToggle": true,
+  "measuredAudioPeak": 0.1268044114112854,
+  "manualMuteHonoredForSession": true,
+  "reloadStartsOn": true,
+  "bgmLevelAndJoysPreserved": true,
+  "noPageErrors": true
+}

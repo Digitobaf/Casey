@@ -1,0 +1,278 @@
+<!-- Crystal Ball is independent; all existing programs and saved data are unchanged. -->
+<style id="caseyCrystalStyles">
+/* Henny Penny font and lettering, SIL Open Font License.
+Copyright (c) 2011, BrownFox (gayaneh.b@gmail.com|www.brownfox.org),
+with Reserved Font Names "Henny Penny"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Hide details
+Change log
+19ca6107e016 by Dave Crossland <d.crossland> on Dec 5, 2011   Diff
+Adding Original Surfer
+Go to:
+Project members, sign in to write a code review
+Older revisions
+All revisions of this file
+File info
+Size: 4531 bytes, 94 lines
+View raw file
+
+*/
+@font-face{font-family:CrystalHenny;src:url('/assets/fonts/ba2f562b0e610d7dd684d865.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+#caseyCrystalBall{position:absolute;width:360px;height:450px;z-index:14600;isolation:isolate;--crystal-unit:1px;color:#edfaff;user-select:none;-webkit-user-select:none;pointer-events:none}
+#caseyCrystalBall[hidden],#caseyCrystalTask[hidden]{display:none!important}
+#caseyCrystalBall *{box-sizing:border-box}
+#caseyCrystalBall .crystal-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+#caseyCrystalBall .crystal-globe{position:absolute;left:9%;top:5.2%;width:80%;aspect-ratio:1;border-radius:50%;overflow:hidden;pointer-events:none;contain:paint}
+#caseyCrystalBall .crystal-sky{display:block;position:absolute;inset:0;width:100%;height:100%;border-radius:50%;pointer-events:none;mask-image:linear-gradient(to bottom,#000 94.5%,transparent 96.5%)}
+#caseyCrystalBall .crystal-hit{position:absolute;left:9%;top:5.2%;width:80%;aspect-ratio:1;padding:0;background:transparent;border:0;border-radius:50%;cursor:pointer;z-index:3;color:inherit;font:inherit;outline:none;touch-action:manipulation;pointer-events:auto}
+#caseyCrystalBall .crystal-hit:focus-visible{outline:1px dotted #e5f6ff;outline-offset:calc(-10 * var(--crystal-unit))}
+#caseyCrystalBall .crystal-answer{position:absolute;left:4%;right:4%;top:50%;aspect-ratio:320/270;transform:translateY(-50%);pointer-events:none;color:#edfaff;font-family:CrystalHenny,serif}
+#caseyCrystalBall .crystal-writing{display:block;overflow:visible;filter:drop-shadow(0 0 calc(2 * var(--crystal-unit)) #c7e9ff55)}
+#caseyCrystalBall .crystal-answer.fallback{font:400 calc(36 * var(--crystal-unit))/1.35 CrystalHenny,serif;text-align:center;display:grid;align-items:center}
+#caseyCrystalBall .crystal-stand{position:absolute;left:16%;right:16%;top:70%;bottom:2.5%;cursor:grab;touch-action:none;z-index:2;pointer-events:auto}
+#caseyCrystalBall[data-dragging=true] .crystal-stand{cursor:grabbing}
+#caseyCrystalBall .crystal-controls{position:absolute;right:1%;top:0;display:flex;gap:calc(5 * var(--crystal-unit));z-index:4;pointer-events:auto}
+#caseyCrystalBall .crystal-control{height:calc(28 * var(--crystal-unit));width:calc(28 * var(--crystal-unit));padding:0;border:0;border-radius:50%;color:#e5f8ff;background:transparent;text-shadow:0 1px 3px #061522,0 0 3px #061522;font:calc(25 * var(--crystal-unit))/1 Arial,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#caseyCrystalBall .crystal-control:hover{background:#08264a66;color:#fff}
+#caseyCrystalBall .crystal-control:focus-visible{outline:1px dotted #e5f6ff;outline-offset:-2px}
+#caseyCrystalIcon{background:none;border:0;font-family:inherit;cursor:default}
+#caseyCrystalIcon img{object-fit:contain}
+#caseyCrystalBall .crystal-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+</style>
+<script id="caseyCrystalProgram">
+(function(){
+'use strict';
+const screen=document.getElementById('screen');if(!screen||document.getElementById('caseyCrystalBall'))return;
+const MEDIA={"art":"/assets/images/da34ff0ac5f1fcea60ff48aa.webp","reveal":"/assets/audio/59b834072203fbcac7cb06a7.mp3#,Q0FTRVktQVNTRVQ6L2Fzc2V0cy9hdWRpby81OWI4MzQwNzIyMDNmYmNhYzdjYjA2YTcubXAz","icon":"/assets/images/7593d3410abb0e48b9c80a51.svg"},KEY='caseysRoomCrystalBall:v1',REVEAL_DELAY=2600;
+const ANSWERS=['It is certain','It is decidedly so','Without a doubt','Yes, definitely','You may rely on it','As I see it, yes','Most likely','Outlook good','Yes','Signs point to yes','Reply hazy, try again','Ask again later','Better not tell you now','Cannot predict now','Concentrate and ask again',"Don't count on it",'My reply is no','My sources say no','Outlook not so good','Very doubtful'];
+function createCrystalWriter(host){
+ const packed="Q0FTRVktQVNTRVQ6L2Fzc2V0cy9kYXRhLzVmMTdmYzIzOWZhZGRhZjRhODA5YWFjYi5neg==",NS='http://www.w3.org/2000/svg';let library=null,pending=null,svg=null,strokes=[],glyphs=[],tip=null,trail=[],frame=null,start=0,elapsed=0,total=0,complete=null,paused=true,lastPaint=-Infinity,activeIndex=-1,serial=0;
+ function node(tag,attrs={}){const n=document.createElementNS(NS,tag);for(const [key,value]of Object.entries(attrs))n.setAttribute(key,String(value));return n;}
+ function load(){if(library)return Promise.resolve(library);if(pending)return pending;pending=(async()=>{const bytes=new Uint8Array(await CaseyAssets.arrayBuffer(packed)),stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));library=JSON.parse(await new Response(stream).text());return library;})();return pending;}
+ function clear(){if(frame!==null)cancelAnimationFrame(frame);frame=null;svg=null;strokes=[];glyphs=[];tip=null;trail=[];complete=null;paused=true;elapsed=0;host.replaceChildren();}
+ function prepare(index,duration,onComplete){
+  clear();const art=library[index];activeIndex=index;total=duration;complete=onComplete;svg=node('svg',{viewBox:'0 0 320 270',width:'100%',height:'100%','aria-hidden':'true',class:'crystal-writing'});const defs=node('defs');svg.append(defs);const ink=node('g',{'fill':'#edfaff','stroke':'#edfaff','stroke-width':'.08','stroke-linecap':'round','stroke-linejoin':'round'});svg.append(ink);host.append(svg);let number=0;const uid='crystal-ink-'+(++serial)+'-';
+  for(const data of art.g){const id=uid+(number++),mask=node('mask',{id,maskUnits:'userSpaceOnUse',maskContentUnits:'userSpaceOnUse',x:0,y:0,width:320,height:270,'mask-type':'alpha'}),letter=node('path',{d:data.d,'fill-rule':'nonzero',mask:'url(#'+id+')'}),group={letter,last:0};defs.append(mask);ink.append(letter);glyphs.push(group);for(const route of data.s){const path=node('path',{d:route.d,fill:'none',stroke:'#fff','stroke-width':route.w,'stroke-linecap':'round','stroke-linejoin':'round',pathLength:1,'stroke-dasharray':1,'stroke-dashoffset':1,visibility:'hidden'});mask.append(path);strokes.push({path,length:path.getTotalLength(),group,done:false});}group.last=strokes.length-1;}
+  for(const data of art.o){const path=node('path',{d:data.d,fill:'none',stroke:'#edfaff','stroke-width':data.w,'stroke-linecap':'round',pathLength:1,'stroke-dasharray':1,'stroke-dashoffset':1,visibility:'hidden'});ink.append(path);strokes.push({path,length:path.getTotalLength(),done:false});}
+  const sum=strokes.reduce((n,s)=>n+Math.max(2,s.length),0);let time=0;for(const stroke of strokes){stroke.from=time;time+=Math.max(2,stroke.length)/sum*total;stroke.to=time;}
+  const dust=node('g',{class:'crystal-pen-trail'});for(let i=0;i<7;i++){const dot=node('circle',{r:Math.max(.25,1.15-i*.12),fill:i%2?'#e7faff':'#a0d7ff',opacity:0});dust.append(dot);trail.push(dot);}svg.append(dust);
+  tip=node('g',{class:'crystal-pen'});tip.append(node('circle',{r:6,fill:'#95d7ff',opacity:'.12'}),node('circle',{r:2.8,fill:'#bbebff',opacity:'.45'}),node('path',{d:'M0 -5L.8 -.8L4.5 0L.8 .8L0 5L-.8 .8L-4.5 0L-.8 -.8Z',fill:'#f4ffff'}),node('circle',{r:1.1,fill:'#fff'}));svg.append(tip);host.dataset.writing='true';host.dataset.progress='0';elapsed=0;lastPaint=-Infinity;paint(0);return svg;
+ }
+ function finish(notify=true){if(frame!==null)cancelAnimationFrame(frame);frame=null;for(const s of strokes){s.path.setAttribute('visibility','visible');s.path.setAttribute('stroke-dashoffset','0');}for(const g of glyphs)g.letter.removeAttribute('mask');tip?.remove();for(const dot of trail)dot.remove();svg?.querySelector('defs')?.replaceChildren();strokes=[];glyphs=[];trail=[];tip=null;host.dataset.writing='false';host.dataset.progress='1';elapsed=total;paused=true;const cb=complete;complete=null;if(notify)cb?.();}
+ function paint(ms){let current=null;for(const s of strokes){if(s.done)continue;if(ms>=s.to){s.path.setAttribute('visibility','visible');s.path.setAttribute('stroke-dashoffset','0');s.done=true;if(s.group&&strokes[s.group.last]===s)s.group.letter.removeAttribute('mask');continue;}if(ms>=s.from){s.path.setAttribute('visibility','visible');const t=Math.max(0,Math.min(1,(ms-s.from)/(s.to-s.from)));s.path.setAttribute('stroke-dashoffset',String(1-t));current={stroke:s,t};}break;}
+  if(current&&tip){const p=current.stroke.path.getPointAtLength(current.stroke.length*current.t);for(let i=trail.length-1;i>0;i--){trail[i].setAttribute('cx',trail[i-1].getAttribute('cx')||String(p.x));trail[i].setAttribute('cy',trail[i-1].getAttribute('cy')||String(p.y));trail[i].setAttribute('opacity',String((trail.length-i)*.07));}trail[0].setAttribute('cx',String(p.x));trail[0].setAttribute('cy',String(p.y));trail[0].setAttribute('opacity','.65');tip.setAttribute('transform','translate('+p.x+' '+p.y+')');}host.dataset.progress=String(Math.min(1,ms/total));
+ }
+ function tick(now){frame=null;if(paused||!svg)return;const ms=elapsed+now-start;if(ms>=total){paint(total);finish();return;}if(now-lastPaint>=1000/30){lastPaint=now;paint(ms);}frame=requestAnimationFrame(tick);}
+ function resume(){if(!svg||elapsed>=total||!paused)return;paused=false;start=performance.now();frame=requestAnimationFrame(tick);}
+ function pause(){if(paused)return;elapsed=Math.min(total,elapsed+performance.now()-start);paused=true;if(frame!==null)cancelAnimationFrame(frame);frame=null;}
+ return{load,prepare,resume,pause,finish,clear,get active(){return !paused;},get index(){return activeIndex;}};
+}
+
+function createCrystalEffects(canvas){
+ let ctx=null,frame=null,last=0,lastDraw=-Infinity,time=0,width=0,dpr=1,active=false,moving=false,phase='idle';
+ let galaxy=null,cloud=null,cloudCtx=null,cloudTiles=[],lastCloud=-Infinity,noiseGrid=null,spark=null;
+ const resolution=144,TAU=Math.PI*2;let seed=4271;
+ function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;}
+ // A volume of separate stars: no shared ring, orbit, or closed trail.
+ const points=Array.from({length:520},()=>{const angle=rand()*TAU,radius=Math.sqrt(rand())*.94;return{x:Math.cos(angle)*radius,y:Math.sin(angle)*radius,depth:rand(),phase:rand()*TAU,period:1.3+rand()*2.9,large:rand()>.8,r:.45+rand()*.65,bright:.68+rand()*.32};});
+ function hash(x,y,z){return noiseGrid[((x&31)<<10)|((y&31)<<5)|(z&31)];}
+ function mix(a,b,t){return a+(b-a)*t;}
+ function noise(x,y,z){const ix=Math.floor(x),iy=Math.floor(y),iz=Math.floor(z);x-=ix;y-=iy;z-=iz;const sx=x*x*(3-2*x),sy=y*y*(3-2*y),sz=z*z*(3-2*z);return mix(mix(mix(hash(ix,iy,iz),hash(ix+1,iy,iz),sx),mix(hash(ix,iy+1,iz),hash(ix+1,iy+1,iz),sx),sy),mix(mix(hash(ix,iy,iz+1),hash(ix+1,iy,iz+1),sx),mix(hash(ix,iy+1,iz+1),hash(ix+1,iy+1,iz+1),sx),sy),sz);}
+ function makeGalaxy(){
+  galaxy=document.createElement('canvas');galaxy.width=galaxy.height=384;const g=galaxy.getContext('2d'),c=192,r=165;
+  // Uneven dust clouds leave open glass between clusters, rather than outlining circles.
+  for(let i=0;i<3400;i++){
+   const angle=rand()*TAU,radius=Math.sqrt(rand()),x=Math.cos(angle)*radius,y=Math.sin(angle)*radius;
+   const density=.22+.78*Math.pow((Math.sin(x*5.3+y*3.1)+Math.cos(y*6.8-x*2.6)+2)/4,2);
+   g.globalAlpha=(1-radius*.55)*density*(.2+rand()*.6);g.fillStyle=i%23===0?'#f4e7c5':i%5===0?'#b3dcf5':'#f2fbff';const s=.22+rand()*.6;g.fillRect(c+x*r,c+y*r,s,s);
+  }
+ }
+ function makeCloud(){
+  noiseGrid=Float32Array.from({length:32768},rand);cloud=document.createElement('canvas');cloud.width=cloud.height=resolution;cloudCtx=cloud.getContext('2d');
+  // Bake irregular feathered wisps once; animate their flow and blending, not a fixed noise silhouette.
+  cloudTiles=Array.from({length:4},(_,k)=>{
+   const tile=document.createElement('canvas');tile.width=tile.height=72;const tc=tile.getContext('2d'),image=tc.createImageData(72,72),pixels=image.data;
+   for(let y=0;y<72;y++)for(let x=0;x<72;x++){
+    const u=(x+.5)/36-1,v=(y+.5)/36-1,n=noise(u*2.2+7,v*2.2+9,k*3.7),detail=noise(u*6+3,v*6+8,k*3.7+1),edge=Math.max(0,1-Math.hypot(u,v)),density=Math.max(0,(n*.76+detail*.24-.25)*1.7),a=Math.pow(edge,.8)*density,i=(y*72+x)*4;
+    pixels[i]=k%2?198:169;pixels[i+1]=k%2?181:200;pixels[i+2]=255;pixels[i+3]=Math.round(a*210);
+   }
+   tc.putImageData(image,0,0);return tile;
+  });lastCloud=-Infinity;
+ }
+ function updateCloud(){
+  if(time-lastCloud<1/12)return;lastCloud=time;const c=resolution/2,r=resolution*.48;cloudCtx.clearRect(0,0,resolution,resolution);
+  for(let i=0;i<12;i++){
+   const life=15+(i%3)*1.3,u=(time/life+i/12)%1,envelope=Math.pow(Math.sin(Math.PI*u),1.1),radius=.87*Math.pow(1-u,.8),angle=i*2.39996+time*.12+u*3.5;
+   const x=c+Math.cos(angle)*radius*r,y=c+Math.sin(angle)*radius*r*.86,size=resolution*(.27+.22*envelope),blend=(Math.sin(time*.29+i)+1)/2;
+   cloudCtx.save();cloudCtx.translate(x,y);cloudCtx.rotate(angle+Math.PI/2+Math.sin(time*.18+i)*.3);cloudCtx.scale(1.65,.72+.15*Math.sin(time*.23+i));
+   cloudCtx.globalAlpha=envelope*.78*(1-blend);cloudCtx.drawImage(cloudTiles[i%4],-size/2,-size/2,size,size);
+   cloudCtx.globalAlpha=envelope*.78*blend;cloudCtx.drawImage(cloudTiles[(i+1)%4],-size/2,-size/2,size,size);cloudCtx.restore();
+  }
+  // A smaller passing wisp crosses the center so the flow never settles into a hollow horseshoe.
+  const size=resolution*.62;cloudCtx.save();cloudCtx.translate(c+Math.sin(time*.17)*r*.14,c+Math.cos(time*.13)*r*.12);cloudCtx.rotate(time*.16);cloudCtx.globalAlpha=.35;cloudCtx.drawImage(cloudTiles[2],-size/2,-size/2,size,size);cloudCtx.restore();
+ }
+ function makeSpark(){spark=document.createElement('canvas');spark.width=spark.height=32;const s=spark.getContext('2d'),c=16;const glow=s.createRadialGradient(c,c,0,c,c,13);glow.addColorStop(0,'#c9edff8c');glow.addColorStop(.35,'#93d5ff26');glow.addColorStop(1,'#93d5ff00');s.fillStyle=glow;s.fillRect(0,0,32,32);s.lineWidth=1.1;s.strokeStyle='#f6ffff';s.beginPath();s.moveTo(2,c);s.lineTo(30,c);s.moveTo(c,2);s.lineTo(c,30);s.stroke();s.lineWidth=.65;s.strokeStyle='#c4eaff';s.beginPath();s.moveTo(10,10);s.lineTo(22,22);s.moveTo(10,22);s.lineTo(22,10);s.stroke();s.fillStyle='#fff';s.fillRect(15,15,2,2);}
+ function sparkle(x,y,size,alpha){ctx.globalAlpha=alpha;ctx.drawImage(spark,x-size,y-size,size*2,size*2);}
+ function draw(){
+  if(!ctx||!width)return;const c=width/2,r=width*.48,reading=phase==='writing'||phase==='revealed';ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,width,width);ctx.save();ctx.beginPath();ctx.arc(c,c,r,0,TAU);ctx.clip();updateCloud();
+  ctx.save();ctx.translate(c+Math.sin(time*.035)*r*.025,c+Math.cos(time*.03)*r*.025);ctx.rotate(Math.sin(time*.025)*.055);ctx.globalAlpha=reading?.12:.28;ctx.drawImage(galaxy,-r,-r,r*2,r*2);ctx.restore();
+  ctx.globalAlpha=phase==='thinking'?.83:reading?.32:.6;ctx.imageSmoothingEnabled=true;ctx.drawImage(cloud,0,0,width,width);
+  for(const p of points){
+   const drift=.018+p.depth*.045,x=c+(p.x+Math.sin(time*(.045+p.depth*.035)+p.phase)*drift)*r,y=c+(p.y+Math.cos(time*(.04+p.depth*.028)+p.phase*1.7)*drift)*r;
+   const tw=.25+.75*Math.pow((Math.sin(time*TAU/p.period+p.phase)+1)/2,3),alpha=(.36+tw*.64)*p.bright*(reading?.42:.92),size=p.r*width/320;
+   ctx.globalAlpha=alpha;ctx.fillStyle='#f3fdff';ctx.fillRect(x-size/2,y-size/2,size,size);if(p.large&&tw>.3)sparkle(x,y,(2.1+tw*3.1)*width/320,alpha);
+  }
+  // Brief curling sprays travel inward with the mist, then dissolve. Each has its own lifetime.
+  for(let i=0;i<4;i++){
+   const age=(time/(12+i*1.7)+i*.273)%1;
+   for(let j=35;j>=0;j--){
+    const u=age-j*.0045;if(u<=0)continue;const radius=.93*Math.pow(1-u,.72),angle=i*2.39996+time*.12+u*3.5,jitter=.012+j*.00045;
+    const x=c+(Math.cos(angle)*radius+Math.sin(i*41+j*7)*jitter)*r,y=c+(Math.sin(angle)*radius*.86+Math.cos(i*31+j*9)*jitter)*r,fade=Math.sin(Math.PI*u)*(1-j/36)*(reading?.2:.78),size=(.5+(j%3)*.17)*width/320;
+    ctx.globalAlpha=fade;ctx.fillStyle='#e8f6ff';ctx.fillRect(x,y,size,size);if(j===0)sparkle(x,y,4*width/320,fade);else if(j%9===0)sparkle(x,y,2.5*width/320,fade*.7);
+   }
+  }
+  ctx.restore();ctx.globalAlpha=1;canvas.dataset.frame=String(Math.floor(time*30));
+ }
+ function resize(){const w=canvas.getBoundingClientRect().width;if(!w)return;if(!ctx)ctx=canvas.getContext('2d');if(!galaxy)makeGalaxy();if(!cloud)makeCloud();if(!spark)makeSpark();width=w;dpr=Math.min(1.5,window.devicePixelRatio||1);const pixels=Math.max(1,Math.round(width*dpr));if(canvas.width!==pixels||canvas.height!==pixels){canvas.width=pixels;canvas.height=pixels;}draw();}
+ function tick(now){frame=null;if(!active||!moving)return;if(!last)last=now;time+=Math.min(.08,(now-last)/1000);last=now;if(now-lastDraw>=1000/20){draw();lastDraw=now;}frame=requestAnimationFrame(tick);}
+ function setActive(on,animate){if(frame!==null)cancelAnimationFrame(frame);frame=null;active=on;moving=animate;last=0;canvas.dataset.running=String(on&&animate);if(on){resize();if(animate)frame=requestAnimationFrame(tick);}}
+ function setPhase(value){phase=value;if(active)draw();}
+ function clear(){setActive(false,false);if(ctx)ctx.clearRect(0,0,canvas.width,canvas.height);canvas.width=canvas.height=1;ctx=null;width=0;galaxy=null;cloud=null;cloudCtx=null;cloudTiles=[];noiseGrid=null;spark=null;canvas.dataset.frame='0';}
+ return{resize,setActive,setPhase,clear};
+}
+
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+const button=(label,fn,cls,text)=>{const n=el('button',cls,text);n.type='button';n.title=label;n.setAttribute('aria-label',label);if(fn)n.addEventListener('click',fn);return n;};
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));let raw={};try{raw=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(_){}
+const position={x:Number.isFinite(raw.x)?clamp(raw.x,0,1):.6,y:Number.isFinite(raw.y)?clamp(raw.y,0,1):.2},reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+let opened=false,frontmost=false,phase='idle',bag=[],lastAnswer='',revealTimer=null,due=0,remaining=REVEAL_DELAY,sound=null,drag=null,writingEpoch=0;
+const root=el('section');root.id='caseyCrystalBall';root.hidden=true;root.dataset.phase='idle';root.dataset.font='Henny Penny';root.dataset.style='blue-glass';root.dataset.animate='false';root.setAttribute('role','dialog');root.setAttribute('aria-modal','false');root.setAttribute('aria-label','Crystal Ball');
+const art=el('img','crystal-art');art.alt='A dark blue crystal ball on a small warm wooden stand';art.draggable=false;
+const globe=el('div','crystal-globe');globe.setAttribute('aria-hidden','true');const sky=el('canvas','crystal-sky');globe.append(sky);const effects=createCrystalEffects(sky);
+const answer=el('div','crystal-answer'),hint=el('div','crystal-sr','Think of a question. Touch the glass.'),announcer=el('div','crystal-sr');announcer.setAttribute('role','status');announcer.setAttribute('aria-live','polite');announcer.setAttribute('aria-atomic','true');
+const writer=createCrystalWriter(answer);
+const hit=button('Ask the Crystal Ball',ask,'crystal-hit');hit.setAttribute('aria-describedby','crystalHint');hint.id='crystalHint';globe.append(answer,hint);
+const stand=el('div','crystal-stand');stand.title='Drag the stand to move Crystal Ball';stand.setAttribute('aria-hidden','true');
+const bar=el('div','crystal-controls');const min=button('Minimize Crystal Ball',minimize,'crystal-control','−'),close=button('Close Crystal Ball',closeProgram,'crystal-control','×');bar.append(min,close);
+root.append(art,globe,stand,hit,bar,announcer);screen.append(root);
+const icon=button('Crystal Ball',null,'icon');icon.id='caseyCrystalIcon';const iconImg=el('img');iconImg.src=MEDIA.icon;iconImg.alt='';icon.append(iconImg,el('span','','Crystal Ball'));icon.title='Crystal Ball — double-click to open';document.getElementById('icons').append(icon);
+const task=button('Crystal Ball',()=>root.hidden||!frontmost?show():minimize(),'tb');task.id='caseyCrystalTask';task.hidden=true;const taskImg=el('img');taskImg.src=MEDIA.icon;taskImg.alt='';task.append(taskImg,document.createTextNode('Crystal Ball'));document.getElementById('taskbar').insertBefore(task,document.getElementById('tray'));
+function savePosition(){try{localStorage.setItem(KEY,JSON.stringify(position));}catch(_){}}
+function front(){frontmost=true;root.style.zIndex='14600';task.classList.add('dn');}
+function layout(){if(!opened)return;const sw=screen.clientWidth,sh=Math.max(1,screen.clientHeight-32),w=Math.max(1,Math.min(360,sw-12,(sh-10)*4/5)),h=w*5/4;root.style.width=w+'px';root.style.height=h+'px';root.style.left=Math.round(Math.max(0,sw-w)*position.x)+'px';root.style.top=Math.round(Math.max(0,sh-h)*position.y)+'px';root.style.setProperty('--crystal-unit',w/360+'px');effects.resize();}
+function stopSound(release=false){if(!sound)return;sound.pause();try{sound.currentTime=0;}catch(_){}if(release){sound.removeAttribute('src');sound.load();sound=null;}}
+function prepareSound(){if(sound)return;sound=new Audio();sound.preload='auto';sound.volume=.65;sound.src=MEDIA.reveal;sound.load();}
+function playReveal(){if(!opened||root.hidden||document.hidden)return;prepareSound();try{sound.currentTime=0;const playing=sound.play();if(playing?.catch)playing.catch(()=>{});}catch(_){}}
+function pick(){if(!bag.length){bag=ANSWERS.slice();for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}if(bag.length>1&&bag[bag.length-1]===lastAnswer)[bag[0],bag[bag.length-1]]=[bag[bag.length-1],bag[0]];}lastAnswer=bag.pop();return lastAnswer;}
+function setPhase(value){phase=value;root.dataset.phase=value;effects.setPhase(value);const busy=value==='thinking'||value==='writing';root.setAttribute('aria-busy',String(busy));hit.setAttribute('aria-disabled',String(busy));}
+async function reveal(){revealTimer=null;remaining=0;if(!opened||root.hidden||document.hidden)return;const epoch=++writingEpoch;try{await writer.load();}catch(_){if(epoch!==writingEpoch||!opened||root.hidden||document.hidden)return;setPhase('revealed');const text=pick();answer.textContent=text;answer.classList.add('fallback');announcer.textContent=text;playReveal();return;}if(epoch!==writingEpoch||!opened||root.hidden||document.hidden)return;const text=pick(),index=ANSWERS.indexOf(text);setPhase('writing');answer.dataset.answer=text;announcer.textContent=text;hint.textContent='The answer is being written.';writer.prepare(index,4500+Math.min(500,text.length*12),()=>{if(!opened)return;setPhase('revealed');hint.textContent='Touch the glass again.';});playReveal();if(reduced.matches)writer.finish();else writer.resume();}
+function syncActivity(){const active=opened&&!root.hidden&&!document.hidden;root.dataset.animate=String(active&&!reduced.matches);effects.setActive(active,active&&!reduced.matches);if(!active){if(revealTimer!==null){clearTimeout(revealTimer);revealTimer=null;remaining=Math.max(0,due-Date.now());}writer.pause();stopSound();}else if(phase==='thinking'&&revealTimer===null){due=Date.now()+remaining;revealTimer=setTimeout(reveal,remaining);}else if(phase==='writing'){if(reduced.matches)writer.finish();else writer.resume();}}
+function ask(){if(!opened||root.hidden||document.hidden||phase==='thinking'||phase==='writing')return;stopSound();prepareSound();writer.clear();answer.classList.remove('fallback');delete answer.dataset.answer;setPhase('thinking');announcer.textContent='';hint.textContent='The mists are gathering…';remaining=REVEAL_DELAY;syncActivity();}
+function show(){opened=true;root.hidden=false;task.hidden=false;if(!art.getAttribute('src'))art.src=MEDIA.art;if(document.fonts)document.fonts.load('36px CrystalHenny').catch(()=>{});writer.load().then(()=>{root.dataset.inkReady='true';}).catch(()=>{});document.querySelectorAll('#icons .icon').forEach(n=>n.classList.remove('sel'));layout();front();syncActivity();hit.focus({preventScroll:true});}
+function minimize(){root.hidden=true;frontmost=false;task.classList.remove('dn');syncActivity();task.focus({preventScroll:true});}
+function closeProgram(){writingEpoch++;opened=false;root.hidden=true;task.hidden=true;frontmost=false;task.classList.remove('dn');syncActivity();stopSound(true);writer.clear();effects.clear();answer.classList.remove('fallback');delete answer.dataset.answer;art.removeAttribute('src');setPhase('idle');announcer.textContent='';hint.textContent='Think of a question. Touch the glass.';remaining=REVEAL_DELAY;savePosition();}
+icon.addEventListener('mousedown',e=>{e.stopPropagation();document.querySelectorAll('#icons .icon').forEach(n=>n.classList.toggle('sel',n===icon));});icon.addEventListener('dblclick',show);icon.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});task.addEventListener('keydown',e=>e.stopPropagation());
+document.getElementById('startB').addEventListener('click',()=>{const menu=document.getElementById('drop');if(menu.style.display==='none'||menu.querySelector('[data-crystal-menu]'))return;const row=el('div','it');row.dataset.crystalMenu='true';row.append(el('span','','Crystal Ball'),el('span',''));row.addEventListener('mouseup',e=>{e.preventDefault();e.stopPropagation();document.dispatchEvent(new MouseEvent('mousedown',{bubbles:true}));show();});const gba=menu.querySelector('[data-gba-menu]');menu.insertBefore(row,gba?.nextSibling||menu.children[1]||null);const sr=screen.getBoundingClientRect(),br=document.getElementById('startB').getBoundingClientRect(),scale=sr.width/screen.clientWidth||1;menu.style.top=((br.top-sr.top)/scale-menu.offsetHeight)+'px';});
+stand.addEventListener('pointerdown',e=>{if(e.button!==0)return;e.preventDefault();front();hit.focus({preventScroll:true});const sr=screen.getBoundingClientRect();drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:root.offsetLeft,top:root.offsetTop,scale:sr.width/screen.clientWidth||1};stand.setPointerCapture(e.pointerId);root.dataset.dragging='true';});
+stand.addEventListener('pointermove',e=>{if(drag?.id!==e.pointerId)return;const mx=Math.max(0,screen.clientWidth-root.offsetWidth),my=Math.max(0,screen.clientHeight-32-root.offsetHeight),x=clamp(drag.left+(e.clientX-drag.x)/drag.scale,0,mx),y=clamp(drag.top+(e.clientY-drag.y)/drag.scale,0,my);position.x=mx?x/mx:0;position.y=my?y/my:0;layout();});
+for(const type of ['pointerup','pointercancel','lostpointercapture'])stand.addEventListener(type,()=>{if(drag){drag=null;delete root.dataset.dragging;savePosition();}});
+root.addEventListener('pointerdown',front);root.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape'){e.preventDefault();closeProgram();}});for(const type of ['keyup','keypress'])root.addEventListener(type,e=>e.stopPropagation());
+screen.addEventListener('pointerdown',e=>{if(opened&&!root.hidden&&!root.contains(e.target)&&!icon.contains(e.target)&&!task.contains(e.target)){frontmost=false;root.style.zIndex='4';task.classList.remove('dn');}},true);
+// A delayed buddy reply should not steal the crystal ball's keyboard focus.
+let tabbing=false;document.addEventListener('keydown',e=>{if(e.key==='Tab'){tabbing=true;setTimeout(()=>{tabbing=false;},0);}},true);document.addEventListener('focusin',e=>{const modal=document.getElementById('modal');if(frontmost&&!root.hidden&&!tabbing&&root.contains(e.relatedTarget)&&e.target.closest?.('#caseyAIM')&&(!modal||getComputedStyle(modal).display==='none'))e.relatedTarget.focus({preventScroll:true});});
+document.addEventListener('visibilitychange',syncActivity);reduced.addEventListener?.('change',syncActivity);window.addEventListener('resize',layout);if(window.ResizeObserver)new ResizeObserver(layout).observe(screen);window.addEventListener('pagehide',()=>{closeProgram();});
+})();
+
+</script>

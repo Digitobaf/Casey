@@ -1,0 +1,95 @@
+{
+  "originalFaceAndUpperBodyPixelsPreserved": true,
+  "results": [
+    {
+      "name": "Angus Moorhouse",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Bernard Caldwell",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Gabrielle Faber",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Madeline Albrecht",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Matteo Russo",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Sadie Meriweather",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Sophia Paget",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Stella Glasco",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    },
+    {
+      "name": "Vivienne Towry",
+      "size": [
+        1310,
+        1600
+      ],
+      "changedOpaquePixels": 0,
+      "maxDelta": 0,
+      "backgroundLeaks": 0
+    }
+  ]
+}

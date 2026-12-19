@@ -1,0 +1,17 @@
+{
+  "version": "original-game-panels-v14",
+  "baseInstalledCommit": "b6fb980a50b63b88135b797fe7774abc5954927f",
+  "newMedia": 11,
+  "media": 2670,
+  "rightDock": [
+    420,
+    138
+  ],
+  "nativeThumbnail": [
+    45,
+    45
+  ],
+  "source": "Pollux game extraction",
+  "storageKey": "sims-pomodoro-mockup:v3",
+  "newModule": "game-panel-controls.js"
+}

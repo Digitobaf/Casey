@@ -1,0 +1,26 @@
+{
+  "sourcePngBytesUnchanged": true,
+  "correctlyLabeledSuppliedViewsUsed": true,
+  "approvalPhases": [
+    "Early morning",
+    "Early morning",
+    "Early morning",
+    "Noon",
+    "Noon",
+    "Late afternoon",
+    "Late afternoon",
+    "Late afternoon",
+    "Evening",
+    "Evening"
+  ],
+  "progressFollowsApprovalsNotElapsedTime": true,
+  "reloadKeepsPhase": true,
+  "summaryStaysEvening": true,
+  "newDayStartsMorning": true,
+  "decodeBeforeCrossfade": true,
+  "outgoingImageStaysOpaqueDuringBlend": true,
+  "normalMotionCrossfadeSeconds": 4,
+  "reducedMotionImmediate": true,
+  "mobileHasNoHorizontalOverflow": true,
+  "pageErrors": []
+}

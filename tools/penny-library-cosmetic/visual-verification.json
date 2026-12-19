@@ -1,0 +1,44 @@
+{
+  "viewportChecks": [
+    {
+      "width": 1192,
+      "idleChangesOnlyAtMonitorRimShopArchAndSillLip": true,
+      "changedBox": [
+        247,
+        207,
+        821,
+        730
+      ],
+      "terminalGeometryUnchanged": true,
+      "outsideRegionRoundingMax": 0
+    },
+    {
+      "width": 1600,
+      "idleChangesOnlyAtMonitorRimShopArchAndSillLip": true,
+      "changedBox": [
+        332,
+        278,
+        1102,
+        980
+      ],
+      "terminalGeometryUnchanged": true,
+      "outsideRegionRoundingMax": 0
+    },
+    {
+      "width": 2200,
+      "idleChangesOnlyAtMonitorRimShopArchAndSillLip": true,
+      "changedBox": [
+        456,
+        382,
+        1515,
+        1347
+      ],
+      "terminalGeometryUnchanged": true,
+      "outsideRegionRoundingMax": 1
+    }
+  ],
+  "artificialBandRemoved": true,
+  "arrivalHasNoPrematureSillBar": true,
+  "hostAndWindowCodeUnchanged": true,
+  "pageErrors": []
+}

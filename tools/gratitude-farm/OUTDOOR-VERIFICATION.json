@@ -1,0 +1,165 @@
+{
+  "offline": true,
+  "actualUploadedTitleVideo": true,
+  "titlePlayback": {
+    "width": 640,
+    "height": 480,
+    "time": 5.026956,
+    "frames": 402,
+    "dropped": 0,
+    "muted": true
+  },
+  "authenticAudio": {
+    "duration": 212.39292517006803,
+    "start": 20,
+    "end": 54.58648526077098,
+    "loop": true
+  },
+  "titleVideoLoopAvoidsDemo": true,
+  "musicNotRestartedOnVideoLoop": true,
+  "approvedCompletePNGStrideFrames": true,
+  "singleWalkingPace": true,
+  "shiftDoesNotRun": true,
+  "nativeBrushOrderMatchedToFootage": true,
+  "brushAudioIsolatedFromActualBrushActions": true,
+  "oldMilkingEffectExcluded": true,
+  "unverifiedFootstepsExcluded": true,
+  "walkDistance": 20.10450729020789,
+  "shiftHeldDistance": 20.10450729020789,
+  "dogFromGameplay": true,
+  "horseFromPart4": true,
+  "allApproachesReachable": true,
+  "priorDiariesUntouched": true,
+  "draftAndMutePersist": true,
+  "visits": [
+    {
+      "animal": "cow",
+      "stridePhases": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "brushPoses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "animal": "sheep",
+      "stridePhases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "brushPoses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "animal": "dog",
+      "stridePhases": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "brushPoses": []
+    },
+    {
+      "animal": "horse",
+      "stridePhases": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "brushPoses": []
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Dog cutout retains video compression; walking uses complete supplied PNGs.",
+    "Movement SFX are not confirmed and are not played.",
+    "Full diary/hot-spring flow is outside this preview."
+  ],
+  "fourIsometricDirections": [
+    {
+      "key": "ArrowDown",
+      "heading": "SE",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "ArrowUp",
+      "heading": "NW",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "ArrowRight",
+      "heading": "NE",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "ArrowLeft",
+      "heading": "SW",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "routesUseOnlyFourHeadings": true,
+  "bothHensReachable": true,
+  "samePNGsAnchorsSizesAsApprovedComparison": true,
+  "nonWalkingMediaAndMetadataUnchanged": true,
+  "latestDeliveredPreviewUpgradeBackedUp": true,
+  "sharedPackageChecksumVerificationPassed": true,
+  "scope": "Walking only; idle, pickup, heart and whistle revisions remain queued."
+}

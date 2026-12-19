@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "changes": [
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "#penny-returns-view>img{display:block;width:100%;height:100%;pointer-events:none}",
+      "after": "#penny-returns-view>img{display:block;width:100%;height:100%;pointer-events:none;filter:saturate(.62) hue-rotate(-8deg) contrast(.9)}\n .penny-tea-put-away #end-of-day-tea{visibility:hidden!important}\n #penny-returns-sign{position:absolute;left:3.9%;top:34.2%;width:34.3%;height:6%;padding:0;border:0;background:transparent;outline:none;box-shadow:none;cursor:pointer}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "#penny-return-terminal h2{",
+      "after": "#penny-return-terminal:focus,#penny-return-terminal:focus-visible{outline:none;box-shadow:none}\n #penny-return-terminal h2{"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "const back=document.createElement('button');back.id='penny-return-to-booth';back.type='button';back.setAttribute('aria-label','Turn right to the lending window');view.append(back);stage.append(view);",
+      "after": "const back=document.createElement('button');back.id='penny-return-to-booth';back.type='button';back.setAttribute('aria-label','Turn right to the lending window');view.append(back);stage.append(view);\n const sign=document.createElement('button');sign.id='penny-returns-sign';sign.type='button';sign.setAttribute('aria-label','Return to the loans window and close up shop');view.append(sign);"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "else{hideReturnSlip(false);trigger.focus({preventScroll:true});}",
+      "after": "else{hideReturnSlip(false);const target=R.snapshot().teaDismissedDay===window.PennyLibrary?.getState()?.day?document.getElementById('new-day'):trigger;target?.focus({preventScroll:true});}"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "trigger.addEventListener('click',()=>turn(true));back.addEventListener('click',()=>turn(false));",
+      "after": "trigger.addEventListener('click',()=>turn(true));back.addEventListener('click',()=>turn(false));\n sign.addEventListener('click',()=>{if(turning)return;const s=window.PennyLibrary?.getState();if(!s||!safe(()=>{R.dismissTea(s.day);return true;}))return;stage.classList.add('penny-tea-put-away');trigger.disabled=true;turn(false);});"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-station.js",
+      "before": "function sync(){if(stopped)return;processDay();trigger.disabled=!ready()",
+      "after": "function sync(){if(stopped)return;processDay();const s=window.PennyLibrary?.getState(),teaPutAway=Boolean(s?.completed&&R.snapshot().teaDismissedDay===s.day);stage.classList.toggle('penny-tea-put-away',teaPutAway);trigger.disabled=teaPutAway||!ready()"
+    },
+    {
+      "target": "assets/apps/penny-library/assets/returns-ledger.js",
+      "before": "view(value){if(data.view!==value)change(()=>{data.view=value;});}",
+      "after": "view(value){if(data.view!==value)change(()=>{data.view=value;});},\n  dismissTea(day){if(data.teaDismissedDay!==day)change(()=>{data.teaDismissedDay=day;});}"
+    }
+  ]
+}

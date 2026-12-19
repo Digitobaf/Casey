@@ -1,0 +1,66 @@
+{
+  "placementAndTrackSkip": {
+    "spriteShiftRight": 40,
+    "spriteScaleUnchanged": true,
+    "canvasWidthUnchanged": 300,
+    "consoleFlushAtLeftInAllModes": {
+      "desktop": {
+        "consoleLeft": 0,
+        "screenLeft": 0,
+        "objectOffsetNative": 40
+      },
+      "monitor": {
+        "consoleLeft": 273.65625,
+        "screenLeft": 273.65625,
+        "objectOffsetNative": 40
+      },
+      "laptop": {
+        "consoleLeft": 411.828125,
+        "screenLeft": 411.828125,
+        "objectOffsetNative": 40
+      }
+    },
+    "noSpriteClipping": true,
+    "attached100pxPanelsRetained": true,
+    "pagingAndSettingsWork": true,
+    "transparentSpacePassesClicks": true,
+    "flushPositionSurvivesReopen": true,
+    "savedDurationsRetained": true,
+    "nextTrackMouseAndKeyboard": true,
+    "nextTrackWorksInBuyAndBuild": true,
+    "nextTrackKeepsTimerRunning": true,
+    "skipRetainsSingleAudioAndShuffle": true,
+    "skipDisabledInLiveAndWithoutFolder": true,
+    "musicMinimizeRestoreRetained": true,
+    "newerUnrelatedHtmlPreserved": true,
+    "unknownHostCodeRefused": true,
+    "failedWritesRolledBack": true,
+    "repeatIsIdempotent": true,
+    "tamaAndPlayerCodeUnchanged": true,
+    "pageErrors": []
+  },
+  "integration": {
+    "transparentBodyAndCanvas": true,
+    "standard32pxDesktopIcon": true,
+    "objectStage300pxBounds340px": true,
+    "attachedEqualHeightDocks": true,
+    "catalogSidePagingAndHover": true,
+    "desktopAboveDockReceivesClicks": true,
+    "localMusicPausesAndResumesWithTaskbar": true,
+    "minimizedTimerContinues": true,
+    "consoleDraggingWorks": true,
+    "contextCloseAndDesktopReopen": true,
+    "preferencesPreservedOnClose": true,
+    "musicFolderReleasedOnClose": true,
+    "unrelatedStoragePreserved": true,
+    "narrowAndShortDesktopClamping": true,
+    "monitorAndLaptopDragging": true,
+    "cssMimeAndFlacRanges": true,
+    "assetTraversalBlocked": true,
+    "pageErrors": []
+  },
+  "reportedPolluxOggMetadataPreservedInInstallerFixture": true,
+  "historicalReferences343Preserved": true,
+  "repositoryMediaChecksumsVerified": 3031,
+  "actualPolluxAnimationAudioFilesAwaitingUpload": true
+}

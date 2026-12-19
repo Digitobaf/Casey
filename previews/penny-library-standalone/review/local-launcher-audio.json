@@ -1,0 +1,8 @@
+{
+  "optionalLocalLauncherServesGameAndOwnAssets": true,
+  "outsideAssetPathsRejected": true,
+  "firstTypingGestureEnablesSound": true,
+  "muteSilencesMaster": true,
+  "unmuteDoesNotRequireExtraToggle": true,
+  "noPageErrors": true
+}

@@ -1,0 +1,19 @@
+{
+  "compiledDataMatchesReviewedStudyExactly": true,
+  "nativeFontPngDecoderMatchesOriginalIndices": true,
+  "compiledAppSourceMatchesReviewedStudy": true,
+  "repeatBuildSafe": true,
+  "differentExistingHtmlRetained": true,
+  "missingZipStopsBeforeOutput": true,
+  "corruptMediaStopsBeforeOutput": true,
+  "sourceArchivesUnchanged": true,
+  "noBackupsOrCaseyWrites": true,
+  "publicPackageHasNoGameMedia": true,
+  "compiledHtmlBytes": 17637050,
+  "compiledHtmlSha256": "41bf19c38fec27b265193dea48d67091db3064a58465f72b3965ef195d154e0f",
+  "duplicateDownloadNamesAndAutoDiscovery": true,
+  "actualStandaloneCliFromNestedKit": true,
+  "compiledHtmlBrowserSmokeOffline": true,
+  "pageErrors": [],
+  "sharedChecksumAndPackageBuild": true
+}

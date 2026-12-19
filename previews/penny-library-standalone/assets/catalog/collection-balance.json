@@ -1,0 +1,4807 @@
+{
+  "catalogTitles": 1001,
+  "missingTitles": 334,
+  "totalTitles": 1335,
+  "selection": "Editorial familiarity filter: all 80 nonfiction selections and familiar literary authors retained in lending catalog; source list positions break ties when selecting less familiar missing works. Familiarity is subjective, not an objective popularity ranking.",
+  "source": "literary-canon-all-editions.csv and original title/author metadata",
+  "popularNonfictionAuthors": "Manually curated bibliographic names for the 80 previously missing nonfiction selections; dates omitted unless already sourced.",
+  "promoted": [
+    {
+      "title": "The Art of War",
+      "author": "Sun Tzu"
+    },
+    {
+      "title": "Meditations",
+      "author": "Marcus Aurelius"
+    },
+    {
+      "title": "The Republic",
+      "author": "Plato"
+    },
+    {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli"
+    },
+    {
+      "title": "On Liberty",
+      "author": "John Stuart Mill"
+    },
+    {
+      "title": "Common Sense",
+      "author": "Thomas Paine"
+    },
+    {
+      "title": "The Wealth of Nations",
+      "author": "Adam Smith"
+    },
+    {
+      "title": "The Federalist Papers",
+      "author": "Alexander Hamilton, James Madison and John Jay"
+    },
+    {
+      "title": "The Origin of Species",
+      "author": "Charles Darwin"
+    },
+    {
+      "title": "The Descent of Man",
+      "author": "Charles Darwin"
+    },
+    {
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin"
+    },
+    {
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking"
+    },
+    {
+      "title": "Cosmos",
+      "author": "Carl Sagan"
+    },
+    {
+      "title": "Pale Blue Dot",
+      "author": "Carl Sagan"
+    },
+    {
+      "title": "The Demon-Haunted World",
+      "author": "Carl Sagan"
+    },
+    {
+      "title": "The Selfish Gene",
+      "author": "Richard Dawkins"
+    },
+    {
+      "title": "Silent Spring",
+      "author": "Rachel Carson"
+    },
+    {
+      "title": "A Sand County Almanac",
+      "author": "Aldo Leopold"
+    },
+    {
+      "title": "The Immense Journey",
+      "author": "Loren Eiseley"
+    },
+    {
+      "title": "Pilgrim at Tinker Creek",
+      "author": "Annie Dillard"
+    },
+    {
+      "title": "Braiding Sweetgrass",
+      "author": "Robin Wall Kimmerer"
+    },
+    {
+      "title": "Gathering Moss",
+      "author": "Robin Wall Kimmerer"
+    },
+    {
+      "title": "The Hidden Life of Trees",
+      "author": "Peter Wohlleben"
+    },
+    {
+      "title": "The Soul of an Octopus",
+      "author": "Sy Montgomery"
+    },
+    {
+      "title": "An Immense World",
+      "author": "Ed Yong"
+    },
+    {
+      "title": "The Book of Delights",
+      "author": "Ross Gay"
+    },
+    {
+      "title": "The Comfort Book",
+      "author": "Matt Haig"
+    },
+    {
+      "title": "The Anthropocene Reviewed",
+      "author": "John Green"
+    },
+    {
+      "title": "The Art of Stillness",
+      "author": "Pico Iyer"
+    },
+    {
+      "title": "A Field Guide to Getting Lost",
+      "author": "Rebecca Solnit"
+    },
+    {
+      "title": "The Faraway Nearby",
+      "author": "Rebecca Solnit"
+    },
+    {
+      "title": "A Walk in the Woods",
+      "author": "Bill Bryson"
+    },
+    {
+      "title": "Notes from a Small Island",
+      "author": "Bill Bryson"
+    },
+    {
+      "title": "At Home",
+      "author": "Bill Bryson"
+    },
+    {
+      "title": "The Body",
+      "author": "Bill Bryson"
+    },
+    {
+      "title": "The Library Book",
+      "author": "Susan Orlean"
+    },
+    {
+      "title": "The Orchid Thief",
+      "author": "Susan Orlean"
+    },
+    {
+      "title": "The Feather Thief",
+      "author": "Kirk Wallace Johnson"
+    },
+    {
+      "title": "The Hare with Amber Eyes",
+      "author": "Edmund de Waal"
+    },
+    {
+      "title": "84, Charing Cross Road",
+      "author": "Helene Hanff"
+    },
+    {
+      "title": "The Year of Magical Thinking",
+      "author": "Joan Didion"
+    },
+    {
+      "title": "Just Kids",
+      "author": "Patti Smith"
+    },
+    {
+      "title": "Educated",
+      "author": "Tara Westover"
+    },
+    {
+      "title": "Becoming",
+      "author": "Michelle Obama"
+    },
+    {
+      "title": "Born a Crime",
+      "author": "Trevor Noah"
+    },
+    {
+      "title": "The Glass Castle",
+      "author": "Jeannette Walls"
+    },
+    {
+      "title": "When Breath Becomes Air",
+      "author": "Paul Kalanithi"
+    },
+    {
+      "title": "The Man Who Mistook His Wife for a Hat",
+      "author": "Oliver Sacks"
+    },
+    {
+      "title": "Musicophilia",
+      "author": "Oliver Sacks"
+    },
+    {
+      "title": "Awakenings",
+      "author": "Oliver Sacks"
+    },
+    {
+      "title": "The Gift of Therapy",
+      "author": "Irvin D. Yalom"
+    },
+    {
+      "title": "Man’s Search for Meaning",
+      "author": "Viktor E. Frankl"
+    },
+    {
+      "title": "The Art of Loving",
+      "author": "Erich Fromm"
+    },
+    {
+      "title": "The Road Less Traveled",
+      "author": "M. Scott Peck"
+    },
+    {
+      "title": "The Uses of Enchantment",
+      "author": "Bruno Bettelheim"
+    },
+    {
+      "title": "The Power of Myth",
+      "author": "Joseph Campbell and Bill Moyers"
+    },
+    {
+      "title": "The Hero with a Thousand Faces",
+      "author": "Joseph Campbell"
+    },
+    {
+      "title": "A Room of One’s Own",
+      "author": "Virginia Woolf"
+    },
+    {
+      "title": "The Second Sex",
+      "author": "Simone de Beauvoir"
+    },
+    {
+      "title": "Ways of Seeing",
+      "author": "John Berger"
+    },
+    {
+      "title": "On Photography",
+      "author": "Susan Sontag"
+    },
+    {
+      "title": "Camera Lucida",
+      "author": "Roland Barthes"
+    },
+    {
+      "title": "The Elements of Style",
+      "author": "William Strunk Jr. and E. B. White"
+    },
+    {
+      "title": "On Writing",
+      "author": "Stephen King"
+    },
+    {
+      "title": "Bird by Bird",
+      "author": "Anne Lamott"
+    },
+    {
+      "title": "Writing Down the Bones",
+      "author": "Natalie Goldberg"
+    },
+    {
+      "title": "The Artist’s Way",
+      "author": "Julia Cameron"
+    },
+    {
+      "title": "Big Magic",
+      "author": "Elizabeth Gilbert"
+    },
+    {
+      "title": "A Swim in a Pond in the Rain",
+      "author": "George Saunders"
+    },
+    {
+      "title": "The Writing Life",
+      "author": "Annie Dillard"
+    },
+    {
+      "title": "The Art of Memoir",
+      "author": "Mary Karr"
+    },
+    {
+      "title": "The Creative Habit",
+      "author": "Twyla Tharp"
+    },
+    {
+      "title": "Letters to a Young Poet",
+      "author": "Rainer Maria Rilke"
+    },
+    {
+      "title": "The Poetry Handbook",
+      "author": "John Lennard"
+    },
+    {
+      "title": "The Lives of a Cell",
+      "author": "Lewis Thomas"
+    },
+    {
+      "title": "The Gene",
+      "author": "Siddhartha Mukherjee"
+    },
+    {
+      "title": "The Emperor of All Maladies",
+      "author": "Siddhartha Mukherjee"
+    },
+    {
+      "title": "The Immortal Life of Henrietta Lacks",
+      "author": "Rebecca Skloot"
+    },
+    {
+      "title": "Entangled Life",
+      "author": "Merlin Sheldrake"
+    },
+    {
+      "title": "The Order of Time",
+      "author": "Carlo Rovelli"
+    },
+    {
+      "title": "Aesop’s Fables",
+      "author": "Aesopus"
+    },
+    {
+      "title": "Metamorphoses",
+      "author": "Ovid"
+    },
+    {
+      "title": "The Pilgrim’s Progress",
+      "author": "Bunyan, John"
+    },
+    {
+      "title": "A Tale of a Tub",
+      "author": "Swift, Jonathan"
+    },
+    {
+      "title": "Roxana",
+      "author": "Defoe, Daniel"
+    },
+    {
+      "title": "Roderick Random",
+      "author": "Smollett, Tobias George"
+    },
+    {
+      "title": "Amelia",
+      "author": "Fielding, Henry"
+    },
+    {
+      "title": "Cecilia",
+      "author": "Burney, Fanny"
+    },
+    {
+      "title": "Justine",
+      "author": "Durrell, Lawrence"
+    },
+    {
+      "title": "The Absentee",
+      "author": "Edgeworth, Maria"
+    },
+    {
+      "title": "Ormond",
+      "author": "Edgeworth, Maria"
+    },
+    {
+      "title": "Persuasion",
+      "author": "Austen, Jane"
+    },
+    {
+      "title": "Northanger Abbey",
+      "author": "Austen, Jane"
+    },
+    {
+      "title": "The Monastery",
+      "author": "Scott, Sir Walter"
+    },
+    {
+      "title": "The Life and Adventures of Nicholas Nickleby",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "A Christmas Carol",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "Martin Chuzzlewit",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "The Purloined Letter",
+      "author": "Poe, Edgar Allan"
+    },
+    {
+      "title": "Queen Margot",
+      "author": "Dumas, Alexandre"
+    },
+    {
+      "title": "Agnes Grey",
+      "author": "Brontë, Anne"
+    },
+    {
+      "title": "Mary Barton",
+      "author": "Gaskell, Elizabeth"
+    },
+    {
+      "title": "Shirley",
+      "author": "Brontë, Charlotte"
+    },
+    {
+      "title": "The Blithedale Romance",
+      "author": "Hawthorne, Nathaniel"
+    },
+    {
+      "title": "Villette",
+      "author": "Brontë, Charlotte"
+    },
+    {
+      "title": "Hard Times",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "Castle Richmond",
+      "author": "Trollope, Anthony"
+    },
+    {
+      "title": "On the Eve",
+      "author": "Turgenev, Ivan"
+    },
+    {
+      "title": "The Marble Faun",
+      "author": "Hawthorne, Nathaniel"
+    },
+    {
+      "title": "Our Mutual Friend",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "He Knew He Was Right",
+      "author": "Trollope, Anthony"
+    },
+    {
+      "title": "The Temptation of Saint Anthony",
+      "author": "Flaubert, Gustave"
+    },
+    {
+      "title": "The Hand of Ethelberta",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "Daniel Deronda",
+      "author": "Eliot, George"
+    },
+    {
+      "title": "Virgin Soil",
+      "author": "Turgenev, Ivan"
+    },
+    {
+      "title": "Return of the Native",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "The Brothers Karamazov",
+      "author": "Dostoevsky, Fyodor"
+    },
+    {
+      "title": "Kidnapped",
+      "author": "Stevenson, Robert Louis"
+    },
+    {
+      "title": "The Mayor of Casterbridge",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "The Woodlanders",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "Fortunata y Jacinta",
+      "author": "Pérez Galdós, Benito"
+    },
+    {
+      "title": "The Master of Ballantrae",
+      "author": "Stevenson, Robert Louis"
+    },
+    {
+      "title": "Born in Exile",
+      "author": "Gissing, George"
+    },
+    {
+      "title": "The Yellow Wallpaper",
+      "author": "Gilman, Charlotte Perkins"
+    },
+    {
+      "title": "The Invisible Man",
+      "author": "Wells, H.G."
+    },
+    {
+      "title": "The Turn of the Screw",
+      "author": "James, Henry"
+    },
+    {
+      "title": "The Golden Bowl",
+      "author": "James, Henry"
+    },
+    {
+      "title": "Where Angels Fear to Tread",
+      "author": "Forster, E.M."
+    },
+    {
+      "title": "The Iron Heel",
+      "author": "London, Jack"
+    },
+    {
+      "title": "Tono-Bungay",
+      "author": "Wells, H.G."
+    },
+    {
+      "title": "Martin Eden",
+      "author": "London, Jack"
+    },
+    {
+      "title": "Three Lives",
+      "author": "Stein, Gertrude"
+    },
+    {
+      "title": "Rosshalde",
+      "author": "Hesse, Hermann"
+    },
+    {
+      "title": "The Voyage Out",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "Bunner Sisters",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "Summer",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "Night and Day",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "The Fox",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "Aaron’s Rod",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "The Last Days of Humanity",
+      "author": "Kraus, Karl"
+    },
+    {
+      "title": "The Glimpses of the Moon",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "Jacob’s Room",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "The Garden Party",
+      "author": "Mansfield, Katherine"
+    },
+    {
+      "title": "Antic Hay",
+      "author": "Huxley, Aldous"
+    },
+    {
+      "title": "Cane",
+      "author": "Toomer, Jean"
+    },
+    {
+      "title": "Billy Budd, Foretopman",
+      "author": "Melville, Herman"
+    },
+    {
+      "title": "The Plumed Serpent",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "Quartet",
+      "author": "Rhys, Jean"
+    },
+    {
+      "title": "The Sound and the Fury",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "The Red Harvest",
+      "author": "Hammett, Dashiell"
+    },
+    {
+      "title": "Vile Bodies",
+      "author": "Waugh, Evelyn"
+    },
+    {
+      "title": "Cakes and Ale",
+      "author": "Maugham, W. Somerset"
+    },
+    {
+      "title": "The Glass Key",
+      "author": "Hammett, Dashiell"
+    },
+    {
+      "title": "Sunset Song",
+      "author": "Gibbon, Lewis Grassic"
+    },
+    {
+      "title": "A Handful of Dust",
+      "author": "Waugh, Evelyn"
+    },
+    {
+      "title": "Threepenny Novel",
+      "author": "Brecht, Bertolt"
+    },
+    {
+      "title": "Burmese Days",
+      "author": "Orwell, George"
+    },
+    {
+      "title": "England Made Me",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "To Have and Have Not",
+      "author": "Hemingway, Ernest"
+    },
+    {
+      "title": "The Years",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "Coming Up for Air",
+      "author": "Orwell, George"
+    },
+    {
+      "title": "Tropic of Capricorn",
+      "author": "Miller, Henry"
+    },
+    {
+      "title": "Farewell My Lovely",
+      "author": "Chandler, Raymond"
+    },
+    {
+      "title": "The Hamlet",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "Between the Acts",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "Hangover Square",
+      "author": "Hamilton, Patrick"
+    },
+    {
+      "title": "The Poor Mouth",
+      "author": "O'Brien, Flann"
+    },
+    {
+      "title": "Go Down, Moses",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "Ficciones",
+      "author": "Borges, Jorge Luis"
+    },
+    {
+      "title": "The Pursuit of Love",
+      "author": "Mitford, Nancy"
+    },
+    {
+      "title": "Cannery Row",
+      "author": "Steinbeck, John"
+    },
+    {
+      "title": "The Victim",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "The Heart of the Matter",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "The Third Man",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "The Killer Inside Me",
+      "author": "Thompson, Jim"
+    },
+    {
+      "title": "The Adventures of Augie March",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "Watt",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "The Unnamable",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "Seize the Day",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "The Wonderful “O”",
+      "author": "Thurber, James"
+    },
+    {
+      "title": "The End of the Road",
+      "author": "Barth, John"
+    },
+    {
+      "title": "Mrs. ‘Arris Goes to Paris",
+      "author": "Gallico, Paul"
+    },
+    {
+      "title": "Memento Mori",
+      "author": "Spark, Muriel"
+    },
+    {
+      "title": "Henderson the Rain King",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "Our Ancestors",
+      "author": "Calvino, Italo"
+    },
+    {
+      "title": "How It Is",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "The Violent Bear it Away",
+      "author": "O'Connor, Flannery"
+    },
+    {
+      "title": "The Drowned World",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "The Collector",
+      "author": "Fowles, John"
+    },
+    {
+      "title": "Albert Angelo",
+      "author": "Johnson, B.S."
+    },
+    {
+      "title": "Come Back, Dr. Caligari",
+      "author": "Barthelme, Donald"
+    },
+    {
+      "title": "God Bless You, Mr. Rosewater",
+      "author": "Vonnegut, Kurt"
+    },
+    {
+      "title": "August is a Wicked Month",
+      "author": "O'Brien, Edna"
+    },
+    {
+      "title": "A Man Asleep",
+      "author": "Perec, Georges"
+    },
+    {
+      "title": "The Joke",
+      "author": "Kundera, Milan"
+    },
+    {
+      "title": "Chocky",
+      "author": "Wyndham, John"
+    },
+    {
+      "title": "Dark as the Grave Wherein My Friend is Laid",
+      "author": "Lowry, Malcolm"
+    },
+    {
+      "title": "The Atrocity Exhibition",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Mercier and Camier",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "The Ogre",
+      "author": "Tournier, Michael"
+    },
+    {
+      "title": "The Driver’s Seat",
+      "author": "Spark, Muriel"
+    },
+    {
+      "title": "The Breast",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Sula",
+      "author": "Morrison, Toni"
+    },
+    {
+      "title": "The Black Prince",
+      "author": "Murdoch, Iris"
+    },
+    {
+      "title": "Breakfast of Champions",
+      "author": "Vonnegut, Kurt"
+    },
+    {
+      "title": "Tinker Tailor Soldier Spy",
+      "author": "Le Carré, John"
+    },
+    {
+      "title": "High Rise",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Grimus",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "The Public Burning",
+      "author": "Coover, Robert"
+    },
+    {
+      "title": "Ratner’s Star",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "The Passion of New Eve",
+      "author": "Carter, Angela"
+    },
+    {
+      "title": "The World According to Garp",
+      "author": "Irving, John"
+    },
+    {
+      "title": "Yes",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "Shikasta",
+      "author": "Lessing, Doris"
+    },
+    {
+      "title": "City Primeval",
+      "author": "Leonard, Elmore"
+    },
+    {
+      "title": "Rites of Passage",
+      "author": "Golding, William"
+    },
+    {
+      "title": "The Names",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "Concrete",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "The Comfort of Strangers",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "The Newton Letter",
+      "author": "Banville, John"
+    },
+    {
+      "title": "The Diary of Jane Somers",
+      "author": "Lessing, Doris"
+    },
+    {
+      "title": "Fools of Fortune",
+      "author": "Trevor, William"
+    },
+    {
+      "title": "Worstward Ho",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "Old Masters",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "Less Than Zero",
+      "author": "Ellis, Bret Easton"
+    },
+    {
+      "title": "A Maggot",
+      "author": "Fowles, John"
+    },
+    {
+      "title": "Oranges Are Not the Only Fruit",
+      "author": "Winterson, Jeanette"
+    },
+    {
+      "title": "Foe",
+      "author": "Coetzee, J.M."
+    },
+    {
+      "title": "Marya",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "The Passion",
+      "author": "Winterson, Jeanette"
+    },
+    {
+      "title": "The Long Dark Teatime of the Soul",
+      "author": "Adams, Douglas"
+    },
+    {
+      "title": "The Child in Time",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "The Player of Games",
+      "author": "Banks, Iain M."
+    },
+    {
+      "title": "Libra",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "The Beautiful Room is Empty",
+      "author": "White, Edmund"
+    },
+    {
+      "title": "Cat’s Eye",
+      "author": "Atwood, Margaret"
+    },
+    {
+      "title": "The Book of Evidence",
+      "author": "Banville, John"
+    },
+    {
+      "title": "The Temple of My Familiar",
+      "author": "Walker, Alice"
+    },
+    {
+      "title": "A Home at the End of the World",
+      "author": "Cunningham, Michael"
+    },
+    {
+      "title": "Possession",
+      "author": "Byatt, A.S."
+    },
+    {
+      "title": "The Music of Chance",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "Wise Children",
+      "author": "Carter, Angela"
+    },
+    {
+      "title": "Señor Vivo and the Coca Lord",
+      "author": "De Bernières, Louis"
+    },
+    {
+      "title": "Vineland",
+      "author": "Pynchon, Thomas"
+    },
+    {
+      "title": "Black Dogs",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "Black Water",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "Jazz",
+      "author": "Morrison, Toni"
+    },
+    {
+      "title": "A Heart So White",
+      "author": "Marias, Javier"
+    },
+    {
+      "title": "The Emigrants",
+      "author": "Sebald, W.G."
+    },
+    {
+      "title": "The Robber Bride",
+      "author": "Atwood, Margaret"
+    },
+    {
+      "title": "Complicity",
+      "author": "Banks, Iain"
+    },
+    {
+      "title": "Operation Shylock",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Trainspotting",
+      "author": "Welsh, Irvine"
+    },
+    {
+      "title": "The Master of Petersburg",
+      "author": "Coetzee, J.M."
+    },
+    {
+      "title": "The Folding Star",
+      "author": "Hollinghurst, Alan"
+    },
+    {
+      "title": "Mr. Vertigo",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "The Rings of Saturn",
+      "author": "Sebald, W.G."
+    },
+    {
+      "title": "Sabbath’s Theater",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "The Moor’s Last Sigh",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "The Ghost Road",
+      "author": "Barker, Pat"
+    },
+    {
+      "title": "Cocaine Nights",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "The Untouchable",
+      "author": "Banville, John"
+    },
+    {
+      "title": "American Pastoral",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Mason & Dixon",
+      "author": "Pynchon, Thomas"
+    },
+    {
+      "title": "Jack Maggs",
+      "author": "Carey, Peter"
+    },
+    {
+      "title": "Enduring Love",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "Glamorama",
+      "author": "Ellis, Bret Easton"
+    },
+    {
+      "title": "Tipping the Velvet",
+      "author": "Waters, Sarah"
+    },
+    {
+      "title": "Amsterdam",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "Intimacy",
+      "author": "Kureishi, Hanif"
+    },
+    {
+      "title": "Sputnik Sweetheart",
+      "author": "Murakami, Haruki"
+    },
+    {
+      "title": "The Ground Beneath Her Feet",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "Cryptonomicon",
+      "author": "Stephenson, Neal"
+    },
+    {
+      "title": "Timbuktu",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "Pastoralia",
+      "author": "Saunders, George"
+    },
+    {
+      "title": "Blonde",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "House of Leaves",
+      "author": "Danielewski, Mark Z."
+    },
+    {
+      "title": "Super-Cannes",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Nineteen Seventy Seven",
+      "author": "Peace, David"
+    },
+    {
+      "title": "Ignorance",
+      "author": "Kundera, Milan"
+    },
+    {
+      "title": "After the Quake",
+      "author": "Murakami, Haruki"
+    },
+    {
+      "title": "The Blind Assassin",
+      "author": "Atwood, Margaret"
+    }
+  ],
+  "demoted": [
+    {
+      "title": "Tirant lo Blanc",
+      "author": "Martorell, Joanot",
+      "year": "1490"
+    },
+    {
+      "title": "Amadis of Gaul",
+      "author": "Montalvo, Garci Rodríguez de",
+      "year": "1508"
+    },
+    {
+      "title": "The Unfortunate Traveller",
+      "author": "Nashe, Thomas",
+      "year": "1594"
+    },
+    {
+      "title": "Thomas of Reading",
+      "author": "Deloney, Thomas"
+    },
+    {
+      "title": "The Adventurous Simplicissimus",
+      "author": "Grimmelshausen, Hans von",
+      "year": "1669"
+    },
+    {
+      "title": "Love in Excess",
+      "author": "Haywood, Eliza",
+      "year": "1719"
+    },
+    {
+      "title": "Memoirs of Martinus Scriblerus",
+      "author": "Arbuthnot, John et al",
+      "year": "1714"
+    },
+    {
+      "title": "Fanny Hill",
+      "author": "Cleland, John",
+      "year": "1748"
+    },
+    {
+      "title": "The Female Quixote",
+      "author": "Lennox, Charlotte",
+      "year": "1752"
+    },
+    {
+      "title": "The Man of Feeling",
+      "author": "Mackenzie, Henry",
+      "year": "1771"
+    },
+    {
+      "title": "Anton Reiser",
+      "author": "Moritz, Karl Philipp",
+      "year": "1800"
+    },
+    {
+      "title": "Vathek",
+      "author": "Beckford, William Thomas",
+      "year": "1786"
+    },
+    {
+      "title": "The Adventures of Caleb Williams",
+      "author": "Godwin, William",
+      "year": "1794"
+    },
+    {
+      "title": "The Interesting Narrative",
+      "author": "Equiano, Olaudah",
+      "year": "1789"
+    },
+    {
+      "title": "The Monk",
+      "author": "Lewis, M.G.",
+      "year": "1796"
+    },
+    {
+      "title": "Henry of Ofterdingen",
+      "author": "Novalis",
+      "year": "1802"
+    },
+    {
+      "title": "Melmoth the Wanderer",
+      "author": "Maturin, Charles Robert",
+      "year": "67"
+    },
+    {
+      "title": "The Private Memoirs and Confessions of a Justified Sinner",
+      "author": "Hogg, James",
+      "year": "1824"
+    },
+    {
+      "title": "The Life of a Good-for-Nothing",
+      "author": "Eichendorff, Joseph von",
+      "year": "1826"
+    },
+    {
+      "title": "The Betrothed",
+      "author": "Manzoni, Alessandro",
+      "year": "1827"
+    },
+    {
+      "title": "The Lion of Flanders",
+      "author": "Conscience, Hendrik",
+      "year": "1838"
+    },
+    {
+      "title": "Camera Obscura",
+      "author": "Hildebrand",
+      "year": "1839"
+    },
+    {
+      "title": "Facundo",
+      "author": "Sarmiento, Domingo Faustino",
+      "year": "1845"
+    },
+    {
+      "title": "Green Henry",
+      "author": "Keller, Gottfried",
+      "year": "1854"
+    },
+    {
+      "title": "The Water-Babies",
+      "author": "Kingsley, Charles",
+      "year": "1863"
+    },
+    {
+      "title": "Erewhon",
+      "author": "Butler, Samuel",
+      "year": "1872"
+    },
+    {
+      "title": "Pepita Jimenez",
+      "author": "Valera, Juan",
+      "year": "1874"
+    },
+    {
+      "title": "Martin Fierro",
+      "author": "Hernandez, Jose",
+      "year": "1872"
+    },
+    {
+      "title": "The House by the Medlar Tree",
+      "author": "Verga, Giovanni",
+      "year": "1881"
+    },
+    {
+      "title": "The Regent's Wife",
+      "author": "Alas, Leopoldo",
+      "year": "1884"
+    },
+    {
+      "title": "Marius the Epicurean",
+      "author": "Pater, Walter",
+      "year": "1885"
+    },
+    {
+      "title": "The Quest",
+      "author": "Eeden, Frederik van"
+    },
+    {
+      "title": "The Manors of Ulloa",
+      "author": "Pardo Bazan, Emilia",
+      "year": "1886"
+    },
+    {
+      "title": "The Child of Pleasure",
+      "author": "D'Annunzio, Gabriele",
+      "year": "1889"
+    },
+    {
+      "title": "Eline Vere",
+      "author": "Couperus, Louis",
+      "year": "1889"
+    },
+    {
+      "title": "Thais",
+      "author": "France, Anatole",
+      "year": "1890"
+    },
+    {
+      "title": "Gösta Berling’s Saga",
+      "author": "Lagerlöf, Selma",
+      "year": "1891"
+    },
+    {
+      "title": "News from Nowhere",
+      "author": "Morris, William",
+      "year": "1890"
+    },
+    {
+      "title": "Diary of a Nobody",
+      "author": "Grossmith, George",
+      "year": "1892"
+    },
+    {
+      "title": "Effi Briest",
+      "author": "Fontane, Theodor",
+      "year": "1894"
+    },
+    {
+      "title": "Compassion",
+      "author": "Pérez Galdós, Benito",
+      "year": "1897"
+    },
+    {
+      "title": "Pharoah",
+      "author": "Prus, Boleslaw",
+      "year": "1895"
+    },
+    {
+      "title": "Fruits of the Earth",
+      "author": "Gide, André",
+      "year": "1897"
+    },
+    {
+      "title": "As a Man Grows Older",
+      "author": "Svevo, Italo",
+      "year": "1898"
+    },
+    {
+      "title": "The Awakening",
+      "author": "Chopin, Kate",
+      "year": "1899"
+    },
+    {
+      "title": "The Stechlin",
+      "author": "Fontane, Theodor",
+      "year": "1898"
+    },
+    {
+      "title": "Eclipse of the Crescent Moon",
+      "author": "Gardonyi, Geza",
+      "year": "1901"
+    },
+    {
+      "title": "Some Experiences of an Irish R.M.",
+      "author": "Somerville and Ross",
+      "year": "1901"
+    },
+    {
+      "title": "Sandokan: The Tigers of Mompracem",
+      "author": "Salgari, Emilio",
+      "year": "1900"
+    },
+    {
+      "title": "Sister Carrie",
+      "author": "Dreiser, Theodore",
+      "year": "1900"
+    },
+    {
+      "title": "None but the Brave",
+      "author": "Schnitzler, Arthur",
+      "year": "1906"
+    },
+    {
+      "title": "Heart of Darkness",
+      "author": "Conrad, Joseph",
+      "year": "1899"
+    },
+    {
+      "title": "The Immoralist",
+      "author": "Gide, André",
+      "year": "1902"
+    },
+    {
+      "title": "The Riddle of the Sands",
+      "author": "Childers, Erskine",
+      "year": "1903"
+    },
+    {
+      "title": "The Way of All Flesh",
+      "author": "Butler, Samuel",
+      "year": "1903"
+    },
+    {
+      "title": "Hadrian the Seventh",
+      "author": "Rolfe, Frederick",
+      "year": "1904"
+    },
+    {
+      "title": "Professor Unrat",
+      "author": "Mann, Heinrich",
+      "year": "1905"
+    },
+    {
+      "title": "Solitude",
+      "author": "Catala, Victor",
+      "year": "1905"
+    },
+    {
+      "title": "The Jungle",
+      "author": "Sinclair, Upton",
+      "year": "1905"
+    },
+    {
+      "title": "The Secret Agent",
+      "author": "Conrad, Joseph",
+      "year": "1907"
+    },
+    {
+      "title": "The House on the Borderland",
+      "author": "Hodgson, William Hope",
+      "year": "1908"
+    },
+    {
+      "title": "The Old Wives’ Tale",
+      "author": "Bennett, Arnold",
+      "year": "1908"
+    },
+    {
+      "title": "The Inferno",
+      "author": "Barbusse, Henri",
+      "year": "1908"
+    },
+    {
+      "title": "Strait is the Gate",
+      "author": "Gide, André",
+      "year": "1909"
+    },
+    {
+      "title": "Fantômas",
+      "author": "Allain, Marcel",
+      "year": "1911"
+    },
+    {
+      "title": "The Charwoman’s Daughter",
+      "author": "Stephens, James"
+    },
+    {
+      "title": "The Thirty-Nine Steps",
+      "author": "Buchan, John",
+      "year": "1915"
+    },
+    {
+      "title": "Under Fire",
+      "author": "Barbusse, Henri",
+      "year": "1916"
+    },
+    {
+      "title": "The Underdogs",
+      "author": "Azuela, Mariano",
+      "year": "1916"
+    },
+    {
+      "title": "Pallieter",
+      "author": "Timmermans, Felix",
+      "year": "1916"
+    },
+    {
+      "title": "The Return of the Soldier",
+      "author": "West, Rebecca",
+      "year": "1918"
+    },
+    {
+      "title": "Tarr",
+      "author": "Lewis, Wyndham",
+      "year": "1918"
+    },
+    {
+      "title": "Main Street",
+      "author": "Lewis, Sinclair",
+      "year": "1920"
+    },
+    {
+      "title": "Life of Christ",
+      "author": "Papini, Giovanni",
+      "year": "1921"
+    },
+    {
+      "title": "Babbitt",
+      "author": "Lewis, Sinclair",
+      "year": "1922"
+    },
+    {
+      "title": "Claudine's House",
+      "author": "Colette",
+      "year": "1922"
+    },
+    {
+      "title": "Life and Death of Harriett Frean",
+      "author": "Sinclair, May",
+      "year": "1922"
+    },
+    {
+      "title": "The Enormous Room",
+      "author": "Cummings, E.E.",
+      "year": "1922"
+    },
+    {
+      "title": "The Devil in the Flesh",
+      "author": "Radiguet, Raymond",
+      "year": "1923"
+    },
+    {
+      "title": "The Green Hat",
+      "author": "Arlen, Michael"
+    },
+    {
+      "title": "Chaka the Zulu",
+      "author": "Mofolo, Thomas",
+      "year": "1925"
+    },
+    {
+      "title": "Under Satan's Sun",
+      "author": "Bernanos, Georges",
+      "year": "1926"
+    },
+    {
+      "title": "Blindness",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Tarka the Otter",
+      "author": "Williamson, Henry",
+      "year": "1927"
+    },
+    {
+      "title": "Nadja",
+      "author": "Breton, André",
+      "year": "1928"
+    },
+    {
+      "title": "Quicksand",
+      "author": "Larsen, Nella",
+      "year": "1928"
+    },
+    {
+      "title": "Some Prefer Nettles",
+      "author": "Tanizaki, Junichiro",
+      "year": "1929"
+    },
+    {
+      "title": "The Well of Loneliness",
+      "author": "Hall, Radclyffe",
+      "year": "1928"
+    },
+    {
+      "title": "Story of the Eye",
+      "author": "Bataille, Georges",
+      "year": "1928"
+    },
+    {
+      "title": "Living",
+      "author": "Green, Henry",
+      "year": "1929"
+    },
+    {
+      "title": "I Thought of Daisy",
+      "author": "Wilson, Edmund"
+    },
+    {
+      "title": "The Apes of God",
+      "author": "Lewis, Wyndham",
+      "year": "1930"
+    },
+    {
+      "title": "Insatiability",
+      "author": "Witkiewicz, Stanislaw Ignacy",
+      "year": "1930"
+    },
+    {
+      "title": "To the North",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "The Return of Philip Latinowicz",
+      "author": "Krleža, Miroslav",
+      "year": "1932"
+    },
+    {
+      "title": "The Forbidden Realm",
+      "author": "Slauerhoff, Jan Jacob"
+    },
+    {
+      "title": "The Man Without Qualities",
+      "author": "Musil, Robert",
+      "year": "1932"
+    },
+    {
+      "title": "Cheese",
+      "author": "Elsschot, Willem"
+    },
+    {
+      "title": "A Day Off",
+      "author": "Jameson, Storm"
+    },
+    {
+      "title": "Miss Lonelyhearts",
+      "author": "West, Nathanael",
+      "year": "1933"
+    },
+    {
+      "title": "The Last of Mr. Norris",
+      "author": "Isherwood, Christopher",
+      "year": "1935"
+    },
+    {
+      "title": "Untouchable",
+      "author": "Anand, Mulk Raj",
+      "year": "1935"
+    },
+    {
+      "title": "Nightwood",
+      "author": "Barnes, Djuna",
+      "year": "1936"
+    },
+    {
+      "title": "The Thinking Reed",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "Summer Will Show",
+      "author": "Warner, Sylvia Townsend",
+      "year": "1936"
+    },
+    {
+      "title": "Rickshaw Boy",
+      "author": "Lao, She",
+      "year": "1937"
+    },
+    {
+      "title": "Cause for Alarm",
+      "author": "Ambler, Eric",
+      "year": "1938"
+    },
+    {
+      "title": "The Man Who Loved Children",
+      "author": "Stead, Christina",
+      "year": "1940"
+    },
+    {
+      "title": "Broad and Alien is the World",
+      "author": "Alegria, Ciro",
+      "year": "1941"
+    },
+    {
+      "title": "Conversations in Sicily",
+      "author": "Vittorini, Elio",
+      "year": "1941"
+    },
+    {
+      "title": "Transit",
+      "author": "Seghers, Anna",
+      "year": "1944"
+    },
+    {
+      "title": "Loving",
+      "author": "Green, Henry",
+      "year": "1945"
+    },
+    {
+      "title": "Arcanum 17",
+      "author": "Breton, André",
+      "year": "1944"
+    },
+    {
+      "title": "The Tin Flute",
+      "author": "Roy, Gabrielle",
+      "year": "1945"
+    },
+    {
+      "title": "Back",
+      "author": "Green, Henry",
+      "year": "1946"
+    },
+    {
+      "title": "House in the Uplands",
+      "author": "Caldwell, Erskine"
+    },
+    {
+      "title": "Ashes and Diamonds",
+      "author": "Andrzejewski, Jerzy",
+      "year": "1948"
+    },
+    {
+      "title": "All About H. Hatterr",
+      "author": "Desani, G.V.",
+      "year": "1948"
+    },
+    {
+      "title": "In The Heart of the Seas",
+      "author": "Agnon, Shmuel Yosef",
+      "year": "2000"
+    },
+    {
+      "title": "Death Sentence",
+      "author": "Blanchot, Maurice",
+      "year": "1948"
+    },
+    {
+      "title": "Kingdom of This World",
+      "author": "Carpentier, Alejo",
+      "year": "1949"
+    },
+    {
+      "title": "The Heat of the Day",
+      "author": "Bowen, Elizabeth",
+      "year": "1948"
+    },
+    {
+      "title": "The Garden Where the Brass Band Played",
+      "author": "Vestdijk, Simon"
+    },
+    {
+      "title": "The Abbot C",
+      "author": "Bataille, Georges",
+      "year": "1950"
+    },
+    {
+      "title": "The Guiltless",
+      "author": "Broch, Hermann",
+      "year": "1950"
+    },
+    {
+      "title": "The Judge and His Hangman",
+      "author": "Dürrenmatt, Friedrich",
+      "year": "1952"
+    },
+    {
+      "title": "The Hothouse",
+      "author": "Koeppen, Wolfgang",
+      "year": "1953"
+    },
+    {
+      "title": "The Dark Child",
+      "author": "Laye, Camara",
+      "year": "1953"
+    },
+    {
+      "title": "A Day in Spring",
+      "author": "Kosmac, Ciril"
+    },
+    {
+      "title": "The Story of O",
+      "author": "Réage, Pauline",
+      "year": "1954"
+    },
+    {
+      "title": "Death in Rome",
+      "author": "Koeppen, Wolfgang",
+      "year": "1954"
+    },
+    {
+      "title": "The Ragazzi",
+      "author": "Pasolini, Pier Paulo",
+      "year": "1955"
+    },
+    {
+      "title": "The Trusting and the Maimed",
+      "author": "Plunkett, James"
+    },
+    {
+      "title": "The Lonely Londoners",
+      "author": "Selvon, Sam",
+      "year": "1956"
+    },
+    {
+      "title": "The Glass Bees",
+      "author": "Junger, Ernst",
+      "year": "1957"
+    },
+    {
+      "title": "The Manila Rope",
+      "author": "Meri, Veijo"
+    },
+    {
+      "title": "The Deadbeats",
+      "author": "Ruyslinck, Ward"
+    },
+    {
+      "title": "Homo Faber",
+      "author": "Frisch, Max",
+      "year": "1957"
+    },
+    {
+      "title": "Blue of Noon",
+      "author": "Bataille, Georges",
+      "year": "1957"
+    },
+    {
+      "title": "Jealousy",
+      "author": "Robbe-Grillet, Alain"
+    },
+    {
+      "title": "The Bitter Glass",
+      "author": "Dillon, Eilís"
+    },
+    {
+      "title": "Deep Rivers",
+      "author": "Arguedas, José María",
+      "year": "1958"
+    },
+    {
+      "title": "Down Second Avenue",
+      "author": "Mphahlele, Es'kia",
+      "year": "1959"
+    },
+    {
+      "title": "Naked Lunch",
+      "author": "Burroughs, William",
+      "year": "1959"
+    },
+    {
+      "title": "Billy Liar",
+      "author": "Waterhouse, Keith",
+      "year": "1959"
+    },
+    {
+      "title": "Absolute Beginners",
+      "author": "MacInnes, Colin",
+      "year": "1959"
+    },
+    {
+      "title": "Halftime",
+      "author": "Walser, Martin",
+      "year": "1960"
+    },
+    {
+      "title": "Bebo's Girl",
+      "author": "Cassola, Carlo",
+      "year": "1960"
+    },
+    {
+      "title": "The Shipyard",
+      "author": "Onetti, Juan Carlos",
+      "year": "1961"
+    },
+    {
+      "title": "Cat and Mouse",
+      "author": "Grass, Günter",
+      "year": "1961"
+    },
+    {
+      "title": "A Severed Head",
+      "author": "Murdoch, Iris",
+      "year": "1961"
+    },
+    {
+      "title": "Time of Silence",
+      "author": "Martín-Santos, Luis",
+      "year": "1961"
+    },
+    {
+      "title": "Dog Years",
+      "author": "Grass, Günter",
+      "year": "1963"
+    },
+    {
+      "title": "Inside Mr. Enderby",
+      "author": "Burgess, Anthony",
+      "year": "1963"
+    },
+    {
+      "title": "The Graduate",
+      "author": "Webb, Charles",
+      "year": "1963"
+    },
+    {
+      "title": "The Ravishing of Lol V. Stein",
+      "author": "Duras, Marguerite",
+      "year": "1964"
+    },
+    {
+      "title": "Back to Oegstgeest",
+      "author": "Wolkers, Jan",
+      "year": "1965"
+    },
+    {
+      "title": "The River Between",
+      "author": "Ngugi wa Thiong'o",
+      "year": "1965"
+    },
+    {
+      "title": "Giles Goat-Boy",
+      "author": "Barth, John",
+      "year": "1966"
+    },
+    {
+      "title": "Marks of Identity",
+      "author": "Goytisolo, Juan",
+      "year": "1966"
+    },
+    {
+      "title": "The Vice-Consul",
+      "author": "Duras, Marguerite",
+      "year": "1966"
+    },
+    {
+      "title": "No Laughing Matter",
+      "author": "Wilson, Angus",
+      "year": "1986"
+    },
+    {
+      "title": "Day of the Dolphin",
+      "author": "Merle, Robert",
+      "year": "1967"
+    },
+    {
+      "title": "Eva Trout",
+      "author": "Bowen, Elizabeth",
+      "year": "1968"
+    },
+    {
+      "title": "The Quest for Christa T.",
+      "author": "Wolf, Christa",
+      "year": "1968"
+    },
+    {
+      "title": "Myra Breckinridge",
+      "author": "Vidal, Gore",
+      "year": "1968"
+    },
+    {
+      "title": "Jacob the Liar",
+      "author": "Becker, Jurek",
+      "year": "1969"
+    },
+    {
+      "title": "Blind Man With a Pistol",
+      "author": "Himes, Chester",
+      "year": "1969"
+    },
+    {
+      "title": "Pricksongs and Descants",
+      "author": "Coover, Robert"
+    },
+    {
+      "title": "Tent of Miracles",
+      "author": "Amado, Jorge",
+      "year": "1969"
+    },
+    {
+      "title": "Season of Migration to the North",
+      "author": "Salih, Tayeb",
+      "year": "1966"
+    },
+    {
+      "title": "Cataract",
+      "author": "Osadchyi, Mykhailo"
+    },
+    {
+      "title": "House Mother Normal",
+      "author": "Johnson, B.S.",
+      "year": "1971"
+    },
+    {
+      "title": "G",
+      "author": "Berger, John",
+      "year": "1972"
+    },
+    {
+      "title": "The Optimist's Daughter",
+      "author": "Welty, Eudora",
+      "year": "1972"
+    },
+    {
+      "title": "A Question of Power",
+      "author": "Head, Bessie",
+      "year": "1973"
+    },
+    {
+      "title": "The Lost Honor of Katharina Blum",
+      "author": "Böll, Heinrich",
+      "year": "1974"
+    },
+    {
+      "title": "The Port",
+      "author": "Šoljan, Antun",
+      "year": "1965"
+    },
+    {
+      "title": "The Commandant",
+      "author": "Anderson, Jessica"
+    },
+    {
+      "title": "The Year of the Hare",
+      "author": "Paasilinna, Arto",
+      "year": "1989"
+    },
+    {
+      "title": "The Dead Father",
+      "author": "Barthelme, Donald",
+      "year": "1975"
+    },
+    {
+      "title": "Blaming",
+      "author": "Taylor, Elizabeth",
+      "year": "1976"
+    },
+    {
+      "title": "The Left-Handed Woman",
+      "author": "Handke, Peter",
+      "year": "1976"
+    },
+    {
+      "title": "Burger’s Daughter",
+      "author": "Gordimer, Nadine",
+      "year": "1979"
+    },
+    {
+      "title": "Fool's Gold",
+      "author": "Douka, Maro"
+    },
+    {
+      "title": "Southern Seas",
+      "author": "Vázquez Montalbán, Manuel"
+    },
+    {
+      "title": "Clear Light of Day",
+      "author": "Desai, Anita",
+      "year": "1980"
+    },
+    {
+      "title": "Smell of Sadness",
+      "author": "Kossmann, Alfred"
+    },
+    {
+      "title": "Summer in Baden-Baden",
+      "author": "Tsypkin, Leonid",
+      "year": "1982"
+    },
+    {
+      "title": "Leaden Wings",
+      "author": "Jie, Zhang"
+    },
+    {
+      "title": "Couples, Passerby",
+      "author": "Strauss, Botho",
+      "year": "1981"
+    },
+    {
+      "title": "July’s People",
+      "author": "Gordimer, Nadine",
+      "year": "1981"
+    },
+    {
+      "title": "The Christmas Oratorio",
+      "author": "Tunstrom, Goran",
+      "year": "1983"
+    },
+    {
+      "title": "Money: A Suicide Note",
+      "author": "Amis, Martin",
+      "year": "1984"
+    },
+    {
+      "title": "Flaubert’s Parrot",
+      "author": "Barnes, Julian",
+      "year": "1984"
+    },
+    {
+      "title": "Professor Martens' Departure",
+      "author": "Kross, Jaan",
+      "year": "1984"
+    },
+    {
+      "title": "Blood and Guts in High School",
+      "author": "Acker, Kathy",
+      "year": "1984"
+    },
+    {
+      "title": "Larva: Midsummer Night's Babel",
+      "author": "Rios, Julian"
+    },
+    {
+      "title": "The Busconductor Hines",
+      "author": "Kelman, James",
+      "year": "1984"
+    },
+    {
+      "title": "The Young Man",
+      "author": "Strauss, Botho",
+      "year": "1984"
+    },
+    {
+      "title": "Half of Man is Woman",
+      "author": "Xianliang, Zhang"
+    },
+    {
+      "title": "Hawksmoor",
+      "author": "Ackroyd, Peter",
+      "year": "1985"
+    },
+    {
+      "title": "Simon and the Oaks",
+      "author": "Fredriksson, Marianne",
+      "year": "1985"
+    },
+    {
+      "title": "Annie John",
+      "author": "Kincaid, Jamaica",
+      "year": "1985"
+    },
+    {
+      "title": "The Parable of the Blind",
+      "author": "Hofmann, Gert",
+      "year": "1985"
+    },
+    {
+      "title": "Ancestral Voices",
+      "author": "van, Heerden, Etienne"
+    },
+    {
+      "title": "The Old Devils",
+      "author": "Amis, Kingsley",
+      "year": "1986"
+    },
+    {
+      "title": "Matigari",
+      "author": "Ngugi wa Thiong'o",
+      "year": "1986"
+    },
+    {
+      "title": "The Taebaek Mountains",
+      "author": "Jo, Jung-rae",
+      "year": "1986"
+    },
+    {
+      "title": "All Souls",
+      "author": "Marias, Javier",
+      "year": "1989"
+    },
+    {
+      "title": "The Bonfire of the Vanities",
+      "author": "Wolfe, Tom",
+      "year": "1987"
+    },
+    {
+      "title": "The Black Dahlia",
+      "author": "Ellroy, James",
+      "year": "1987"
+    },
+    {
+      "title": "The Afternoon of a Writer",
+      "author": "Handke, Peter",
+      "year": "1987"
+    },
+    {
+      "title": "The Radiant Way",
+      "author": "Drabble, Margaret",
+      "year": "1987"
+    },
+    {
+      "title": "The First Garden",
+      "author": "Hébert, Anne"
+    },
+    {
+      "title": "The Last World",
+      "author": "Ransmayr, Christoph",
+      "year": "1988"
+    },
+    {
+      "title": "Paradise of the Blind",
+      "author": "Duong, Thu Huong"
+    },
+    {
+      "title": "Gimmick!",
+      "author": "Zwagerman, Joost",
+      "year": "1989"
+    },
+    {
+      "title": "Obabakoak",
+      "author": "Atxaga, Bernardo",
+      "year": "1988"
+    },
+    {
+      "title": "Inland",
+      "author": "Murnane, Gerald",
+      "year": "1988"
+    },
+    {
+      "title": "London Fields",
+      "author": "Amis, Martin",
+      "year": "1989"
+    },
+    {
+      "title": "The Midnight Examiner",
+      "author": "Kotzwinkle, William"
+    },
+    {
+      "title": "The Laws",
+      "author": "Palmen, Connie",
+      "year": "1999"
+    },
+    {
+      "title": "Astradeni",
+      "author": "Fakinou, Eugenia"
+    },
+    {
+      "title": "Typical",
+      "author": "Powell, Padgett"
+    },
+    {
+      "title": "Arcadia",
+      "author": "Crace, Jim"
+    },
+    {
+      "title": "Hideous Kinky",
+      "author": "Freud, Esther",
+      "year": "1992"
+    },
+    {
+      "title": "Memoirs of Rain",
+      "author": "Gupta, Sunetra"
+    },
+    {
+      "title": "Asphodel",
+      "author": "Doolittle, Hilda"
+    },
+    {
+      "title": "Smilla’s Sense of Snow",
+      "author": "Høeg, Peter",
+      "year": "1992"
+    },
+    {
+      "title": "Indigo",
+      "author": "Warner, Marina",
+      "year": "1992"
+    },
+    {
+      "title": "The Triple Mirror of the Self",
+      "author": "Ghose, Zulfikar"
+    },
+    {
+      "title": "Life is a Caravanserai",
+      "author": "Özdamar, Emine"
+    },
+    {
+      "title": "Remembering Babylon",
+      "author": "Malouf, David",
+      "year": "1993"
+    },
+    {
+      "title": "The Holder of the World",
+      "author": "Mukherjee, Bharati",
+      "year": "1993"
+    },
+    {
+      "title": "The Twins",
+      "author": "Loo, Tessa de",
+      "year": "1993"
+    },
+    {
+      "title": "Looking for the Possible Dance",
+      "author": "Kennedy, A.L."
+    },
+    {
+      "title": "Waiting for the Dark, Waiting for the Light",
+      "author": "Klima, Ivan"
+    },
+    {
+      "title": "The Invention of Curried Sausage",
+      "author": "Timm, Uwe",
+      "year": "1993"
+    },
+    {
+      "title": "Disappearance",
+      "author": "Dabydeen, David"
+    },
+    {
+      "title": "How Late It Was, How Late",
+      "author": "Kelman, James",
+      "year": "1994"
+    },
+    {
+      "title": "City Sister Silver",
+      "author": "Topol, Jáchym",
+      "year": "1994"
+    },
+    {
+      "title": "Our Lady of the Assassins",
+      "author": "Vallejo, Fernando",
+      "year": "1994"
+    },
+    {
+      "title": "Land",
+      "author": "Park,, Kyŏng-ni"
+    },
+    {
+      "title": "Whatever",
+      "author": "Houellebecq, Michel",
+      "year": "1994"
+    },
+    {
+      "title": "Troubling Love",
+      "author": "Ferrante, Elena",
+      "year": "1992"
+    },
+    {
+      "title": "The Late-Night News",
+      "author": "Markaris, Petros",
+      "year": "1995"
+    },
+    {
+      "title": "The End of the Story",
+      "author": "Davis, Lydia",
+      "year": "1930"
+    },
+    {
+      "title": "Love’s Work",
+      "author": "Rose, Gillian"
+    },
+    {
+      "title": "Santa Evita",
+      "author": "Martinez, Tomas Eloy",
+      "year": "1995"
+    },
+    {
+      "title": "Morvern Callar",
+      "author": "Warner, Alan",
+      "year": "1995"
+    },
+    {
+      "title": "Forever a Stranger",
+      "author": "Haasse, Hella"
+    },
+    {
+      "title": "A Light Comedy",
+      "author": "Mendoza, Eduardo"
+    },
+    {
+      "title": "Margot and the Angels",
+      "author": "Hemmerechts, Kristien"
+    },
+    {
+      "title": "Crossfire",
+      "author": "Miyabe, Miyuki",
+      "year": "1998"
+    },
+    {
+      "title": "Veronika Decides to Die",
+      "author": "Coelho, Paulo",
+      "year": "1998"
+    },
+    {
+      "title": "The Heretic",
+      "author": "Delibes, Miguel"
+    },
+    {
+      "title": "Dirty Havana Trilogy",
+      "author": "Gutierrez, Pedro Juan"
+    },
+    {
+      "title": "Pavel's Letters",
+      "author": "Maron, Monika"
+    },
+    {
+      "title": "In Search of Klingsor",
+      "author": "Volpi, Jorge"
+    },
+    {
+      "title": "Fear and Trembling",
+      "author": "Nothomb, Amélie",
+      "year": "1999"
+    },
+    {
+      "title": "Celestial Harmonies",
+      "author": "Esterházy, Péter"
+    },
+    {
+      "title": "White Teeth",
+      "author": "Smith, Zadie",
+      "year": "2001"
+    },
+    {
+      "title": "Under the Skin",
+      "author": "Faber, Michel",
+      "year": "2000"
+    },
+    {
+      "title": "The Devil and Miss Prym",
+      "author": "Coelho, Paulo",
+      "year": "2000"
+    },
+    {
+      "title": "Nowhere Man",
+      "author": "Hemon, Aleksandar",
+      "year": "2002"
+    },
+    {
+      "title": "Vernon God Little",
+      "author": "Pierre, D.B.C.",
+      "year": "2003"
+    },
+    {
+      "title": "Lady Number Thirteen",
+      "author": "Somoza, Jose Carlos"
+    },
+    {
+      "title": "The Book about Blanche and Marie",
+      "author": "Enquist, Per Olov",
+      "year": "2004"
+    },
+    {
+      "title": "Measuring the World",
+      "author": "Kehlmann, Daniel",
+      "year": "2005"
+    },
+    {
+      "title": "Carry Me Down",
+      "author": "Hyland, M.J.",
+      "year": "2006"
+    },
+    {
+      "title": "The Inheritance of Loss",
+      "author": "Desai, Kiran",
+      "year": "2006"
+    },
+    {
+      "title": "The Blind Side of the Heart",
+      "author": "Franck, Julia",
+      "year": "2007"
+    },
+    {
+      "title": "The Gathering",
+      "author": "Enright, Anne",
+      "year": "2007"
+    },
+    {
+      "title": "Kieron Smith, boy",
+      "author": "Kelman, James",
+      "year": "2008"
+    },
+    {
+      "title": "The White Tiger",
+      "author": "Adiga, Aravind",
+      "year": "2008"
+    },
+    {
+      "title": "Cost",
+      "author": "Robinson, Roxana"
+    },
+    {
+      "title": "American Rust",
+      "author": "Meyer, Philipp",
+      "year": "2009"
+    },
+    {
+      "title": "A Gate at the Stairs",
+      "author": "Moore, Lorrie",
+      "year": "2009"
+    },
+    {
+      "title": "A Visit from the Goon Squad",
+      "author": "Egan, Jennifer",
+      "year": "2010"
+    },
+    {
+      "title": "There But For The",
+      "author": "Smith, Ali",
+      "year": "2011"
+    },
+    {
+      "title": "The Marriage Plot",
+      "author": "Eugenides, Jeffrey",
+      "year": "2011"
+    }
+  ],
+  "missingRecords": [
+    {
+      "title": "Tirant lo Blanc",
+      "author": "Martorell, Joanot",
+      "year": "1490"
+    },
+    {
+      "title": "Amadis of Gaul",
+      "author": "Montalvo, Garci Rodríguez de",
+      "year": "1508"
+    },
+    {
+      "title": "The Unfortunate Traveller",
+      "author": "Nashe, Thomas",
+      "year": "1594"
+    },
+    {
+      "title": "Thomas of Reading",
+      "author": "Deloney, Thomas"
+    },
+    {
+      "title": "The Adventurous Simplicissimus",
+      "author": "Grimmelshausen, Hans von",
+      "year": "1669"
+    },
+    {
+      "title": "Love in Excess",
+      "author": "Haywood, Eliza",
+      "year": "1719"
+    },
+    {
+      "title": "Memoirs of Martinus Scriblerus",
+      "author": "Arbuthnot, John et al",
+      "year": "1714"
+    },
+    {
+      "title": "Fanny Hill",
+      "author": "Cleland, John",
+      "year": "1748"
+    },
+    {
+      "title": "The Female Quixote",
+      "author": "Lennox, Charlotte",
+      "year": "1752"
+    },
+    {
+      "title": "The Man of Feeling",
+      "author": "Mackenzie, Henry",
+      "year": "1771"
+    },
+    {
+      "title": "Anton Reiser",
+      "author": "Moritz, Karl Philipp",
+      "year": "1800"
+    },
+    {
+      "title": "Vathek",
+      "author": "Beckford, William Thomas",
+      "year": "1786"
+    },
+    {
+      "title": "The Adventures of Caleb Williams",
+      "author": "Godwin, William",
+      "year": "1794"
+    },
+    {
+      "title": "The Interesting Narrative",
+      "author": "Equiano, Olaudah",
+      "year": "1789"
+    },
+    {
+      "title": "The Monk",
+      "author": "Lewis, M.G.",
+      "year": "1796"
+    },
+    {
+      "title": "Henry of Ofterdingen",
+      "author": "Novalis",
+      "year": "1802"
+    },
+    {
+      "title": "Melmoth the Wanderer",
+      "author": "Maturin, Charles Robert",
+      "year": "67"
+    },
+    {
+      "title": "The Private Memoirs and Confessions of a Justified Sinner",
+      "author": "Hogg, James",
+      "year": "1824"
+    },
+    {
+      "title": "The Life of a Good-for-Nothing",
+      "author": "Eichendorff, Joseph von",
+      "year": "1826"
+    },
+    {
+      "title": "The Betrothed",
+      "author": "Manzoni, Alessandro",
+      "year": "1827"
+    },
+    {
+      "title": "The Lion of Flanders",
+      "author": "Conscience, Hendrik",
+      "year": "1838"
+    },
+    {
+      "title": "Camera Obscura",
+      "author": "Hildebrand",
+      "year": "1839"
+    },
+    {
+      "title": "Facundo",
+      "author": "Sarmiento, Domingo Faustino",
+      "year": "1845"
+    },
+    {
+      "title": "Green Henry",
+      "author": "Keller, Gottfried",
+      "year": "1854"
+    },
+    {
+      "title": "The Water-Babies",
+      "author": "Kingsley, Charles",
+      "year": "1863"
+    },
+    {
+      "title": "Erewhon",
+      "author": "Butler, Samuel",
+      "year": "1872"
+    },
+    {
+      "title": "Pepita Jimenez",
+      "author": "Valera, Juan",
+      "year": "1874"
+    },
+    {
+      "title": "Martin Fierro",
+      "author": "Hernandez, Jose",
+      "year": "1872"
+    },
+    {
+      "title": "The House by the Medlar Tree",
+      "author": "Verga, Giovanni",
+      "year": "1881"
+    },
+    {
+      "title": "The Regent's Wife",
+      "author": "Alas, Leopoldo",
+      "year": "1884"
+    },
+    {
+      "title": "Marius the Epicurean",
+      "author": "Pater, Walter",
+      "year": "1885"
+    },
+    {
+      "title": "The Quest",
+      "author": "Eeden, Frederik van"
+    },
+    {
+      "title": "The Manors of Ulloa",
+      "author": "Pardo Bazan, Emilia",
+      "year": "1886"
+    },
+    {
+      "title": "The Child of Pleasure",
+      "author": "D'Annunzio, Gabriele",
+      "year": "1889"
+    },
+    {
+      "title": "Eline Vere",
+      "author": "Couperus, Louis",
+      "year": "1889"
+    },
+    {
+      "title": "Thais",
+      "author": "France, Anatole",
+      "year": "1890"
+    },
+    {
+      "title": "Gösta Berling’s Saga",
+      "author": "Lagerlöf, Selma",
+      "year": "1891"
+    },
+    {
+      "title": "News from Nowhere",
+      "author": "Morris, William",
+      "year": "1890"
+    },
+    {
+      "title": "Diary of a Nobody",
+      "author": "Grossmith, George",
+      "year": "1892"
+    },
+    {
+      "title": "Effi Briest",
+      "author": "Fontane, Theodor",
+      "year": "1894"
+    },
+    {
+      "title": "Compassion",
+      "author": "Pérez Galdós, Benito",
+      "year": "1897"
+    },
+    {
+      "title": "Pharoah",
+      "author": "Prus, Boleslaw",
+      "year": "1895"
+    },
+    {
+      "title": "Fruits of the Earth",
+      "author": "Gide, André",
+      "year": "1897"
+    },
+    {
+      "title": "As a Man Grows Older",
+      "author": "Svevo, Italo",
+      "year": "1898"
+    },
+    {
+      "title": "The Awakening",
+      "author": "Chopin, Kate",
+      "year": "1899"
+    },
+    {
+      "title": "The Stechlin",
+      "author": "Fontane, Theodor",
+      "year": "1898"
+    },
+    {
+      "title": "Eclipse of the Crescent Moon",
+      "author": "Gardonyi, Geza",
+      "year": "1901"
+    },
+    {
+      "title": "Some Experiences of an Irish R.M.",
+      "author": "Somerville and Ross",
+      "year": "1901"
+    },
+    {
+      "title": "Sandokan: The Tigers of Mompracem",
+      "author": "Salgari, Emilio",
+      "year": "1900"
+    },
+    {
+      "title": "Sister Carrie",
+      "author": "Dreiser, Theodore",
+      "year": "1900"
+    },
+    {
+      "title": "None but the Brave",
+      "author": "Schnitzler, Arthur",
+      "year": "1906"
+    },
+    {
+      "title": "Heart of Darkness",
+      "author": "Conrad, Joseph",
+      "year": "1899"
+    },
+    {
+      "title": "The Immoralist",
+      "author": "Gide, André",
+      "year": "1902"
+    },
+    {
+      "title": "The Riddle of the Sands",
+      "author": "Childers, Erskine",
+      "year": "1903"
+    },
+    {
+      "title": "The Way of All Flesh",
+      "author": "Butler, Samuel",
+      "year": "1903"
+    },
+    {
+      "title": "Hadrian the Seventh",
+      "author": "Rolfe, Frederick",
+      "year": "1904"
+    },
+    {
+      "title": "Professor Unrat",
+      "author": "Mann, Heinrich",
+      "year": "1905"
+    },
+    {
+      "title": "Solitude",
+      "author": "Catala, Victor",
+      "year": "1905"
+    },
+    {
+      "title": "The Jungle",
+      "author": "Sinclair, Upton",
+      "year": "1905"
+    },
+    {
+      "title": "The Secret Agent",
+      "author": "Conrad, Joseph",
+      "year": "1907"
+    },
+    {
+      "title": "The House on the Borderland",
+      "author": "Hodgson, William Hope",
+      "year": "1908"
+    },
+    {
+      "title": "The Old Wives’ Tale",
+      "author": "Bennett, Arnold",
+      "year": "1908"
+    },
+    {
+      "title": "The Inferno",
+      "author": "Barbusse, Henri",
+      "year": "1908"
+    },
+    {
+      "title": "Strait is the Gate",
+      "author": "Gide, André",
+      "year": "1909"
+    },
+    {
+      "title": "Fantômas",
+      "author": "Allain, Marcel",
+      "year": "1911"
+    },
+    {
+      "title": "The Charwoman’s Daughter",
+      "author": "Stephens, James"
+    },
+    {
+      "title": "The Thirty-Nine Steps",
+      "author": "Buchan, John",
+      "year": "1915"
+    },
+    {
+      "title": "Under Fire",
+      "author": "Barbusse, Henri",
+      "year": "1916"
+    },
+    {
+      "title": "The Underdogs",
+      "author": "Azuela, Mariano",
+      "year": "1916"
+    },
+    {
+      "title": "Pallieter",
+      "author": "Timmermans, Felix",
+      "year": "1916"
+    },
+    {
+      "title": "The Return of the Soldier",
+      "author": "West, Rebecca",
+      "year": "1918"
+    },
+    {
+      "title": "Tarr",
+      "author": "Lewis, Wyndham",
+      "year": "1918"
+    },
+    {
+      "title": "Main Street",
+      "author": "Lewis, Sinclair",
+      "year": "1920"
+    },
+    {
+      "title": "Life of Christ",
+      "author": "Papini, Giovanni",
+      "year": "1921"
+    },
+    {
+      "title": "Babbitt",
+      "author": "Lewis, Sinclair",
+      "year": "1922"
+    },
+    {
+      "title": "Claudine's House",
+      "author": "Colette",
+      "year": "1922"
+    },
+    {
+      "title": "Life and Death of Harriett Frean",
+      "author": "Sinclair, May",
+      "year": "1922"
+    },
+    {
+      "title": "The Enormous Room",
+      "author": "Cummings, E.E.",
+      "year": "1922"
+    },
+    {
+      "title": "The Devil in the Flesh",
+      "author": "Radiguet, Raymond",
+      "year": "1923"
+    },
+    {
+      "title": "The Green Hat",
+      "author": "Arlen, Michael"
+    },
+    {
+      "title": "Chaka the Zulu",
+      "author": "Mofolo, Thomas",
+      "year": "1925"
+    },
+    {
+      "title": "Under Satan's Sun",
+      "author": "Bernanos, Georges",
+      "year": "1926"
+    },
+    {
+      "title": "Blindness",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Tarka the Otter",
+      "author": "Williamson, Henry",
+      "year": "1927"
+    },
+    {
+      "title": "Nadja",
+      "author": "Breton, André",
+      "year": "1928"
+    },
+    {
+      "title": "Quicksand",
+      "author": "Larsen, Nella",
+      "year": "1928"
+    },
+    {
+      "title": "Some Prefer Nettles",
+      "author": "Tanizaki, Junichiro",
+      "year": "1929"
+    },
+    {
+      "title": "The Well of Loneliness",
+      "author": "Hall, Radclyffe",
+      "year": "1928"
+    },
+    {
+      "title": "Story of the Eye",
+      "author": "Bataille, Georges",
+      "year": "1928"
+    },
+    {
+      "title": "Living",
+      "author": "Green, Henry",
+      "year": "1929"
+    },
+    {
+      "title": "I Thought of Daisy",
+      "author": "Wilson, Edmund"
+    },
+    {
+      "title": "The Apes of God",
+      "author": "Lewis, Wyndham",
+      "year": "1930"
+    },
+    {
+      "title": "Insatiability",
+      "author": "Witkiewicz, Stanislaw Ignacy",
+      "year": "1930"
+    },
+    {
+      "title": "To the North",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "The Return of Philip Latinowicz",
+      "author": "Krleža, Miroslav",
+      "year": "1932"
+    },
+    {
+      "title": "The Forbidden Realm",
+      "author": "Slauerhoff, Jan Jacob"
+    },
+    {
+      "title": "The Man Without Qualities",
+      "author": "Musil, Robert",
+      "year": "1932"
+    },
+    {
+      "title": "Cheese",
+      "author": "Elsschot, Willem"
+    },
+    {
+      "title": "A Day Off",
+      "author": "Jameson, Storm"
+    },
+    {
+      "title": "Miss Lonelyhearts",
+      "author": "West, Nathanael",
+      "year": "1933"
+    },
+    {
+      "title": "The Last of Mr. Norris",
+      "author": "Isherwood, Christopher",
+      "year": "1935"
+    },
+    {
+      "title": "Untouchable",
+      "author": "Anand, Mulk Raj",
+      "year": "1935"
+    },
+    {
+      "title": "Nightwood",
+      "author": "Barnes, Djuna",
+      "year": "1936"
+    },
+    {
+      "title": "The Thinking Reed",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "Summer Will Show",
+      "author": "Warner, Sylvia Townsend",
+      "year": "1936"
+    },
+    {
+      "title": "Rickshaw Boy",
+      "author": "Lao, She",
+      "year": "1937"
+    },
+    {
+      "title": "Cause for Alarm",
+      "author": "Ambler, Eric",
+      "year": "1938"
+    },
+    {
+      "title": "The Man Who Loved Children",
+      "author": "Stead, Christina",
+      "year": "1940"
+    },
+    {
+      "title": "Broad and Alien is the World",
+      "author": "Alegria, Ciro",
+      "year": "1941"
+    },
+    {
+      "title": "Conversations in Sicily",
+      "author": "Vittorini, Elio",
+      "year": "1941"
+    },
+    {
+      "title": "Transit",
+      "author": "Seghers, Anna",
+      "year": "1944"
+    },
+    {
+      "title": "Loving",
+      "author": "Green, Henry",
+      "year": "1945"
+    },
+    {
+      "title": "Arcanum 17",
+      "author": "Breton, André",
+      "year": "1944"
+    },
+    {
+      "title": "The Tin Flute",
+      "author": "Roy, Gabrielle",
+      "year": "1945"
+    },
+    {
+      "title": "Back",
+      "author": "Green, Henry",
+      "year": "1946"
+    },
+    {
+      "title": "House in the Uplands",
+      "author": "Caldwell, Erskine"
+    },
+    {
+      "title": "Ashes and Diamonds",
+      "author": "Andrzejewski, Jerzy",
+      "year": "1948"
+    },
+    {
+      "title": "All About H. Hatterr",
+      "author": "Desani, G.V.",
+      "year": "1948"
+    },
+    {
+      "title": "In The Heart of the Seas",
+      "author": "Agnon, Shmuel Yosef",
+      "year": "2000"
+    },
+    {
+      "title": "Death Sentence",
+      "author": "Blanchot, Maurice",
+      "year": "1948"
+    },
+    {
+      "title": "Kingdom of This World",
+      "author": "Carpentier, Alejo",
+      "year": "1949"
+    },
+    {
+      "title": "The Heat of the Day",
+      "author": "Bowen, Elizabeth",
+      "year": "1948"
+    },
+    {
+      "title": "The Garden Where the Brass Band Played",
+      "author": "Vestdijk, Simon"
+    },
+    {
+      "title": "The Abbot C",
+      "author": "Bataille, Georges",
+      "year": "1950"
+    },
+    {
+      "title": "The Guiltless",
+      "author": "Broch, Hermann",
+      "year": "1950"
+    },
+    {
+      "title": "The Judge and His Hangman",
+      "author": "Dürrenmatt, Friedrich",
+      "year": "1952"
+    },
+    {
+      "title": "The Hothouse",
+      "author": "Koeppen, Wolfgang",
+      "year": "1953"
+    },
+    {
+      "title": "The Dark Child",
+      "author": "Laye, Camara",
+      "year": "1953"
+    },
+    {
+      "title": "A Day in Spring",
+      "author": "Kosmac, Ciril"
+    },
+    {
+      "title": "The Story of O",
+      "author": "Réage, Pauline",
+      "year": "1954"
+    },
+    {
+      "title": "Death in Rome",
+      "author": "Koeppen, Wolfgang",
+      "year": "1954"
+    },
+    {
+      "title": "The Ragazzi",
+      "author": "Pasolini, Pier Paulo",
+      "year": "1955"
+    },
+    {
+      "title": "The Trusting and the Maimed",
+      "author": "Plunkett, James"
+    },
+    {
+      "title": "The Lonely Londoners",
+      "author": "Selvon, Sam",
+      "year": "1956"
+    },
+    {
+      "title": "The Glass Bees",
+      "author": "Junger, Ernst",
+      "year": "1957"
+    },
+    {
+      "title": "The Manila Rope",
+      "author": "Meri, Veijo"
+    },
+    {
+      "title": "The Deadbeats",
+      "author": "Ruyslinck, Ward"
+    },
+    {
+      "title": "Homo Faber",
+      "author": "Frisch, Max",
+      "year": "1957"
+    },
+    {
+      "title": "Blue of Noon",
+      "author": "Bataille, Georges",
+      "year": "1957"
+    },
+    {
+      "title": "Jealousy",
+      "author": "Robbe-Grillet, Alain"
+    },
+    {
+      "title": "The Bitter Glass",
+      "author": "Dillon, Eilís"
+    },
+    {
+      "title": "Deep Rivers",
+      "author": "Arguedas, José María",
+      "year": "1958"
+    },
+    {
+      "title": "Down Second Avenue",
+      "author": "Mphahlele, Es'kia",
+      "year": "1959"
+    },
+    {
+      "title": "Naked Lunch",
+      "author": "Burroughs, William",
+      "year": "1959"
+    },
+    {
+      "title": "Billy Liar",
+      "author": "Waterhouse, Keith",
+      "year": "1959"
+    },
+    {
+      "title": "Absolute Beginners",
+      "author": "MacInnes, Colin",
+      "year": "1959"
+    },
+    {
+      "title": "Halftime",
+      "author": "Walser, Martin",
+      "year": "1960"
+    },
+    {
+      "title": "Bebo's Girl",
+      "author": "Cassola, Carlo",
+      "year": "1960"
+    },
+    {
+      "title": "The Shipyard",
+      "author": "Onetti, Juan Carlos",
+      "year": "1961"
+    },
+    {
+      "title": "Cat and Mouse",
+      "author": "Grass, Günter",
+      "year": "1961"
+    },
+    {
+      "title": "A Severed Head",
+      "author": "Murdoch, Iris",
+      "year": "1961"
+    },
+    {
+      "title": "Time of Silence",
+      "author": "Martín-Santos, Luis",
+      "year": "1961"
+    },
+    {
+      "title": "Dog Years",
+      "author": "Grass, Günter",
+      "year": "1963"
+    },
+    {
+      "title": "Inside Mr. Enderby",
+      "author": "Burgess, Anthony",
+      "year": "1963"
+    },
+    {
+      "title": "The Graduate",
+      "author": "Webb, Charles",
+      "year": "1963"
+    },
+    {
+      "title": "The Ravishing of Lol V. Stein",
+      "author": "Duras, Marguerite",
+      "year": "1964"
+    },
+    {
+      "title": "Back to Oegstgeest",
+      "author": "Wolkers, Jan",
+      "year": "1965"
+    },
+    {
+      "title": "The River Between",
+      "author": "Ngugi wa Thiong'o",
+      "year": "1965"
+    },
+    {
+      "title": "Giles Goat-Boy",
+      "author": "Barth, John",
+      "year": "1966"
+    },
+    {
+      "title": "Marks of Identity",
+      "author": "Goytisolo, Juan",
+      "year": "1966"
+    },
+    {
+      "title": "The Vice-Consul",
+      "author": "Duras, Marguerite",
+      "year": "1966"
+    },
+    {
+      "title": "No Laughing Matter",
+      "author": "Wilson, Angus",
+      "year": "1986"
+    },
+    {
+      "title": "Day of the Dolphin",
+      "author": "Merle, Robert",
+      "year": "1967"
+    },
+    {
+      "title": "Eva Trout",
+      "author": "Bowen, Elizabeth",
+      "year": "1968"
+    },
+    {
+      "title": "The Quest for Christa T.",
+      "author": "Wolf, Christa",
+      "year": "1968"
+    },
+    {
+      "title": "Myra Breckinridge",
+      "author": "Vidal, Gore",
+      "year": "1968"
+    },
+    {
+      "title": "Jacob the Liar",
+      "author": "Becker, Jurek",
+      "year": "1969"
+    },
+    {
+      "title": "Blind Man With a Pistol",
+      "author": "Himes, Chester",
+      "year": "1969"
+    },
+    {
+      "title": "Pricksongs and Descants",
+      "author": "Coover, Robert"
+    },
+    {
+      "title": "Tent of Miracles",
+      "author": "Amado, Jorge",
+      "year": "1969"
+    },
+    {
+      "title": "Season of Migration to the North",
+      "author": "Salih, Tayeb",
+      "year": "1966"
+    },
+    {
+      "title": "Cataract",
+      "author": "Osadchyi, Mykhailo"
+    },
+    {
+      "title": "House Mother Normal",
+      "author": "Johnson, B.S.",
+      "year": "1971"
+    },
+    {
+      "title": "G",
+      "author": "Berger, John",
+      "year": "1972"
+    },
+    {
+      "title": "The Optimist's Daughter",
+      "author": "Welty, Eudora",
+      "year": "1972"
+    },
+    {
+      "title": "A Question of Power",
+      "author": "Head, Bessie",
+      "year": "1973"
+    },
+    {
+      "title": "The Lost Honor of Katharina Blum",
+      "author": "Böll, Heinrich",
+      "year": "1974"
+    },
+    {
+      "title": "The Port",
+      "author": "Šoljan, Antun",
+      "year": "1965"
+    },
+    {
+      "title": "The Commandant",
+      "author": "Anderson, Jessica"
+    },
+    {
+      "title": "The Year of the Hare",
+      "author": "Paasilinna, Arto",
+      "year": "1989"
+    },
+    {
+      "title": "The Dead Father",
+      "author": "Barthelme, Donald",
+      "year": "1975"
+    },
+    {
+      "title": "Blaming",
+      "author": "Taylor, Elizabeth",
+      "year": "1976"
+    },
+    {
+      "title": "The Left-Handed Woman",
+      "author": "Handke, Peter",
+      "year": "1976"
+    },
+    {
+      "title": "Burger’s Daughter",
+      "author": "Gordimer, Nadine",
+      "year": "1979"
+    },
+    {
+      "title": "Fool's Gold",
+      "author": "Douka, Maro"
+    },
+    {
+      "title": "Southern Seas",
+      "author": "Vázquez Montalbán, Manuel"
+    },
+    {
+      "title": "Clear Light of Day",
+      "author": "Desai, Anita",
+      "year": "1980"
+    },
+    {
+      "title": "Smell of Sadness",
+      "author": "Kossmann, Alfred"
+    },
+    {
+      "title": "Summer in Baden-Baden",
+      "author": "Tsypkin, Leonid",
+      "year": "1982"
+    },
+    {
+      "title": "Leaden Wings",
+      "author": "Jie, Zhang"
+    },
+    {
+      "title": "Couples, Passerby",
+      "author": "Strauss, Botho",
+      "year": "1981"
+    },
+    {
+      "title": "July’s People",
+      "author": "Gordimer, Nadine",
+      "year": "1981"
+    },
+    {
+      "title": "The Christmas Oratorio",
+      "author": "Tunstrom, Goran",
+      "year": "1983"
+    },
+    {
+      "title": "Money: A Suicide Note",
+      "author": "Amis, Martin",
+      "year": "1984"
+    },
+    {
+      "title": "Flaubert’s Parrot",
+      "author": "Barnes, Julian",
+      "year": "1984"
+    },
+    {
+      "title": "Professor Martens' Departure",
+      "author": "Kross, Jaan",
+      "year": "1984"
+    },
+    {
+      "title": "Blood and Guts in High School",
+      "author": "Acker, Kathy",
+      "year": "1984"
+    },
+    {
+      "title": "Larva: Midsummer Night's Babel",
+      "author": "Rios, Julian"
+    },
+    {
+      "title": "The Busconductor Hines",
+      "author": "Kelman, James",
+      "year": "1984"
+    },
+    {
+      "title": "The Young Man",
+      "author": "Strauss, Botho",
+      "year": "1984"
+    },
+    {
+      "title": "Half of Man is Woman",
+      "author": "Xianliang, Zhang"
+    },
+    {
+      "title": "Hawksmoor",
+      "author": "Ackroyd, Peter",
+      "year": "1985"
+    },
+    {
+      "title": "Simon and the Oaks",
+      "author": "Fredriksson, Marianne",
+      "year": "1985"
+    },
+    {
+      "title": "Annie John",
+      "author": "Kincaid, Jamaica",
+      "year": "1985"
+    },
+    {
+      "title": "The Parable of the Blind",
+      "author": "Hofmann, Gert",
+      "year": "1985"
+    },
+    {
+      "title": "Ancestral Voices",
+      "author": "van, Heerden, Etienne"
+    },
+    {
+      "title": "The Old Devils",
+      "author": "Amis, Kingsley",
+      "year": "1986"
+    },
+    {
+      "title": "Matigari",
+      "author": "Ngugi wa Thiong'o",
+      "year": "1986"
+    },
+    {
+      "title": "The Taebaek Mountains",
+      "author": "Jo, Jung-rae",
+      "year": "1986"
+    },
+    {
+      "title": "All Souls",
+      "author": "Marias, Javier",
+      "year": "1989"
+    },
+    {
+      "title": "The Bonfire of the Vanities",
+      "author": "Wolfe, Tom",
+      "year": "1987"
+    },
+    {
+      "title": "The Black Dahlia",
+      "author": "Ellroy, James",
+      "year": "1987"
+    },
+    {
+      "title": "The Afternoon of a Writer",
+      "author": "Handke, Peter",
+      "year": "1987"
+    },
+    {
+      "title": "The Radiant Way",
+      "author": "Drabble, Margaret",
+      "year": "1987"
+    },
+    {
+      "title": "The First Garden",
+      "author": "Hébert, Anne"
+    },
+    {
+      "title": "The Last World",
+      "author": "Ransmayr, Christoph",
+      "year": "1988"
+    },
+    {
+      "title": "Paradise of the Blind",
+      "author": "Duong, Thu Huong"
+    },
+    {
+      "title": "Gimmick!",
+      "author": "Zwagerman, Joost",
+      "year": "1989"
+    },
+    {
+      "title": "Obabakoak",
+      "author": "Atxaga, Bernardo",
+      "year": "1988"
+    },
+    {
+      "title": "Inland",
+      "author": "Murnane, Gerald",
+      "year": "1988"
+    },
+    {
+      "title": "London Fields",
+      "author": "Amis, Martin",
+      "year": "1989"
+    },
+    {
+      "title": "The Midnight Examiner",
+      "author": "Kotzwinkle, William"
+    },
+    {
+      "title": "The Laws",
+      "author": "Palmen, Connie",
+      "year": "1999"
+    },
+    {
+      "title": "Astradeni",
+      "author": "Fakinou, Eugenia"
+    },
+    {
+      "title": "Typical",
+      "author": "Powell, Padgett"
+    },
+    {
+      "title": "Arcadia",
+      "author": "Crace, Jim"
+    },
+    {
+      "title": "Hideous Kinky",
+      "author": "Freud, Esther",
+      "year": "1992"
+    },
+    {
+      "title": "Memoirs of Rain",
+      "author": "Gupta, Sunetra"
+    },
+    {
+      "title": "Asphodel",
+      "author": "Doolittle, Hilda"
+    },
+    {
+      "title": "Smilla’s Sense of Snow",
+      "author": "Høeg, Peter",
+      "year": "1992"
+    },
+    {
+      "title": "Indigo",
+      "author": "Warner, Marina",
+      "year": "1992"
+    },
+    {
+      "title": "The Triple Mirror of the Self",
+      "author": "Ghose, Zulfikar"
+    },
+    {
+      "title": "Life is a Caravanserai",
+      "author": "Özdamar, Emine"
+    },
+    {
+      "title": "Remembering Babylon",
+      "author": "Malouf, David",
+      "year": "1993"
+    },
+    {
+      "title": "The Holder of the World",
+      "author": "Mukherjee, Bharati",
+      "year": "1993"
+    },
+    {
+      "title": "The Twins",
+      "author": "Loo, Tessa de",
+      "year": "1993"
+    },
+    {
+      "title": "Looking for the Possible Dance",
+      "author": "Kennedy, A.L."
+    },
+    {
+      "title": "Waiting for the Dark, Waiting for the Light",
+      "author": "Klima, Ivan"
+    },
+    {
+      "title": "The Invention of Curried Sausage",
+      "author": "Timm, Uwe",
+      "year": "1993"
+    },
+    {
+      "title": "Disappearance",
+      "author": "Dabydeen, David"
+    },
+    {
+      "title": "How Late It Was, How Late",
+      "author": "Kelman, James",
+      "year": "1994"
+    },
+    {
+      "title": "City Sister Silver",
+      "author": "Topol, Jáchym",
+      "year": "1994"
+    },
+    {
+      "title": "Our Lady of the Assassins",
+      "author": "Vallejo, Fernando",
+      "year": "1994"
+    },
+    {
+      "title": "Land",
+      "author": "Park,, Kyŏng-ni"
+    },
+    {
+      "title": "Whatever",
+      "author": "Houellebecq, Michel",
+      "year": "1994"
+    },
+    {
+      "title": "Troubling Love",
+      "author": "Ferrante, Elena",
+      "year": "1992"
+    },
+    {
+      "title": "The Late-Night News",
+      "author": "Markaris, Petros",
+      "year": "1995"
+    },
+    {
+      "title": "The End of the Story",
+      "author": "Davis, Lydia",
+      "year": "1930"
+    },
+    {
+      "title": "Love’s Work",
+      "author": "Rose, Gillian"
+    },
+    {
+      "title": "Santa Evita",
+      "author": "Martinez, Tomas Eloy",
+      "year": "1995"
+    },
+    {
+      "title": "Morvern Callar",
+      "author": "Warner, Alan",
+      "year": "1995"
+    },
+    {
+      "title": "Forever a Stranger",
+      "author": "Haasse, Hella"
+    },
+    {
+      "title": "A Light Comedy",
+      "author": "Mendoza, Eduardo"
+    },
+    {
+      "title": "Margot and the Angels",
+      "author": "Hemmerechts, Kristien"
+    },
+    {
+      "title": "Crossfire",
+      "author": "Miyabe, Miyuki",
+      "year": "1998"
+    },
+    {
+      "title": "Veronika Decides to Die",
+      "author": "Coelho, Paulo",
+      "year": "1998"
+    },
+    {
+      "title": "The Heretic",
+      "author": "Delibes, Miguel"
+    },
+    {
+      "title": "Dirty Havana Trilogy",
+      "author": "Gutierrez, Pedro Juan"
+    },
+    {
+      "title": "Pavel's Letters",
+      "author": "Maron, Monika"
+    },
+    {
+      "title": "In Search of Klingsor",
+      "author": "Volpi, Jorge"
+    },
+    {
+      "title": "Fear and Trembling",
+      "author": "Nothomb, Amélie",
+      "year": "1999"
+    },
+    {
+      "title": "Celestial Harmonies",
+      "author": "Esterházy, Péter"
+    },
+    {
+      "title": "White Teeth",
+      "author": "Smith, Zadie",
+      "year": "2001"
+    },
+    {
+      "title": "Under the Skin",
+      "author": "Faber, Michel",
+      "year": "2000"
+    },
+    {
+      "title": "The Devil and Miss Prym",
+      "author": "Coelho, Paulo",
+      "year": "2000"
+    },
+    {
+      "title": "Nowhere Man",
+      "author": "Hemon, Aleksandar",
+      "year": "2002"
+    },
+    {
+      "title": "Vernon God Little",
+      "author": "Pierre, D.B.C.",
+      "year": "2003"
+    },
+    {
+      "title": "Lady Number Thirteen",
+      "author": "Somoza, Jose Carlos"
+    },
+    {
+      "title": "The Book about Blanche and Marie",
+      "author": "Enquist, Per Olov",
+      "year": "2004"
+    },
+    {
+      "title": "Measuring the World",
+      "author": "Kehlmann, Daniel",
+      "year": "2005"
+    },
+    {
+      "title": "Carry Me Down",
+      "author": "Hyland, M.J.",
+      "year": "2006"
+    },
+    {
+      "title": "The Inheritance of Loss",
+      "author": "Desai, Kiran",
+      "year": "2006"
+    },
+    {
+      "title": "The Blind Side of the Heart",
+      "author": "Franck, Julia",
+      "year": "2007"
+    },
+    {
+      "title": "The Gathering",
+      "author": "Enright, Anne",
+      "year": "2007"
+    },
+    {
+      "title": "Kieron Smith, boy",
+      "author": "Kelman, James",
+      "year": "2008"
+    },
+    {
+      "title": "The White Tiger",
+      "author": "Adiga, Aravind",
+      "year": "2008"
+    },
+    {
+      "title": "Cost",
+      "author": "Robinson, Roxana"
+    },
+    {
+      "title": "American Rust",
+      "author": "Meyer, Philipp",
+      "year": "2009"
+    },
+    {
+      "title": "A Gate at the Stairs",
+      "author": "Moore, Lorrie",
+      "year": "2009"
+    },
+    {
+      "title": "A Visit from the Goon Squad",
+      "author": "Egan, Jennifer",
+      "year": "2010"
+    },
+    {
+      "title": "There But For The",
+      "author": "Smith, Ali",
+      "year": "2011"
+    },
+    {
+      "title": "The Marriage Plot",
+      "author": "Eugenides, Jeffrey",
+      "year": "2011"
+    },
+    {
+      "title": "Chaireas and Kallirhoe",
+      "author": "Chariton"
+    },
+    {
+      "title": "An Ethiopian Romance",
+      "author": "Heliodorus"
+    },
+    {
+      "title": "Euphues: The Anatomy of Wit",
+      "author": "Lyly, John"
+    },
+    {
+      "title": "The Albigenses",
+      "author": "Maturin, Charles Robert"
+    },
+    {
+      "title": "She",
+      "author": "Haggard, H. Rider"
+    },
+    {
+      "title": "The Real Charlotte",
+      "author": "Somerville and Ross"
+    },
+    {
+      "title": "Lord Jim",
+      "author": "Conrad, Joseph"
+    },
+    {
+      "title": "The Shadow Line",
+      "author": "Conrad, Joseph"
+    },
+    {
+      "title": "The New World",
+      "author": "Heruy Wolde Selassie"
+    },
+    {
+      "title": "Manhattan Transfer",
+      "author": "Dos Passos, John"
+    },
+    {
+      "title": "The Childermass",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "Harriet Hume",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "The Last September",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "Hebdomeros",
+      "author": "De Chirico, Giorgio"
+    },
+    {
+      "title": "Novel With Cocaine",
+      "author": "Ageyev, M."
+    },
+    {
+      "title": "The House in Paris",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "Wild Harbour",
+      "author": "MacPherson, Ian"
+    },
+    {
+      "title": "The Revenge for Love",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "After the Death of Don Juan",
+      "author": "Warner, Sylvia Townsend"
+    },
+    {
+      "title": "Party Going",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Caught",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Self Condemned",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "A World of Love",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "Trawl",
+      "author": "Johnson, B.S."
+    },
+    {
+      "title": "The Birds Fall Down",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "The Cubs and Other Stories",
+      "author": "Vargas Llosa, Mario"
+    },
+    {
+      "title": "The Nice and the Good",
+      "author": "Murdoch, Iris"
+    },
+    {
+      "title": "The Green Man",
+      "author": "Amis, Kingsley"
+    },
+    {
+      "title": "Troubles",
+      "author": "Farrell, J.G."
+    },
+    {
+      "title": "Goalie’s Anxiety at the Penalty Kick",
+      "author": "Handke, Peter"
+    },
+    {
+      "title": "The Wild Boys",
+      "author": "Burroughs, William"
+    },
+    {
+      "title": "Dead Babies",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "Amateurs",
+      "author": "Barthelme, Donald"
+    },
+    {
+      "title": "Petals of Blood",
+      "author": "Ngugi wa Thiong'o"
+    },
+    {
+      "title": "The Safety Net",
+      "author": "Böll, Heinrich"
+    },
+    {
+      "title": "Queer",
+      "author": "Burroughs, William"
+    },
+    {
+      "title": "Billy Bathgate",
+      "author": "Doctorow, E.L."
+    },
+    {
+      "title": "A Disaffection",
+      "author": "Kelman, James"
+    },
+    {
+      "title": "Downriver",
+      "author": "Sinclair, Iain"
+    },
+    {
+      "title": "Time’s Arrow",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "The Heather Blazing",
+      "author": "Tóibín, Colm"
+    },
+    {
+      "title": "The House of Doctor Dee",
+      "author": "Ackroyd, Peter"
+    },
+    {
+      "title": "Felicia’s Journey",
+      "author": "Trevor, William"
+    },
+    {
+      "title": "The Information",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "Money to Burn",
+      "author": "Piglia, Ricardo"
+    },
+    {
+      "title": "Great Apes",
+      "author": "Self, Will"
+    },
+    {
+      "title": "Another World",
+      "author": "Barker, Pat"
+    },
+    {
+      "title": "Cloudsplitter",
+      "author": "Banks, Russell"
+    },
+    {
+      "title": "The Talk of the Town",
+      "author": "O'Hanlon, Ardal"
+    },
+    {
+      "title": "The Romantics",
+      "author": "Mishra, Pankaj"
+    },
+    {
+      "title": "Everything You Need",
+      "author": "Kennedy, A.L."
+    },
+    {
+      "title": "Small Remedies",
+      "author": "Deshpande, Shashi"
+    }
+  ],
+  "protectedFamiliarTitles": [
+    "The Thousand and One Nights",
+    "The Tale of the Bamboo Cutter",
+    "The Tale of Genji",
+    "Romance of the Three Kingdoms",
+    "The Water Margin",
+    "La Celestina",
+    "The Life of Lazarillo de Tormes",
+    "Gargantua and Pantagruel",
+    "The Lusiads",
+    "Monkey: Journey to the West",
+    "The Golden Ass",
+    "Don Quixote",
+    "The Travels of Persiles and Sigismunda",
+    "The Princess of Clèves",
+    "Oroonoko",
+    "Robinson Crusoe",
+    "Moll Flanders",
+    "Gulliver’s Travels",
+    "A Modest Proposal",
+    "Joseph Andrews",
+    "Pamela",
+    "Clarissa",
+    "Tom Jones",
+    "Peregrine Pickle",
+    "Candide",
+    "The History of Rasselas, Prince of Abissinia",
+    "Julie; or, the New Eloise",
+    "Émile; or, On Education",
+    "The Castle of Otranto",
+    "The Vicar of Wakefield",
+    "Tristram Shandy",
+    "A Sentimental Journey",
+    "Humphry Clinker",
+    "The Sorrows of Young Werther",
+    "Evelina",
+    "Reveries of a Solitary Walker",
+    "Dangerous Liaisons",
+    "Confessions",
+    "The 120 Days of Sodom",
+    "Justine (Sade, Marquis de)",
+    "The Mysteries of Udolpho",
+    "Wilhelm Meister’s Apprenticeship",
+    "Camilla",
+    "Jacques the Fatalist",
+    "The Nun",
+    "Castle Rackrent",
+    "Rameau’s Nephew",
+    "Elective Affinities",
+    "Michael Kohlhaas",
+    "Sense and Sensibility",
+    "Pride and Prejudice",
+    "Mansfield Park",
+    "Emma",
+    "Rob Roy",
+    "Frankenstein",
+    "Ivanhoe",
+    "Last of the Mohicans",
+    "The Red and the Black",
+    "The Hunchback of Notre Dame",
+    "Eugene Onegin",
+    "Eugénie Grandet",
+    "Père Goriot",
+    "The Nose",
+    "Oliver Twist",
+    "The Charterhouse of Parma",
+    "The Fall of the House of Usher",
+    "A Hero of Our Times",
+    "Dead Souls",
+    "Lost Illusions",
+    "The Pit and the Pendulum",
+    "The Three Musketeers",
+    "The Devil's Pool",
+    "The Count of Monte-Cristo",
+    "Jane Eyre",
+    "Vanity Fair",
+    "Wuthering Heights",
+    "The Tenant of Wildfell Hall",
+    "David Copperfield",
+    "The Scarlet Letter",
+    "Moby-Dick",
+    "The House of the Seven Gables",
+    "Cranford",
+    "Bleak House",
+    "North and South",
+    "Madame Bovary",
+    "Adam Bede",
+    "Oblomov",
+    "The Woman in White",
+    "The Mill on the Floss",
+    "Max Havelaar",
+    "Great Expectations",
+    "Silas Marner",
+    "Fathers and Sons",
+    "Les Misérables",
+    "Notes from the Underground",
+    "Uncle Silas",
+    "Alice’s Adventures in Wonderland",
+    "Journey to the Centre of the Earth",
+    "Crime and Punishment",
+    "The Last Chronicle of Barset",
+    "Thérèse Raquin",
+    "The Moonstone",
+    "Little Women",
+    "The Idiot",
+    "Phineas Finn",
+    "Sentimental Education",
+    "War and Peace",
+    "King Lear of the Steppes",
+    "Through the Looking Glass",
+    "Middlemarch",
+    "Spring Torrents",
+    "The Devils",
+    "In a Glass Darkly",
+    "Around the World in Eighty Days",
+    "Far from the Madding Crowd",
+    "Drunkard",
+    "Anna Karenina",
+    "The Red Room",
+    "Nana",
+    "The Portrait of a Lady",
+    "Bouvard and Pécuchet",
+    "Treasure Island",
+    "A Woman’s Life",
+    "The Death of Ivan Ilyich",
+    "Bel-Ami",
+    "The Adventures of Huckleberry Finn",
+    "Germinal",
+    "The Strange Case of Dr. Jekyll and Mr. Hyde",
+    "The People of Hemsö",
+    "Pierre and Jean",
+    "Hunger",
+    "By the Open Sea",
+    "La Bête Humaine",
+    "The Kreutzer Sonata",
+    "The Picture of Dorian Gray",
+    "Tess of the D’Urbervilles",
+    "New Grub Street",
+    "The Adventures of Sherlock Holmes",
+    "Jude the Obscure",
+    "The Time Machine",
+    "The Island of Dr. Moreau",
+    "Dracula",
+    "What Maisie Knew",
+    "The War of the Worlds",
+    "Kim",
+    "Buddenbrooks",
+    "The Hound of the Baskervilles",
+    "The Wings of the Dove",
+    "The Ambassadors",
+    "The Call of the Wild",
+    "The House of Mirth",
+    "Mother",
+    "A Room With a View",
+    "Howards End",
+    "Ethan Frome",
+    "Death in Venice",
+    "Sons and Lovers",
+    "The Rainbow",
+    "Of Human Bondage",
+    "The Good Soldier",
+    "A Portrait of the Artist as a Young Man",
+    "Growth of the Soil",
+    "Women in Love",
+    "The Age of Innocence",
+    "Crome Yellow",
+    "Ulysses",
+    "Siddhartha",
+    "Amok",
+    "A Passage to India",
+    "The Magic Mountain",
+    "The Professor’s House",
+    "The Artamonov Business",
+    "The Trial",
+    "The Great Gatsby",
+    "Mrs. Dalloway",
+    "The Making of Americans",
+    "The Murder of Roger Ackroyd",
+    "The Castle",
+    "The Sun Also Rises",
+    "Amerika",
+    "The Case of Sergeant Grischa",
+    "To The Lighthouse",
+    "Remembrance of Things Past",
+    "Steppenwolf",
+    "Decline and Fall",
+    "Parade’s End",
+    "Lady Chatterley’s Lover",
+    "Orlando",
+    "All Quiet on the Western Front",
+    "The Time of Indifference",
+    "A Farewell to Arms",
+    "The Maltese Falcon",
+    "Monica",
+    "The Waves",
+    "The Thin Man",
+    "Journey to the End of the Night",
+    "The Radetzky March",
+    "Brave New World",
+    "Man's Fate",
+    "The Autobiography of Alice B. Toklas",
+    "Call it Sleep",
+    "Thank You, Jeeves",
+    "Tender is the Night",
+    "Tropic of Cancer",
+    "The Bells of Basel",
+    "Absalom, Absalom!",
+    "War with the Newts",
+    "Keep the Aspidistra Flying",
+    "Eyeless in Gaza",
+    "Out of Africa",
+    "The Blind Owl",
+    "The Hobbit",
+    "Of Mice and Men",
+    "Murphy",
+    "Brighton Rock",
+    "Rebecca",
+    "The Grapes of Wrath",
+    "Good Morning, Midnight",
+    "At Swim-Two-Birds",
+    "Finnegans Wake",
+    "Native Son",
+    "The Tartar Steppe",
+    "The Power and the Glory",
+    "For Whom the Bell Tolls",
+    "The Living and the Dead",
+    "The Harvesters",
+    "The Outsider",
+    "Chess Story",
+    "The Glass Bead Game",
+    "Joseph and His Brothers",
+    "The Little Prince",
+    "Dangling Man",
+    "The Razor’s Edge",
+    "Animal Farm",
+    "Brideshead Revisited",
+    "The Path to the Nest of Spiders",
+    "Under the Volcano",
+    "If This Is a Man",
+    "The Plague",
+    "Doctor Faustus",
+    "Midaq Alley",
+    "Journey to the Alcarria",
+    "Disobedience",
+    "Nineteen Eighty-Four",
+    "I, Robot",
+    "The Grass is Singing",
+    "A Town Like Alice",
+    "The Moon and the Bonfires",
+    "The End of the Affair",
+    "Molloy",
+    "The Rebel",
+    "The Catcher in the Rye",
+    "Foundation",
+    "Malone Dies",
+    "Day of the Triffids",
+    "The Hive",
+    "The Old Man and the Sea",
+    "Invisible Man",
+    "A Thousand Cranes",
+    "Go Tell It on the Mountain",
+    "A Ghost at Noon (aka Contempt)",
+    "Lord of the Flies",
+    "Bonjour Tristesse",
+    "The Sound of Waves",
+    "The Recognitions",
+    "The Burning Plain",
+    "The Quiet American",
+    "The Tree of Man",
+    "Lolita",
+    "The Talented Mr. Ripley",
+    "The Lord of the Rings",
+    "Giovanni’s Room",
+    "Doctor Zhivago",
+    "Pnin",
+    "On the Road",
+    "The Midwich Cuckoos",
+    "Voss",
+    "Things Fall Apart",
+    "Breakfast at Tiffany’s",
+    "Rabbit, Run",
+    "To Kill a Mockingbird",
+    "The Country Girls",
+    "Catch-22",
+    "Solaris",
+    "The Prime of Miss Jean Brodie",
+    "Franny and Zooey",
+    "No One Writes to the Colonel",
+    "Girl With Green Eyes",
+    "Labyrinths",
+    "The Golden Notebook",
+    "Pale Fire",
+    "One Flew Over the Cuckoo’s Nest",
+    "One Day in the Life of Ivan Denisovich",
+    "The Girls of Slender Means",
+    "The Spy Who Came in from the Cold",
+    "Cat's Cradle",
+    "V.",
+    "Herzog",
+    "Arrow of God",
+    "Sometimes a Great Notion",
+    "The Passion According to G.H.",
+    "Things: A Story of the Sixties",
+    "The Crying of Lot 49",
+    "The Magus",
+    "In Cold Blood",
+    "The Master and Margarita",
+    "Wide Sargasso Sea",
+    "The Third Policeman",
+    "Miramar",
+    "Pilgrimage",
+    "One Hundred Years of Solitude",
+    "Do Androids Dream of Electric Sheep?",
+    "Cancer Ward",
+    "The First Circle",
+    "A Void",
+    "Them",
+    "Ada",
+    "The Godfather",
+    "Portnoy’s Complaint",
+    "The French Lieutenant’s Woman",
+    "Slaughterhouse Five",
+    "The Bluest Eye",
+    "The Sea of Fertility",
+    "Rabbit Redux",
+    "Lives of Girls and Women",
+    "In A Free State",
+    "Surfacing",
+    "The Twilight Years",
+    "Invisible Cities",
+    "Gravity’s Rainbow",
+    "The Honorary Consul",
+    "Crash",
+    "The Castle of Crossed Destinies",
+    "Fear of Flying",
+    "The Dispossessed",
+    "Dusklands",
+    "Humboldt’s Gift",
+    "W, or the Memory of Childhood",
+    "The Autumn of the Patriarch",
+    "Almost Transparent Blue",
+    "In the Heart of the Country",
+    "The Hour of the Star",
+    "Song of Solomon",
+    "The Shining",
+    "Delta of Venus",
+    "The Beggar Maid",
+    "Life: A User’s Manual",
+    "The Virgin in the Garden",
+    "The Cement Garden",
+    "Hitchhiker’s Guide to the Galaxy",
+    "If On a Winter’s Night a Traveler",
+    "A Bend in the River",
+    "The Book of Laughter and Forgetting",
+    "Smiley’s People",
+    "The Name of the Rose",
+    "Rituals",
+    "Broken April",
+    "Midnight’s Children",
+    "Waiting for the Barbarians",
+    "Rabbit is Rich",
+    "The House of the Spirits",
+    "A Pale View of Hills",
+    "If Not Now, When?",
+    "The Book of Disquiet",
+    "Baltasar and Blimunda",
+    "The Sorrow of Belgium",
+    "The Piano Teacher",
+    "The Life and Times of Michael K",
+    "Waterland",
+    "La Brava",
+    "Shame",
+    "Nights at the Circus",
+    "The Wasp Factory",
+    "The Year of the Death of Ricardo Reis",
+    "Empire of the Sun",
+    "The Unbearable Lightness of Being",
+    "White Noise",
+    "The Handmaid’s Tale",
+    "Perfume",
+    "Blood Meridian",
+    "The Cider House Rules",
+    "Love in the Time of Cholera",
+    "The Drowned and the Saved",
+    "An Artist of the Floating World",
+    "Enigma of Arrival",
+    "The Pigeon",
+    "Of Love and Shadows",
+    "Beloved",
+    "The New York Trilogy",
+    "Dirk Gently’s Holistic Detective Agency",
+    "Oscar and Lucinda",
+    "The Swimming Pool Library",
+    "The Satanic Verses",
+    "Foucault’s Pendulum",
+    "A Prayer for Owen Meany",
+    "The History of the Siege of Lisbon",
+    "Remains of the Day",
+    "Moon Palace",
+    "Sexing the Cherry",
+    "The Buddha of Suburbia",
+    "The Things They Carried",
+    "Get Shorty",
+    "American Psycho",
+    "Mao II",
+    "Written on the Body",
+    "The Crow Road",
+    "The English Patient",
+    "All the Pretty Horses",
+    "The Discovery of Heaven",
+    "The Secret History",
+    "Captain Corelli’s Mandolin",
+    "The Wind-Up Bird Chronicle",
+    "A Fine Balance",
+    "The Reader",
+    "The Unconsoled",
+    "Alias Grace",
+    "The God of Small Things",
+    "Underworld",
+    "The Hours",
+    "All Souls Day",
+    "Disgrace",
+    "The Human Stain",
+    "Spring Flowers, Spring Frost",
+    "Atonement",
+    "The Corrections",
+    "Snow",
+    "The Successor",
+    "Cloud Atlas",
+    "The Sea",
+    "The Line of Beauty",
+    "Against the Day",
+    "Half of a Yellow Sun",
+    "Home",
+    "The Children's Book",
+    "The History of Love",
+    "1Q84",
+    "Cain",
+    "Freedom",
+    "Nemesis",
+    "The Art of War",
+    "Meditations",
+    "The Republic",
+    "The Prince",
+    "On Liberty",
+    "Common Sense",
+    "The Wealth of Nations",
+    "The Federalist Papers",
+    "The Origin of Species",
+    "The Descent of Man",
+    "The Voyage of the Beagle",
+    "A Brief History of Time",
+    "Cosmos",
+    "Pale Blue Dot",
+    "The Demon-Haunted World",
+    "The Selfish Gene",
+    "Silent Spring",
+    "A Sand County Almanac",
+    "The Immense Journey",
+    "Pilgrim at Tinker Creek",
+    "Braiding Sweetgrass",
+    "Gathering Moss",
+    "The Hidden Life of Trees",
+    "The Soul of an Octopus",
+    "An Immense World",
+    "The Book of Delights",
+    "The Comfort Book",
+    "The Anthropocene Reviewed",
+    "The Art of Stillness",
+    "A Field Guide to Getting Lost",
+    "The Faraway Nearby",
+    "A Walk in the Woods",
+    "Notes from a Small Island",
+    "At Home",
+    "The Body",
+    "The Library Book",
+    "The Orchid Thief",
+    "The Feather Thief",
+    "The Hare with Amber Eyes",
+    "84, Charing Cross Road",
+    "The Year of Magical Thinking",
+    "Just Kids",
+    "Educated",
+    "Becoming",
+    "Born a Crime",
+    "The Glass Castle",
+    "When Breath Becomes Air",
+    "The Man Who Mistook His Wife for a Hat",
+    "Musicophilia",
+    "Awakenings",
+    "The Gift of Therapy",
+    "Man’s Search for Meaning",
+    "The Art of Loving",
+    "The Road Less Traveled",
+    "The Uses of Enchantment",
+    "The Power of Myth",
+    "The Hero with a Thousand Faces",
+    "A Room of One’s Own",
+    "The Second Sex",
+    "Ways of Seeing",
+    "On Photography",
+    "Camera Lucida",
+    "The Elements of Style",
+    "On Writing",
+    "Bird by Bird",
+    "Writing Down the Bones",
+    "The Artist’s Way",
+    "Big Magic",
+    "A Swim in a Pond in the Rain",
+    "The Writing Life",
+    "The Art of Memoir",
+    "The Creative Habit",
+    "Letters to a Young Poet",
+    "The Poetry Handbook",
+    "The Lives of a Cell",
+    "The Gene",
+    "The Emperor of All Maladies",
+    "The Immortal Life of Henrietta Lacks",
+    "Entangled Life",
+    "The Order of Time",
+    "Aesop’s Fables",
+    "Metamorphoses",
+    "The Pilgrim’s Progress",
+    "A Tale of a Tub",
+    "Roxana",
+    "Roderick Random",
+    "Amelia",
+    "Cecilia",
+    "The Absentee",
+    "Ormond",
+    "Persuasion",
+    "Northanger Abbey",
+    "The Monastery",
+    "The Life and Adventures of Nicholas Nickleby",
+    "A Christmas Carol",
+    "Martin Chuzzlewit",
+    "The Purloined Letter",
+    "Queen Margot",
+    "Agnes Grey",
+    "Mary Barton",
+    "Shirley",
+    "The Blithedale Romance",
+    "Villette",
+    "Hard Times",
+    "A Tale of Two Cities",
+    "Castle Richmond",
+    "On the Eve",
+    "The Marble Faun",
+    "Our Mutual Friend",
+    "He Knew He Was Right",
+    "The Temptation of Saint Anthony",
+    "The Hand of Ethelberta",
+    "Daniel Deronda",
+    "Virgin Soil",
+    "Return of the Native",
+    "The Brothers Karamazov",
+    "Kidnapped",
+    "The Mayor of Casterbridge",
+    "The Woodlanders",
+    "The Master of Ballantrae",
+    "Born in Exile",
+    "The Invisible Man",
+    "The Turn of the Screw",
+    "The Golden Bowl",
+    "Where Angels Fear to Tread",
+    "The Iron Heel",
+    "Tono-Bungay",
+    "Martin Eden",
+    "Three Lives",
+    "Rosshalde",
+    "The Voyage Out",
+    "Bunner Sisters",
+    "Summer",
+    "Night and Day",
+    "The Fox",
+    "Aaron’s Rod",
+    "The Glimpses of the Moon",
+    "Jacob’s Room",
+    "The Garden Party",
+    "Antic Hay",
+    "Billy Budd, Foretopman",
+    "The Plumed Serpent",
+    "Quartet",
+    "The Sound and the Fury",
+    "The Red Harvest",
+    "Vile Bodies",
+    "Cakes and Ale",
+    "The Glass Key",
+    "A Handful of Dust",
+    "Threepenny Novel",
+    "Burmese Days",
+    "England Made Me",
+    "To Have and Have Not",
+    "The Years",
+    "Coming Up for Air",
+    "Tropic of Capricorn",
+    "The Hamlet",
+    "Between the Acts",
+    "The Poor Mouth",
+    "Go Down, Moses",
+    "Ficciones",
+    "Cannery Row",
+    "The Victim",
+    "The Heart of the Matter",
+    "The Third Man",
+    "The Adventures of Augie March",
+    "Watt",
+    "The Unnamable",
+    "Seize the Day",
+    "Memento Mori",
+    "Henderson the Rain King",
+    "Our Ancestors",
+    "How It Is",
+    "The Drowned World",
+    "The Collector",
+    "God Bless You, Mr. Rosewater",
+    "August is a Wicked Month",
+    "A Man Asleep",
+    "The Joke",
+    "Chocky",
+    "Dark as the Grave Wherein My Friend is Laid",
+    "The Atrocity Exhibition",
+    "Mercier and Camier",
+    "The Driver’s Seat",
+    "The Breast",
+    "Sula",
+    "Breakfast of Champions",
+    "Tinker Tailor Soldier Spy",
+    "High Rise",
+    "Grimus",
+    "Ratner’s Star",
+    "The Passion of New Eve",
+    "The World According to Garp",
+    "Shikasta",
+    "City Primeval",
+    "Rites of Passage",
+    "The Names",
+    "The Comfort of Strangers",
+    "The Newton Letter",
+    "The Diary of Jane Somers",
+    "Worstward Ho",
+    "Less Than Zero",
+    "A Maggot",
+    "Oranges Are Not the Only Fruit",
+    "Foe",
+    "Marya",
+    "The Passion",
+    "The Long Dark Teatime of the Soul",
+    "The Child in Time",
+    "The Player of Games",
+    "Libra",
+    "Cat’s Eye",
+    "The Book of Evidence",
+    "A Home at the End of the World",
+    "Possession",
+    "The Music of Chance",
+    "Wise Children",
+    "Señor Vivo and the Coca Lord",
+    "Vineland",
+    "Black Dogs",
+    "Black Water",
+    "Jazz",
+    "The Robber Bride",
+    "Complicity",
+    "Operation Shylock",
+    "Trainspotting",
+    "The Master of Petersburg",
+    "The Folding Star",
+    "Mr. Vertigo",
+    "Sabbath’s Theater",
+    "The Moor’s Last Sigh",
+    "Cocaine Nights",
+    "The Untouchable",
+    "American Pastoral",
+    "Mason & Dixon",
+    "Jack Maggs",
+    "Enduring Love",
+    "Glamorama",
+    "Amsterdam",
+    "Intimacy",
+    "Sputnik Sweetheart",
+    "The Ground Beneath Her Feet",
+    "Timbuktu",
+    "Pastoralia",
+    "Blonde",
+    "Super-Cannes",
+    "Ignorance",
+    "After the Quake",
+    "The Blind Assassin"
+  ],
+  "checkedOutTitles": [
+    "A Winter by the Sea",
+    "The Sunday Baker",
+    "The Paper Boat",
+    "The Violet Notebook",
+    "The Conquest of New Spain",
+    "Uncle Tom’s Cabin",
+    "Indian Summer",
+    "Maldoror",
+    "King Solomon’s Mines",
+    "Dom Casmurro",
+    "The Ragged Trousered Philanthropists",
+    "The Home and the World",
+    "The Forest of the Hanged",
+    "The Counterfeiters",
+    "Retreat Without Song",
+    "Auto-da-Fé",
+    "Nausea",
+    "Froth on the Daydream",
+    "This Way for the Gas, Ladies and Gentlemen",
+    "The Case of Comrade Tulayev",
+    "The 13 Clocks",
+    "The Go-Between",
+    "The Mandarins",
+    "Justine (Durrell, Lawrence)",
+    "The Bell",
+    "The Leopard",
+    "The Tin Drum",
+    "The Magician of Lublin",
+    "Memoirs of a Peasant Boy",
+    "Death and the Dervish",
+    "The Cathedral",
+    "Belle du Seigneur",
+    "Play It As It Lays",
+    "The Diviners",
+    "A Dance to the Music of Time",
+    "The Singapore Grip",
+    "Lanark: A Life in Four Books",
+    "The Witness",
+    "Anagrams",
+    "The Great Indian Novel",
+    "The Daughter",
+    "The Butcher Boy",
+    "Possessing the Secret of Joy",
+    "What a Carve Up!",
+    "The Clay Machine-Gun",
+    "Silk",
+    "The Poisonwood Bible",
+    "Savage Detectives",
+    "Bartleby and Co.",
+    "The Feast of the Goat",
+    "Platform",
+    "The Master"
+  ],
+  "allOriginalTitlesRetained": true
+}

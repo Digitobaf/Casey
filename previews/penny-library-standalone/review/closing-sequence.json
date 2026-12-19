@@ -1,0 +1,46 @@
+{
+  "firstSequenceActuallyPlaysInFullWithoutOverlap": true,
+  "closingSequences": [
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 a.mp3"
+    ],
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 b.mp3"
+    ],
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 c.mp3"
+    ],
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 d.mp3"
+    ],
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 e.mp3"
+    ],
+    [
+      "close 1.mp3",
+      "close 2.mp3",
+      "close 3 a.mp3"
+    ]
+  ],
+  "fiveFinalClipsRotateThenWrap": true,
+  "cursorPersistsAcrossNewDayAndReload": true,
+  "reloadDuringClosingDoesNotReplay": true,
+  "newDayAndMuteCancelRemainingPhases": true,
+  "stampHasNoPaperBounceOrSceneShift": true,
+  "endTotalsAreOnTerminalWithNoWindowPopup": true,
+  "teaHasVisibleContactShadow": true,
+  "eveningViewVisibleThroughPanes": true,
+  "doorsAndTeaClearOnNewDay": true,
+  "originalBoothUnchanged": true,
+  "pageErrors": []
+}

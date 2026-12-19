@@ -1,0 +1,37 @@
+{
+  "path": "assets/apps/gratitude-farm/farm.js",
+  "changes": [
+    {
+      "before": "let loadedJournal=false,reviewRecord=null;",
+      "after": "let loadedJournal=false,reviewRecord=null,deleteDayId=null;"
+    },
+    {
+      "before": "function openDiary(){if(!FarmActors.status().ready)return;if(phase==='title')enterFarm();returnStage=stage;reviewRecord=null;diaryScroll=0;viewIndex=Math.max(0,book.entries.length-1);stage='viewDiary';input.blur();input.hidden=true;keys.clear();route=[];farmer.moving=false;updateControls();}",
+      "after": "function openDiary(){if(!FarmActors.status().ready)return;if(phase==='title')enterFarm();returnStage=stage;reviewRecord=null;deleteDayId=null;diaryScroll=0;viewIndex=Math.max(0,book.entries.length-1);stage='viewDiary';input.blur();input.hidden=true;keys.clear();route=[];farmer.moving=false;updateControls();diaryHelp();canvas.focus();}"
+    },
+    {
+      "before": "function closeDiary(){reviewRecord=null;stage=returnStage;input.hidden=stage!=='joy';updateControls();canvas.focus();}",
+      "after": "function closeDiary(){reviewRecord=null;deleteDayId=null;stage=returnStage;input.hidden=stage!=='joy';updateControls();canvas.focus();}"
+    },
+    {
+      "before": " function diaryMenu(){",
+      "after": " function diaryHelp(){setHelp(reviewRecord?'Review today: Up/Down to scroll. Esc returns.':'Diary: Left/Right for days, Up/Down to scroll. Delete removes the viewed saved day; Esc returns.');}\n function requestDeleteDay(){\n  const record=!reviewRecord&&book.entries[viewIndex];if(!record)return;\n  deleteDayId=record.id;setHelp('Delete '+record.date+'? Enter deletes this saved day; Esc keeps it.');\n }\n function deleteViewedDay(){\n  if(!deleteDayId||reviewRecord)return;const id=deleteDayId,record=book.entries.find(e=>e.id===id);deleteDayId=null;if(!record)return;\n  const previous=book,resetDraft=book.draft?.id===id,entries=book.entries.filter(e=>e.id!==id);book={...book,entries};\n  if(book.lastEntryId===id){if(entries.length)book.lastEntryId=entries.at(-1).id;else delete book.lastEntryId;}\n  // A deleted completed day must not return through its matching saved draft.\n  // A separate unfinished draft is retained exactly as it was.\n  if(resetDraft)book.draft={id:Date.now().toString(36),date:today(),joys:['','',''],done:[false,false,false]};\n  try{persist();}catch{book=previous;saveError='Could not delete. Your saved day is still here.';setHelp(saveError);return;}\n  if(savedEntry?.id===id)savedEntry=null;\n  if(resetDraft){joys=['','',''];joyIndex=0;input.value='';if(returnStage==='diaryMenu')returnStage='joy';}\n  viewIndex=Math.max(0,Math.min(viewIndex,entries.length-1));diaryScroll=0;saveError='';setHelp('Day deleted. Left/Right: days. Esc: return.');updateControls();\n }\n function diaryMenu(){"
+    },
+    {
+      "before": "text('Left/Right: days  Up/Down: scroll',26,249);text('Esc: return',26,261);",
+      "after": "text('Left/Right: days  Up/Down: scroll',26,249);text(record&&!reviewRecord?'Delete: remove day   Esc: return':'Esc: return',26,261);\n  if(deleteDayId){g.fillStyle='rgba(0,0,0,.35)';g.fillRect(0,0,W,H);panel(30,86,324,106);text('Delete '+record.date+'?',44,98);text('Removes all three saved joys.',44,120);text('Enter: delete this day',44,146);text('Esc: keep this day',44,168);}"
+    },
+    {
+      "before": "if(stage==='viewDiary'){closeDiary();return;}if(scene==='spring')return;",
+      "after": "if(stage==='viewDiary'){if(deleteDayId){deleteDayId=null;diaryHelp();}else closeDiary();return;}if(scene==='spring')return;"
+    },
+    {
+      "before": "if(stage==='viewDiary'){if(e.key==='ArrowLeft'){viewIndex=Math.max(0,viewIndex-1);diaryScroll=0;}else if(e.key==='ArrowRight'){viewIndex=Math.min(book.entries.length-1,viewIndex+1);diaryScroll=0;}else if(e.key==='ArrowUp')diaryScroll=Math.max(0,diaryScroll-1);else if(e.key==='ArrowDown')diaryScroll++;else if(e.key==='Escape'||e.key==='Enter')closeDiary();else return;e.preventDefault();e.stopImmediatePropagation();return;}",
+      "after": "if(stage==='viewDiary'){\n   if(e.isComposing||e.target.closest?.('input,textarea,[contenteditable=\"true\"]'))return;\n   if(e.target!==canvas&&e.key!=='Escape')return;\n   if(deleteDayId){if(e.key==='Escape'){deleteDayId=null;diaryHelp();}else if(e.key==='Enter'&&!e.repeat&&!e.ctrlKey&&!e.altKey&&!e.metaKey)deleteViewedDay();}\n   else if(e.key==='Delete'&&!e.repeat&&!e.ctrlKey&&!e.altKey&&!e.metaKey)requestDeleteDay();\n   else if(e.key==='ArrowLeft'){viewIndex=Math.max(0,viewIndex-1);diaryScroll=0;diaryHelp();}\n   else if(e.key==='ArrowRight'){viewIndex=Math.max(0,Math.min(book.entries.length-1,viewIndex+1));diaryScroll=0;diaryHelp();}\n   else if(e.key==='ArrowUp')diaryScroll=Math.max(0,diaryScroll-1);\n   else if(e.key==='ArrowDown')diaryScroll++;\n   else if(e.key==='Escape'||e.key==='Enter')closeDiary();else return;\n   e.preventDefault();e.stopImmediatePropagation();return;\n  }"
+    },
+    {
+      "before": "savedEntry:savedEntry?.id||null,",
+      "after": "savedEntry:savedEntry?.id||null,diaryView:{entryId:stage==='viewDiary'&&!reviewRecord?book.entries[viewIndex]?.id||null:null,confirmingDelete:deleteDayId},"
+    }
+  ]
+}

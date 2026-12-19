@@ -1,0 +1,23 @@
+{
+  "baseCommit": "b3b0db404cb6755a62f1a1abc17254b9a893b31a",
+  "scope": "Append one shared delivery correction to ATTENTIVE_REPLY_INSTRUCTION in the actual installed character-voice.mjs; no replacement profiles or helper.",
+  "tests": {
+    "command": "node --test aim-local/characters.test.mjs tools/aim-direct-reactions.test.mjs tools/patch-character-voice.test.mjs",
+    "passed": 13,
+    "failed": 0,
+    "bothCharacterPromptsContainCorrectionAfterProfileExamples": true,
+    "conversationHistoryUnchanged": true,
+    "distinctCharacterVoicesRetained": true,
+    "newerVoiceEditsBOMAndCRLFPreserved": true,
+    "serverTavilyProfilesPrivateFilesUnchanged": true,
+    "backupsAndIdempotence": true,
+    "unrecognizedLayoutsAndInvalidSyntaxRefusedBeforeWrites": true,
+    "packagedCLIInstallVerified": true
+  },
+  "sharedAssetAndPackageVerification": "python tools/build-caseys-room.py --base b3b0db404cb6755a62f1a1abc17254b9a893b31a passed; generic ZIPs restored, not delivered",
+  "liveModelRequests": 0,
+  "delivery": {
+    "bytes": 2799,
+    "sha256": "3a11a6f35766c999d882440b9a08d89a7338609a4b8b83b8273f78a5927245e6"
+  }
+}

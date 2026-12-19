@@ -1,0 +1,28 @@
+{
+  "catalogTitles": 1001,
+  "missingTitles": 334,
+  "totalDistinctTitles": 1335,
+  "familiarBooksAvailable": [
+    "The Art of War",
+    "A Brief History of Time",
+    "The Little Prince",
+    "To Kill a Mockingbird",
+    "Less Than Zero",
+    "Vanity Fair",
+    "The Tale of Genji",
+    "The Lord of the Rings"
+  ],
+  "promotedTitles": 282,
+  "originalTitlePoolRetained": true,
+  "over500HistoricalTitlesSurviveSixNewDaysAndReloads": true,
+  "staleSaveCannotEraseIndependentTitleHistory": true,
+  "queuedDuplicatesRepairedBeforeArrival": true,
+  "waitingRequestChecksSharedServedHistory": true,
+  "activeDraftAndIdentityPreserved": true,
+  "deniedPatronGetsAvailableBookNextVisit": true,
+  "alreadyQueuedUnluckyPatronRequestsRepaired": true,
+  "unrelatedStorageRetained": true,
+  "pageErrors": [],
+  "legacyUpgradeKeepsActiveDraftAndRefreshesUnseenQueue": true,
+  "openViewsMergeTitleHistoryWithoutEventLoop": true
+}

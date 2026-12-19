@@ -1,0 +1,10 @@
+{
+  "middleSideBricksDragAboveTopBorder": true,
+  "emptyMiddleOfBoothAlsoDragsWindow": true,
+  "titleCanBeFullyHidden": true,
+  "canDragBackDown": true,
+  "typingAndSlipDraggingRemainSeparate": true,
+  "sameLiveGameAndDraftPreserved": true,
+  "negativePositionAndDraftSurviveReload": true,
+  "pageErrors": []
+}

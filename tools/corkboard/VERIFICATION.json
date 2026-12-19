@@ -1,0 +1,224 @@
+{
+  "baseCommit": "103689fed38bc25312b8fc86a220ea307f201f5c",
+  "approvedDecorations": 45,
+  "boardOnlyWidget": true,
+  "protectedSourceFilesByteIdentical": [
+    "Caseys-Room-with-Mood-Ring.html",
+    "assets/apps/lara-pet.js",
+    "assets/apps/lara-pet.css",
+    "assets/apps/lara-manifest.json",
+    "assets/apps/simpom/player.js",
+    "assets/apps/simpom/objects.js",
+    "assets/apps/simpom/behaviors.js",
+    "assets/apps/tamascape.html",
+    "assets/apps/automaton.js",
+    "aim-local/server.mjs"
+  ],
+  "loaderAppendOnly": true,
+  "allPreviousManifestRecordsRetained": true,
+  "boardChecks": {
+    "desktopScale": 1,
+    "actualMultiFilePicker": true,
+    "explorerDrop": true,
+    "originalPngJpegGifBlobsPreserved": true,
+    "photoTransparency": true,
+    "automaticPushpins": true,
+    "freeOverlapAndBringToFront": true,
+    "shelfCyclesFiveColors": true,
+    "chosenPostItColorAndText": true,
+    "placedPostItRightClickDeletes": true,
+    "aspectLockedResize": true,
+    "fiveDegreeWheelRotation": true,
+    "rotationHandleAndShiftSnap": true,
+    "redAndBlueCerealDesignsDistinct": true,
+    "specialPinPopOncePerDrop": true,
+    "returnToCeramicHouseDeletes": true,
+    "mute": true,
+    "exactReloadPersistence": true,
+    "taskbarMinimizeReopenAndClose": true,
+    "boardOnlyWithoutWindowChrome": true,
+    "frameContextMenuControls": true,
+    "localWebcomicFont": true,
+    "clearCancelAndConfirm": true,
+    "clearRemovesImageBlobs": true,
+    "otherStorageSentinelRetained": true,
+    "pageErrors": []
+  },
+  "scaledBoardChecks": {
+    "desktopScale": 0.72,
+    "actualMultiFilePicker": true,
+    "explorerDrop": true,
+    "originalPngJpegGifBlobsPreserved": true,
+    "photoTransparency": true,
+    "automaticPushpins": true,
+    "freeOverlapAndBringToFront": true,
+    "shelfCyclesFiveColors": true,
+    "chosenPostItColorAndText": true,
+    "placedPostItRightClickDeletes": true,
+    "aspectLockedResize": true,
+    "fiveDegreeWheelRotation": true,
+    "rotationHandleAndShiftSnap": true,
+    "redAndBlueCerealDesignsDistinct": true,
+    "specialPinPopOncePerDrop": true,
+    "returnToCeramicHouseDeletes": true,
+    "mute": true,
+    "exactReloadPersistence": true,
+    "taskbarMinimizeReopenAndClose": true,
+    "boardOnlyWithoutWindowChrome": true,
+    "frameContextMenuControls": true,
+    "localWebcomicFont": true,
+    "clearCancelAndConfirm": true,
+    "clearRemovesImageBlobs": true,
+    "otherStorageSentinelRetained": true,
+    "pageErrors": []
+  },
+  "widgetChecks": {
+    "noWindowChrome": true,
+    "transparentRootOutsideArtwork": true,
+    "woodFrameDragsWidget": true,
+    "cornerResizesProportionally": true,
+    "resizeKeepsTopLeftAnchored": true,
+    "longPostItTextFits": true,
+    "widgetGeometryAndTextSurviveReload": true,
+    "pageErrors": []
+  },
+  "otherPrograms": {
+    "programs": [
+      {
+        "program": "Dog-Eared",
+        "openedRoots": [
+          "caseyDogEared"
+        ]
+      },
+      {
+        "program": "Lamplight Write",
+        "openedRoots": [
+          "wp",
+          "modal",
+          "dLib"
+        ]
+      },
+      {
+        "program": "My First Digital Diary",
+        "openedRoots": [
+          "caseyDiary"
+        ]
+      },
+      {
+        "program": "AOL Instant Messenger",
+        "openedRoots": [
+          "caseyAIM"
+        ]
+      },
+      {
+        "program": "Bonbons",
+        "openedRoots": [
+          "caseyBonbons"
+        ]
+      },
+      {
+        "program": "Ruskin",
+        "openedRoots": [
+          "caseyRuskin"
+        ]
+      },
+      {
+        "program": "Mood Ring",
+        "openedRoots": [
+          "caseyMoodRing"
+        ]
+      },
+      {
+        "program": "JellyFM",
+        "openedRoots": [
+          "caseyRadio"
+        ]
+      },
+      {
+        "program": "Crystal Ball",
+        "openedRoots": [
+          "caseyCrystalBall"
+        ]
+      },
+      {
+        "program": "Automaton",
+        "openedRoots": [
+          "caseyAutomaton"
+        ]
+      },
+      {
+        "program": "mGBA",
+        "openedRoots": [
+          "caseyGBA"
+        ]
+      },
+      {
+        "program": "Fridge Poetry",
+        "openedRoots": [
+          "caseyFridgePoetry"
+        ]
+      },
+      {
+        "program": "Elsewhere",
+        "openedRoots": [
+          "caseyWeatherDial"
+        ]
+      },
+      {
+        "program": "Typewriter",
+        "openedRoots": [
+          "caseyTypewriter"
+        ]
+      },
+      {
+        "program": "TamaScape",
+        "openedRoots": [
+          "caseyTamaScape"
+        ]
+      },
+      {
+        "program": "SimPom",
+        "openedRoots": [
+          "caseySimPom"
+        ]
+      },
+      {
+        "program": "Lara",
+        "openedRoots": [
+          "caseyLara"
+        ]
+      }
+    ],
+    "corkBoardReopens": true,
+    "pageErrors": [],
+    "noMessagesSent": true
+  },
+  "installer": {
+    "allHtmlIncludingProtectedMainByteIdentical": true,
+    "otherProgramsAndPrivateFilesUnchanged": true,
+    "newerLoaderBytesPreserved": true,
+    "allPreviousMediaRecordsPreserved": true,
+    "allPayloadAndLocalFontHashesVerified": true,
+    "corruptArtworkRejectedBeforeWrites": true,
+    "wrongFontRejectedBeforeWrites": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true,
+    "newerBoardCodePreserved": true,
+    "publicKitHasNoFontBinary": true,
+    "windowsZipPickerReviewedButNotExecutedOnLinux": true
+  },
+  "artwork": {
+    "all45DecorationsPresent": true,
+    "nonwhiteBearsOnly": true,
+    "independentCompleteCutoutsWithoutAdjacentFragments": true,
+    "allApprovedPngBytesUnchanged": true,
+    "exactFinalBoardPng": true,
+    "allMediaHashesVerified": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 103689fed38bc25312b8fc86a220ea307f201f5c passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 20091277,
+    "sha256": "b2a3004cb743168e0ad539d65fcc890bb57f2e1c69445f41047c706773755e2f",
+    "includesFontBinary": false
+  }
+}

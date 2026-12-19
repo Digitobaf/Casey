@@ -1,0 +1,26 @@
+{
+  "originalBoothRestoredWithoutRadio": true,
+  "tenTransparentBookCutouts": true,
+  "bookScaleRelativeToBell": 2,
+  "terminalAndCrankOccludeBookPixels": true,
+  "bookBehindTerminalOnLedgeThenClippedInsideWindow": true,
+  "bookLeavesWithPatronAtSamePace": true,
+  "tenApprovedBooksCycleInOrder": true,
+  "denialsDoNotProduceOrConsumeBooks": true,
+  "bookSequenceWrapsOnNextDay": true,
+  "reloadDuringHandoffDoesNotRepeatPaymentOrBook": true,
+  "slipWaitsForPatronArrival": true,
+  "backslashRingsBellWithoutTypingCharacter": true,
+  "rightShiftStampsOnlyWhenApprovalReady": true,
+  "clickPatronCorrectsTypoAndResetsStaleLookup": true,
+  "correctedCardPersists": true,
+  "genuineUnknownStaysUnknown": true,
+  "generatedRequestDistribution": {
+    "count": 10000,
+    "unknown": 2513,
+    "typos": 772,
+    "repairable": true,
+    "fraction": 0.2513
+  },
+  "pageErrors": []
+}

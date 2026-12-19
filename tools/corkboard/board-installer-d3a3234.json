@@ -1,0 +1,11 @@
+{
+  "baseCommit": "d3a3234b744403d98463a1bd56e5e31b957efd8e",
+  "onlyBoardCodeConfigAndSuppliedMediaInstalled": true,
+  "onlyNewMediaRecordsMerged": true,
+  "fontLoaderHtmlOtherAppsAndPrivateFilesPreserved": true,
+  "corruptPayloadRejectedBeforeWrites": true,
+  "failedWritesRolledBack": true,
+  "idempotent": true,
+  "unknownLocalCodePreserved": true,
+  "noFontOrExistingArtworkInKit": true
+}

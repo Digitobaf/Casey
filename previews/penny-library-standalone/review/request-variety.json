@@ -1,0 +1,21 @@
+{
+  "cardNumberOrFullNameUsesSameCardStatus": true,
+  "wrongNameRejected": true,
+  "nameDraftSurvivesReload": true,
+  "approvalAfterNameLookup": true,
+  "expiredCardCanRenewAfterNameLookup": true,
+  "invalidCardNotMadeValidByName": true,
+  "thirtyDenialsProduceUniqueReplacementRequests": true,
+  "newDayExcludesRecentTitleHistory": true,
+  "historySurvivesReload": true,
+  "legacyUnseenDuplicatesRepairedWithoutChangingActiveDraft": true,
+  "generatedRequests": {
+    "unique": true,
+    "count": 5000,
+    "unknown": 1299,
+    "rate": 0.2598,
+    "missingPool": 334,
+    "catalog": 1001
+  },
+  "pageErrors": []
+}

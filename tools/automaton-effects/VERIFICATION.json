@@ -1,0 +1,61 @@
+{
+  "baseCommit": "9715e47dc7a8ae530a351b8ed9b3b72387eee1a1",
+  "browser": {
+    "foregroundLipContact": {
+      "bottomRed": 471,
+      "expectedLip": 471.91451355661883,
+      "uncoveredSphereBottom": 478.11802232854865,
+      "goldBelow": [
+        249,
+        217,
+        56
+      ]
+    },
+    "effectsVisibilityAt107px": {
+      "before": {
+        "idle": {
+          "meanAlpha": 22.429207791073456,
+          "brightPixels": 1
+        },
+        "thinking": {
+          "meanAlpha": 30.709057559612194,
+          "brightPixels": 1
+        },
+        "revealed": {
+          "meanAlpha": 11.80207878417329,
+          "brightPixels": 0
+        }
+      },
+      "after": {
+        "idle": {
+          "meanAlpha": 60.458205956852126,
+          "brightPixels": 73
+        },
+        "thinking": {
+          "meanAlpha": 67.20019215652022,
+          "brightPixels": 383
+        },
+        "revealed": {
+          "meanAlpha": 41.42099746702769,
+          "brightPixels": 0
+        }
+      }
+    },
+    "effectsAnimate": true,
+    "reducedMotionUsesStillEffects": true,
+    "pageErrors": []
+  },
+  "installer": {
+    "packagedInstallPassed": true,
+    "newerLocalEditsPreserved": true,
+    "otherAppsManifestHtmlAndPrivateDataUnchanged": true,
+    "unrecognizedCodeRefusedBeforeMutation": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 9715e47dc7a8ae530a351b8ed9b3b72387eee1a1 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 3269,
+    "sha256": "b4daa9f446023b43928b07c5e4f74e26bed31d55850db4f2fe7c7f7606442179"
+  }
+}

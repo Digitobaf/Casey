@@ -1,0 +1,7 @@
+{
+  "currentConsole": "Native extracted game assets",
+  "sourceMetadata": "NATIVE-CONSOLE-SOURCE.json",
+  "referenceScreenshotSha256": "2212a02efa67069477e6fb43cd10c13cc9bb297f7c94de0632441df627a83655",
+  "referenceScreenshotUse": "Registration of native sprite coordinates only; no screenshot cutout used in the console",
+  "selectionIndicator": "Original per-mode LivePatch/BuyPatch/BuildPatch C marker"
+}

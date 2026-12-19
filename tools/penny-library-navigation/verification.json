@@ -1,0 +1,9 @@
+{
+  "backslashStillRingsBellAtLoans": true,
+  "backslashCollectsBookStackAndOpensSlipAtReturns": true,
+  "repeatedKeyKeepsCurrentDraftWithoutDuplicatingBooks": true,
+  "flowersInactiveBeforeClosingFinishes": true,
+  "flowersOpenReturnsAfterTeaHasGone": true,
+  "dayAndExistingReturnsStatePreserved": true,
+  "pageErrors": []
+}

@@ -1,0 +1,437 @@
+{
+  "id": "42c078b3",
+  "sprites": {
+    "0": {
+      "NE": "assets/images/bee171bda37581a4d207220c.png",
+      "SE": "assets/images/52c3c07395703f6e16b6a64b.png",
+      "SW": "assets/images/7b3c166e2c980b249847a006.png",
+      "NW": "assets/images/df1c5f79ad2d6022d06989d8.png"
+    },
+    "1": {
+      "NE": "assets/images/ad9c601dc72f7afe033859d8.png",
+      "SE": "assets/images/0a0a14760cf2732e184226af.png",
+      "SW": "assets/images/7041903535554e15e388320b.png",
+      "NW": "assets/images/54d9d63a691039b87b13c55f.png"
+    },
+    "2": {
+      "NE": "assets/images/11a7a73ca09e85156d356268.png",
+      "SE": "assets/images/9bd171c456a7c11ff69c1a4d.png",
+      "SW": "assets/images/f68221b9ce071960c7e525b8.png",
+      "NW": "assets/images/21565e533307a1eb8e7eae56.png"
+    },
+    "3": {
+      "NE": "assets/images/37b0f41777bd3e96fef6d456.png",
+      "SE": "assets/images/a068194ec86209cbad319aaa.png",
+      "SW": "assets/images/e047961abb0658e1ac580f9e.png",
+      "NW": "assets/images/51171e5c96ae6f7823be5c3b.png"
+    },
+    "4": {
+      "NE": "assets/images/0d112c571f73769560e90799.png",
+      "SE": "assets/images/4a5f076b6f13534327da9cdb.png",
+      "SW": "assets/images/f67e38cc60213a810aa6caaf.png",
+      "NW": "assets/images/996dd70e5bfbf698a90501da.png"
+    },
+    "5": {
+      "NE": "assets/images/7b29a076f0bf3ecb2916f2d4.png",
+      "SE": "assets/images/f151c4f6e1e126e0d402b6e8.png",
+      "SW": "assets/images/5a901b8a8bd765d3511fc0bd.png",
+      "NW": "assets/images/6d0157a6aa42b3da595085d6.png"
+    }
+  },
+  "canvas": {
+    "NE": {
+      "width": 118,
+      "height": 217,
+      "anchorX": 58,
+      "anchorY": 190
+    },
+    "SE": {
+      "width": 117,
+      "height": 213,
+      "anchorX": 57,
+      "anchorY": 190
+    },
+    "SW": {
+      "width": 117,
+      "height": 213,
+      "anchorX": 60,
+      "anchorY": 190
+    },
+    "NW": {
+      "width": 118,
+      "height": 217,
+      "anchorX": 60,
+      "anchorY": 190
+    }
+  },
+  "layers": {
+    "0": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/b80fb503a2fd327d9fd58937.png",
+        "SE": "assets/images/60adef61b4c4381852f18b3c.png",
+        "SW": "assets/images/850918b8975ac36cc134428e.png",
+        "NW": "assets/images/b80fb503a2fd327d9fd58937.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 30,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "SW": {
+          "x": 39,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "1": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/90e608d6d49ff52a53e1b0ba.png",
+        "SW": "assets/images/a623474eeed14d14d0610cd6.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 30,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "SW": {
+          "x": 39,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "2": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/8bae38098c25a7eb66fa51e7.png",
+        "SW": "assets/images/f5347ccba6af0c819ac3aea8.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 30,
+          "y": 51,
+          "width": 50,
+          "height": 107
+        },
+        "SW": {
+          "x": 37,
+          "y": 51,
+          "width": 50,
+          "height": 107
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "3": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/4e1fc17c03b1719561fdc842.png",
+        "SW": "assets/images/3e906a9c3540983a2f9ec428.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 30,
+          "y": 51,
+          "width": 60,
+          "height": 107
+        },
+        "SW": {
+          "x": 27,
+          "y": 51,
+          "width": 60,
+          "height": 107
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "4": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/9773d0fd5a02a15f13362179.png",
+        "SE": "assets/images/29661cda4d094347cfb3255e.png",
+        "SW": "assets/images/ff01cc3832e7f591071c937e.png",
+        "NW": "assets/images/aa578052d560272b08341119.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 86,
+          "y": 70,
+          "width": 2,
+          "height": 85
+        },
+        "SE": {
+          "x": 30,
+          "y": 51,
+          "width": 71,
+          "height": 107
+        },
+        "SW": {
+          "x": 16,
+          "y": 51,
+          "width": 71,
+          "height": 107
+        },
+        "NW": {
+          "x": 30,
+          "y": 70,
+          "width": 2,
+          "height": 85
+        }
+      }
+    },
+    "5": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/642d6985930769b9bfa11a68.png",
+        "SE": "assets/images/4a63ef98235e1a17b8a2c214.png",
+        "SW": "assets/images/f2f594ef01225e86f30f300c.png",
+        "NW": "assets/images/e846ad882e816f273e6687a4.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 86,
+          "y": 102,
+          "width": 2,
+          "height": 58
+        },
+        "SE": {
+          "x": 61,
+          "y": 51,
+          "width": 48,
+          "height": 103
+        },
+        "SW": {
+          "x": 8,
+          "y": 51,
+          "width": 48,
+          "height": 103
+        },
+        "NW": {
+          "x": 30,
+          "y": 102,
+          "width": 2,
+          "height": 58
+        }
+      }
+    }
+  },
+  "media": [
+    {
+      "path": "assets/apps/simpom/assets/images/230ba5964a871a11c750a166.png",
+      "mime": "image/png",
+      "sha256": "230ba5964a871a11c750a16671fb16e230f61440a938ccf17f81ca1c4749a6b7",
+      "bytes": 2107
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/29661cda4d094347cfb3255e.png",
+      "mime": "image/png",
+      "sha256": "29661cda4d094347cfb3255e1bd60ffe501619d9cca356adae6007f24da460c1",
+      "bytes": 3827
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/3e906a9c3540983a2f9ec428.png",
+      "mime": "image/png",
+      "sha256": "3e906a9c3540983a2f9ec4282b143e9bfa9c3b1cc5e2eb53e7c8de095455b41a",
+      "bytes": 3357
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/417705bd98ca954898955e19.png",
+      "mime": "image/png",
+      "sha256": "417705bd98ca954898955e19fa6698c616e2117c4017cb125287699eacbd64da",
+      "bytes": 914
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/43521b5a43c5a3f836b3cd62.png",
+      "mime": "image/png",
+      "sha256": "43521b5a43c5a3f836b3cd6217554a872cd46805b41561363ad10419be5b20bc",
+      "bytes": 1626
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/4a63ef98235e1a17b8a2c214.png",
+      "mime": "image/png",
+      "sha256": "4a63ef98235e1a17b8a2c214f907bb69963baa9874b7069d68b428087f213f53",
+      "bytes": 2294
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/4c00ef0082dc960e23bb09b0.png",
+      "mime": "image/png",
+      "sha256": "4c00ef0082dc960e23bb09b03e4593b09dfe6aafe5311745695f615a092a6c6c",
+      "bytes": 247
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/4e1fc17c03b1719561fdc842.png",
+      "mime": "image/png",
+      "sha256": "4e1fc17c03b1719561fdc8424e3040e001d788b1478b5d1b298e586fcd950ee9",
+      "bytes": 3378
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/4f7016b4a298cce2587136d6.png",
+      "mime": "image/png",
+      "sha256": "4f7016b4a298cce2587136d6efd4758320f5a267332eb3d1b12f4045acd39a8f",
+      "bytes": 1629
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/60adef61b4c4381852f18b3c.png",
+      "mime": "image/png",
+      "sha256": "60adef61b4c4381852f18b3cd7189b689cbb2f648d232aa7d67a48c0bb40c806",
+      "bytes": 3839
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/6313b407f1112e3188bf0f94.png",
+      "mime": "image/png",
+      "sha256": "6313b407f1112e3188bf0f9443d3635f9a68d4f1d20d76ba917507d1d9a7dcc8",
+      "bytes": 923
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/642d6985930769b9bfa11a68.png",
+      "mime": "image/png",
+      "sha256": "642d6985930769b9bfa11a68b4bd9cdb848ed171b71e528aff8fea77bf76d8e4",
+      "bytes": 310
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/850918b8975ac36cc134428e.png",
+      "mime": "image/png",
+      "sha256": "850918b8975ac36cc134428e05e7719b46cf1dab2ad9f0097ce2da7c472566bd",
+      "bytes": 3859
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/8bae38098c25a7eb66fa51e7.png",
+      "mime": "image/png",
+      "sha256": "8bae38098c25a7eb66fa51e737e9359672d7591d59102913c2cf9b67da278d5d",
+      "bytes": 3150
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/90e608d6d49ff52a53e1b0ba.png",
+      "mime": "image/png",
+      "sha256": "90e608d6d49ff52a53e1b0ba418d3db9786818478395cb9f89876491e0b5d4a0",
+      "bytes": 2043
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/9773d0fd5a02a15f13362179.png",
+      "mime": "image/png",
+      "sha256": "9773d0fd5a02a15f13362179185f05ab982de014f865ccbb796437c7f169a835",
+      "bytes": 484
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/9b3b6aa671a84197c547db23.png",
+      "mime": "image/png",
+      "sha256": "9b3b6aa671a84197c547db238c7d0661bca870392514d60020dc07c3956be902",
+      "bytes": 243
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/a623474eeed14d14d0610cd6.png",
+      "mime": "image/png",
+      "sha256": "a623474eeed14d14d0610cd6f79e8cab075126e7aabb848b10500a61c1992c22",
+      "bytes": 2031
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/aa578052d560272b08341119.png",
+      "mime": "image/png",
+      "sha256": "aa578052d560272b08341119467b95faf7bc8eaf6f7f659443f7ff227b2c7d5e",
+      "bytes": 482
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/b80fb503a2fd327d9fd58937.png",
+      "mime": "image/png",
+      "sha256": "b80fb503a2fd327d9fd58937c386c3dd1776c6c88a541593c781f5786d0ed526",
+      "bytes": 179
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/c3a8aa82aca56487500f90dd.png",
+      "mime": "image/png",
+      "sha256": "c3a8aa82aca56487500f90ddad5f6a0b9cd36ea4fee485e013566df6cd601267",
+      "bytes": 179
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/ddba4c5e99550b359adecf7f.png",
+      "mime": "image/png",
+      "sha256": "ddba4c5e99550b359adecf7f497ae468722d6b308094ae7a2c38d70ab62ea6ad",
+      "bytes": 2136
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/e846ad882e816f273e6687a4.png",
+      "mime": "image/png",
+      "sha256": "e846ad882e816f273e6687a4218deb3bc4f71aa92529fc538fe2cd4241916eee",
+      "bytes": 311
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/f2f594ef01225e86f30f300c.png",
+      "mime": "image/png",
+      "sha256": "f2f594ef01225e86f30f300cfbc1b66411e7e7c13fb98a3decad47de42b86f49",
+      "bytes": 2307
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/f5347ccba6af0c819ac3aea8.png",
+      "mime": "image/png",
+      "sha256": "f5347ccba6af0c819ac3aea83761b0007243e6800329525cf1a2cfc17570f58d",
+      "bytes": 3223
+    },
+    {
+      "path": "assets/apps/simpom/assets/images/ff01cc3832e7f591071c937e.png",
+      "mime": "image/png",
+      "sha256": "ff01cc3832e7f591071c937ecfd1caac96feb5cabdc900421f6c7c3bf1895899",
+      "bytes": 3780
+    }
+  ]
+}

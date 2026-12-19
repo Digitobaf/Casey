@@ -1,0 +1,52 @@
+{
+  "baseCommit": "ca20d3ea9748b68aa37ec3d85479a74820f58b33",
+  "browser": {
+    "renderedCurvedContact": {
+      "samples": [
+        {
+          "dx": -60,
+          "bottom": 939,
+          "expected": 939.8126680850139
+        },
+        {
+          "dx": 0,
+          "bottom": 951,
+          "expected": 952.0893141945774
+        },
+        {
+          "dx": 60,
+          "bottom": 938,
+          "expected": 939.8126680850139
+        }
+      ],
+      "brass": [
+        110,
+        88,
+        50
+      ],
+      "saturation": 0.5454545454545454
+    },
+    "readsSuccessfully": true,
+    "pageErrors": []
+  },
+  "visualInspection": "Curved lower hemisphere remains visible above the matching contact curve. Brass is muted and darkened. No straight rectangular band across the glass.",
+  "unchanged": [
+    "Main HTML",
+    "CSS",
+    "Manifest and all media",
+    "Complete smoke and sparkle effects function",
+    "Other apps and private data"
+  ],
+  "installer": {
+    "packagedInstallPassed": true,
+    "newerLocalEditsPreserved": true,
+    "unrecognizedCodeRefusedBeforeMutation": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base ca20d3ea9748b68aa37ec3d85479a74820f58b33 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 2697,
+    "sha256": "e208012b293e14db11aac899d01712846ad873354156a1072a158e6ef1673713"
+  }
+}

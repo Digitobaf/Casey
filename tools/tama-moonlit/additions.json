@@ -1,0 +1,56 @@
+{
+  "version": "tama-moonlit-v1",
+  "skin": {
+    "id": "teal-glitter",
+    "name": "Teal glitter",
+    "file": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+    "runtimeFile": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+    "buttons": [
+      {
+        "x": 602.187,
+        "y": 1331.759,
+        "rx": 40.396,
+        "ry": 41.383
+      },
+      {
+        "x": 769.409,
+        "y": 1373.143,
+        "rx": 40.396,
+        "ry": 41.383
+      },
+      {
+        "x": 938.51,
+        "y": 1327.91,
+        "rx": 40.396,
+        "ry": 41.383
+      }
+    ],
+    "image": "/assets/tamascape/images/1d6944af22148d4273d93abd.svg"
+  },
+  "scene": {
+    "id": "moonlit-bedroom",
+    "name": "Moonlit bedroom",
+    "image": "/assets/tamascape/images/45f75565802ab57600726597.webp",
+    "audio": null,
+    "loop": true,
+    "animation": null
+  },
+  "sceneRenderPatch": {
+    "before": "$('sceneImage').hidden=true;$('sceneCanvas').hidden=!scene.image;const animationReady=motion.setScene(scene);",
+    "after": "const animated=!!(scene.image&&scene.animation);$('sceneImage').hidden=!scene.image||animated;if(scene.image&&!animated)$('sceneImage').src=scene.image;$('sceneCanvas').hidden=!animated;const animationReady=motion.setScene(animated?scene:{...scene,image:null});"
+  },
+  "media": [
+    {
+      "path": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+      "bytes": 1651897,
+      "sha256": "1d6944af22148d4273d93abd8d32aa739cf712e16afd8b262c9fb18d4d643cae",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/tamascape/images/45f75565802ab57600726597.webp",
+      "bytes": 2185104,
+      "sha256": "45f75565802ab5760072659732c6c40a5f8a0913bcb60779dbecb4d9b3b7cbd4",
+      "mime": "image/webp"
+    }
+  ]
+}

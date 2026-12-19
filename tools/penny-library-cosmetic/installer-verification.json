@@ -1,0 +1,15 @@
+{
+  "actualZipExtractedAndInstalled": true,
+  "onlySixCosmeticFragmentsAndOneSoundArrayChanged": true,
+  "allEightOtherSuppliedCodeFilesByteIdentical": true,
+  "polluxHostWindowResizeAndDraggingFilesByteIdentical": true,
+  "gameLogicAndDataByteIdentical": true,
+  "mainHtmlAndLoaderByteIdentical": true,
+  "allFiveOriginalUploadedMp3BytesVerified": true,
+  "onlyAffectedManifestEntriesMerged": true,
+  "repeatInstallNoWrites": true,
+  "unknownCutoutOrSoundListRefusedWithoutChanges": true,
+  "writeFailureRestoresPreviousBytes": true,
+  "utf8BomAndCRLFKept": true,
+  "noBackupsOrMediaDownloads": true
+}

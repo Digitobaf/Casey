@@ -1,0 +1,105 @@
+{
+  "programs": [
+    {
+      "program": "Dog-Eared",
+      "openedRoots": [
+        "caseyDogEared"
+      ]
+    },
+    {
+      "program": "Lamplight Write",
+      "openedRoots": [
+        "wp",
+        "modal",
+        "dLib"
+      ]
+    },
+    {
+      "program": "My First Digital Diary",
+      "openedRoots": [
+        "caseyDiary"
+      ]
+    },
+    {
+      "program": "AOL Instant Messenger",
+      "openedRoots": [
+        "caseyAIM"
+      ]
+    },
+    {
+      "program": "Bonbons",
+      "openedRoots": [
+        "caseyBonbons"
+      ]
+    },
+    {
+      "program": "Ruskin",
+      "openedRoots": [
+        "caseyRuskin"
+      ]
+    },
+    {
+      "program": "Mood Ring",
+      "openedRoots": [
+        "caseyMoodRing"
+      ]
+    },
+    {
+      "program": "JellyFM",
+      "openedRoots": [
+        "caseyRadio"
+      ]
+    },
+    {
+      "program": "Automaton",
+      "openedRoots": [
+        "caseyAutomaton"
+      ]
+    },
+    {
+      "program": "mGBA",
+      "openedRoots": [
+        "caseyGBA"
+      ]
+    },
+    {
+      "program": "Fridge Poetry",
+      "openedRoots": [
+        "caseyFridgePoetry"
+      ]
+    },
+    {
+      "program": "Elsewhere",
+      "openedRoots": [
+        "caseyWeatherDial"
+      ]
+    },
+    {
+      "program": "Typewriter",
+      "openedRoots": [
+        "caseyTypewriter"
+      ]
+    },
+    {
+      "program": "TamaScape",
+      "openedRoots": [
+        "caseyTamaScape"
+      ]
+    },
+    {
+      "program": "SimPom",
+      "openedRoots": [
+        "caseySimPom"
+      ]
+    },
+    {
+      "program": "Lara",
+      "openedRoots": [
+        "caseyLara"
+      ]
+    }
+  ],
+  "corkBoardReopens": true,
+  "pageErrors": [],
+  "noMessagesSent": true
+}

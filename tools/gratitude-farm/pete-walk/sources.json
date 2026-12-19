@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "images": {
+    "down_left_C_03": {
+      "path": "gratitude_farm_pack/walk/down_left_C/down_left_C_03.png",
+      "bytes": 1550,
+      "sha256": "0d5129131b4c45e6aa8a530c88266d5ab6adfde977be4a73adf5d725f397d76a"
+    },
+    "down_left_C_00": {
+      "path": "gratitude_farm_pack/walk/down_left_C/down_left_C_00.png",
+      "bytes": 1596,
+      "sha256": "5f99f8559aaf4a73bafa8f67ad65859c710891e42ba90de48953805e63fe9f66"
+    },
+    "idle_emote_front_00": {
+      "path": "gratitude_farm_pack/walk/idle_emote_front/idle_emote_front_00.png",
+      "bytes": 1717,
+      "sha256": "08ffa2a5548028d35777d3556a0555fde033ba1e13c23f52db43629e0f197400"
+    },
+    "left_A_01": {
+      "path": "gratitude_farm_pack/walk/left_A/left_A_01.png",
+      "bytes": 1718,
+      "sha256": "49d66f3ed69ed60419a208b519e62f10f3f6224276bac6e44ac743166c832e87"
+    },
+    "left_A_00": {
+      "path": "gratitude_farm_pack/walk/left_A/left_A_00.png",
+      "bytes": 1669,
+      "sha256": "cac0bd7b918b36b21e6645071469f5c44de72d5a98713e95eef7f95b72a45fdc"
+    },
+    "up_left_B_00": {
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_00.png",
+      "bytes": 1514,
+      "sha256": "6501452540ec36eebc8790a16c0fa4bf02cfe88626176e6cbd0477c1b0989701"
+    },
+    "up_left_B_01": {
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_01.png",
+      "bytes": 1493,
+      "sha256": "72702e8f34eb2923e1c290c3a8060a90109cf76e511414a6353a4f6f0bdc6464"
+    },
+    "up_left_C_00": {
+      "path": "gratitude_farm_pack/walk/up_left_C/up_left_C_00.png",
+      "bytes": 1552,
+      "sha256": "3ee24688c1aa41044c21d9df33008bfeff792b449cc2760c485424d6d556319b"
+    },
+    "up_left_B_04": {
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_04.png",
+      "bytes": 1626,
+      "sha256": "e04fa8c3934eeff745f2e1a32e389e80cc417263d3966007ca30f7d98dcc4129"
+    },
+    "up_left_B_05": {
+      "path": "gratitude_farm_pack/walk/up_left_B/up_left_B_05.png",
+      "bytes": 1652,
+      "sha256": "fb940e06d2985876c837b922bc7785addc3a6568849e3f240640f3ccde4621f9"
+    }
+  },
+  "recording": {
+    "name": "btn_title_640x480.mp4",
+    "bytes": 28847485,
+    "sha256": "c9d778222266c2a8de38a861e13f89254a28221dcda7329be6f75c93e160da10",
+    "duration": 212.426304,
+    "fps": 29.97,
+    "loopStart": 20,
+    "loopEnd": 54.58648526077098,
+    "videoLoopStart": 15,
+    "videoLoopEnd": 65.8
+  },
+  "frames": {
+    "down": [
+      {
+        "key": "down_left_C_03",
+        "anchor": [
+          19,
+          37
+        ],
+        "size": [
+          34,
+          34
+        ],
+        "referenceTime": 84.25
+      },
+      {
+        "key": "down_left_C_00",
+        "anchor": [
+          19,
+          38
+        ],
+        "size": [
+          31,
+          35
+        ],
+        "referenceTime": 84.32
+      },
+      {
+        "key": "idle_emote_front_00",
+        "anchor": [
+          18,
+          39
+        ],
+        "size": [
+          30,
+          40
+        ],
+        "referenceTime": 84.39
+      },
+      {
+        "key": "left_A_01",
+        "anchor": [
+          18,
+          38
+        ],
+        "size": [
+          33,
+          38
+        ],
+        "referenceTime": 84.45
+      },
+      {
+        "key": "left_A_00",
+        "anchor": [
+          20,
+          37
+        ],
+        "size": [
+          36,
+          36
+        ],
+        "referenceTime": 84.52
+      },
+      {
+        "key": "left_A_01",
+        "anchor": [
+          18,
+          38
+        ],
+        "size": [
+          33,
+          38
+        ],
+        "referenceTime": 84.59
+      },
+      {
+        "key": "idle_emote_front_00",
+        "anchor": [
+          18,
+          39
+        ],
+        "size": [
+          30,
+          40
+        ],
+        "referenceTime": 84.65
+      },
+      {
+        "key": "down_left_C_00",
+        "anchor": [
+          19,
+          38
+        ],
+        "size": [
+          31,
+          35
+        ],
+        "referenceTime": 84.72
+      }
+    ],
+    "up": [
+      {
+        "key": "up_left_B_00",
+        "anchor": [
+          12,
+          41
+        ],
+        "size": [
+          28,
+          39
+        ],
+        "referenceTime": 124.99
+      },
+      {
+        "key": "up_left_B_01",
+        "anchor": [
+          11,
+          41
+        ],
+        "size": [
+          28,
+          41
+        ],
+        "referenceTime": 125.09
+      },
+      {
+        "key": "up_left_C_00",
+        "anchor": [
+          11,
+          42
+        ],
+        "size": [
+          28,
+          42
+        ],
+        "referenceTime": 125.19
+      },
+      {
+        "key": "up_left_B_04",
+        "anchor": [
+          15,
+          41
+        ],
+        "size": [
+          30,
+          43
+        ],
+        "referenceTime": 125.29
+      },
+      {
+        "key": "up_left_B_05",
+        "anchor": [
+          15,
+          40
+        ],
+        "size": [
+          33,
+          42
+        ],
+        "referenceTime": 125.39
+      },
+      {
+        "key": "up_left_B_04",
+        "anchor": [
+          15,
+          41
+        ],
+        "size": [
+          30,
+          43
+        ],
+        "referenceTime": 124.69
+      },
+      {
+        "key": "up_left_C_00",
+        "anchor": [
+          11,
+          43
+        ],
+        "size": [
+          28,
+          42
+        ],
+        "referenceTime": 124.79
+      },
+      {
+        "key": "up_left_B_01",
+        "anchor": [
+          11,
+          41
+        ],
+        "size": [
+          28,
+          41
+        ],
+        "referenceTime": 124.89
+      }
+    ]
+  },
+  "clips": {
+    "front": {
+      "label": "Front run",
+      "start": 84.27036666666666,
+      "count": 16,
+      "framesPerPose": 2,
+      "direction": "down",
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "flip": true,
+      "groundPerFrame": [
+        -6,
+        -3
+      ],
+      "anchor": [
+        160,
+        124
+      ]
+    },
+    "back": {
+      "label": "Back walk",
+      "start": 124.66836666666667,
+      "count": 24,
+      "framesPerPose": 3,
+      "direction": "up",
+      "order": [
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "flip": false,
+      "groundPerFrame": [
+        3,
+        1.5
+      ],
+      "anchor": [
+        160,
+        124
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "bellRequiredForInitialAndEveryNextVisitor": true,
+  "completedSlipAndPatronDisappear": true,
+  "waitingAndActiveDraftSurviveReload": true,
+  "ringingDuringRequestReopensSameSlip": true,
+  "checkedOutAndMissingBooksSkipCardEntry": true,
+  "expiredCardRequiresRenewAndExactPatronName": true,
+  "wrongRenewalNameDoesNotCommit": true,
+  "partialRenewalNameSurvivesReload": true,
+  "renewalChangesCardToValidWithoutLoanOrFee": true,
+  "renewedCardsAndSoundCursorPersistAcrossDays": true,
+  "threeRenewalFilesActuallyPlayAndWrap": true,
+  "reloadDuringRenewalSoundDoesNotReplayOrCommitCard": true,
+  "largerBlueStampOverlapsBox": true,
+  "noPennyPlinkWithCoinAnimationRetained": true,
+  "stampSoundRetained": true,
+  "closerPortraitsPreserveNativeAspectAndCounterBaseline": true,
+  "twoDenialsAndTenApprovals": {
+    "served": 12,
+    "approved": 10,
+    "denied": 2,
+    "correct": 11,
+    "pennies": 10
+  },
+  "wrongApprovalStillCollectsPenny": true,
+  "mobileRenewalAndBellFlow": true,
+  "viewportBounds": true,
+  "legacyDraftAndCommittedFeePreserved": true,
+  "unrelatedStorageRetained": true,
+  "pageErrors": []
+}

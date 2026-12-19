@@ -1,0 +1,19 @@
+{
+  "source_repository": "https://github.com/Digitobaf/RandomProjects",
+  "source_commit": "6841d616d59cb87dca423d15792a20062bc9b88b",
+  "development_repository": "https://github.com/Digitobaf/Casey",
+  "source_files_retained": 5013,
+  "source_bytes_retained": 711269874,
+  "main_html_sha256": "7957ecb529be1383bab11857fcf59c7535be318cc5555ba67a0b1f914ea05ff9",
+  "local_only_manifest_entries": 147,
+  "history": "Fresh root commit; existing source history and old released ZIPs remain in RandomProjects.",
+  "source_runtime_and_public_media_changed": false,
+  "excluded": [
+    "old ZIP exports",
+    "unrelated historical preview builds",
+    "private keys/profiles",
+    "local imports",
+    "ROMs and browser saves",
+    "dependencies and caches"
+  ]
+}

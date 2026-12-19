@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/temporal-communities/1001-books",
+  "sourceFile": "1001-books-plus-wikidata.tsv",
+  "sourceSha256": "449267629b37fae598ea36a8a30a51642c0c51d9ac77daf9bac6a8ce3012b776",
+  "retrieved": "2026-12-13",
+  "sourceLicense": "CC0-1.0",
+  "allEditionsPairs": 1318,
+  "edition2012Pairs": 1001,
+  "missingTitlesOrAuthors": 0,
+  "duplicateTitleAuthorPairs": 0,
+  "titlesWithMultipleAuthors": 1,
+  "selectionIsRanked": false,
+  "activeInGame": true,
+  "activeEdition": null,
+  "runtimeFile": "assets/real-books.js",
+  "baseEdition": "2012",
+  "activeCollection": "Editorial familiar-title collection; see collection-balance.json"
+}

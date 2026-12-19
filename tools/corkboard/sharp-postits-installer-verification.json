@@ -1,0 +1,10 @@
+{
+  "onlyPostItRendererPatched": true,
+  "unrelatedNewerLocalCodePreserved": true,
+  "onlyTwoConfigFieldsAndOneMediaRecordAdded": true,
+  "artworkFontsCssHtmlLoaderLaraPrivateFilesPreserved": true,
+  "corruptPayloadRejectedBeforeWrites": true,
+  "unknownRendererPreserved": true,
+  "rollback": true,
+  "idempotent": true
+}

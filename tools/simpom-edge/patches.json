@@ -1,0 +1,44 @@
+{
+  "version": "simpom-edge-v1",
+  "patches": [
+    {
+      "path": "assets/apps/simpom/casey-widget.css",
+      "append": "\n/* SimPom edge placement v1: keep the object right of the flush console. */\n.sp-object{margin-left:40px}\n.sp-panel{margin-left:0}\n.sp-catalog,.sp-settings{left:221px}\n\n/* Next track uses the existing native fast-forward sprite. */\n.sp-native-next-track{position:absolute;left:146px;top:134px;width:32px;height:15px;z-index:3;margin:0;padding:0;border:0;border-radius:0;background:url(assets/images/5da08ce1b823ca8d28ec4ebd.png) 0 0/400% 100% no-repeat;box-shadow:none;opacity:1;image-rendering:pixelated;pointer-events:auto;cursor:pointer}\n.sp-native-next-track:hover{background-position:66.666667% 0}.sp-native-next-track:active{background-position:33.333333% 0}.sp-native-next-track:disabled{background-position:100% 0;cursor:default}\n"
+    },
+    {
+      "path": "assets/apps/simpom/casey-widget.js",
+      "before": "function layout(){",
+      "after": "function layout(force=false){"
+    },
+    {
+      "path": "assets/apps/simpom/casey-widget.js",
+      "before": "const base=root.getBoundingClientRect(),boxes=[{x:0,y:0,width:300,height:base.height}];",
+      "after": "const base=root.getBoundingClientRect(),boxes=['.sp-object','.sp-panel'].map(sel=>{const r=root.querySelector(sel).getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height};});"
+    },
+    {
+      "path": "assets/apps/simpom/casey-widget.js",
+      "before": "if(key===last)return;",
+      "after": "if(key===last&&force!==true)return;"
+    },
+    {
+      "path": "Caseys-Room-with-Mood-Ring.html",
+      "before": "  w.addEventListener('simpom:layout',e=>applyInfo(e.detail));w.SimPomWidget?.layout();const base=d.querySelector('#sims-pomodoro-preview');if(base){const r=base.getBoundingClientRect();applyInfo({width:base.dataset.mode==='live'?300:681,height:r.height,boxes:[{x:0,y:0,width:300,height:r.height},...(base.dataset.mode==='live'?[]:[{x:261,y:r.height-101,width:420,height:100}])]});}",
+      "after": "  w.addEventListener('simpom:layout',e=>applyInfo(e.detail));w.SimPomWidget?.layout(true);"
+    },
+    {
+      "path": "assets/apps/simpom/catalog-music.js",
+      "before": "box.append(button,status,input);(settings.querySelector('.sp-music-body')||settings).append(box);",
+      "after": "box.append(button,status,input);(settings.querySelector('.sp-music-body')||settings).append(box);\n // SimPom next track v1: replace decorative fast-forward art with a real control.\n root.querySelector('.sp-native-fastest')?.remove();\n const nextButton=document.createElement('button');nextButton.type='button';nextButton.className='sp-native-next-track';nextButton.setAttribute('aria-label','Next music track');nextButton.title='Next Build/Buy music track';nextButton.disabled=true;root.querySelector('.sp-actions').append(nextButton);"
+    },
+    {
+      "path": "assets/apps/simpom/catalog-music.js",
+      "before": "function sync(){\n  if(audio)",
+      "after": "function sync(){\n  nextButton.disabled=!tracks.length||!allowed();\n  if(audio)"
+    },
+    {
+      "path": "assets/apps/simpom/catalog-music.js",
+      "before": "function dispose(){release();tracks=[];queue=[];input.value='';status.textContent='No folder selected';}",
+      "after": "nextButton.onclick=()=>{if(!tracks.length||!allowed())return;pause();needsGesture=false;status.textContent=tracks.length+(tracks.length===1?' track':' tracks');if(!audio){sync();return;}next();announce('Next music track: '+tracks[last].name);};\n function dispose(){release();tracks=[];queue=[];input.value='';nextButton.disabled=true;status.textContent='No folder selected';}"
+    }
+  ]
+}

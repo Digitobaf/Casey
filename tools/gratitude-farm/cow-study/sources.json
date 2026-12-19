@@ -1,0 +1,677 @@
+{
+  "version": 1,
+  "groups": {
+    "sprites": "gfarm_part1_sprites.zip",
+    "ui": "gfarm_part3_ui.zip",
+    "sound": "gfarm_part2_sound_title.zip",
+    "legacy": "codex_handoff_hm_gratitude.zip"
+  },
+  "images": {
+    "walk0": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_A/down_left_A_00.png",
+      "bytes": 1706,
+      "sha256": "794e8940a0a4f340845b0fa02982fb0987a4efc4cd03e90cd5e308bf65c87f0f",
+      "mime": "image/png"
+    },
+    "walk1": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_A/down_left_A_01.png",
+      "bytes": 1691,
+      "sha256": "98fd58ec734d7d3db3cc9f641f6d77d4ed2ab22df0a5342182967844d441b0ec",
+      "mime": "image/png"
+    },
+    "walk2": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_A/down_left_A_02.png",
+      "bytes": 1775,
+      "sha256": "e3b061983f29cf68eae16939288e2f9e7a3feb44750a16d4d41f2227227cca32",
+      "mime": "image/png"
+    },
+    "walk3": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/walk/down_left_A/down_left_A_03.png",
+      "bytes": 1798,
+      "sha256": "ee166221fb364f57514f1bbf300e7afdcdf39fb88ae1ae0741a7e0407f6cd468",
+      "mime": "image/png"
+    },
+    "brush0": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_01.png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "mime": "image/png"
+    },
+    "brush1": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_02.png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "mime": "image/png"
+    },
+    "brush2": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_03.png",
+      "bytes": 1771,
+      "sha256": "dca01d724420bdc2048df759a6635e1094d961ec27414266a10c30d5939d37c3",
+      "mime": "image/png"
+    },
+    "brush3": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_04.png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "mime": "image/png"
+    },
+    "brush4": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_05.png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "mime": "image/png"
+    },
+    "brush5": {
+      "group": "sprites",
+      "path": "gratitude_farm_pack/farmer_actions/farmer_brush/farmer_brush_back_item_06.png",
+      "bytes": 1659,
+      "sha256": "c70d4bea87d6b56cf5cafd420ee249befa6a7f653e359e84a9600a9e5230f870",
+      "mime": "image/png"
+    },
+    "cow_a": {
+      "group": "legacy",
+      "path": "mockup/assets/cow_a.png",
+      "bytes": 1904,
+      "sha256": "ce4737c31a37304967c97fb86ba4d928b8977759bb74a06ced6dc5dee605f6cd",
+      "mime": "image/png"
+    },
+    "cow_b": {
+      "group": "legacy",
+      "path": "mockup/assets/cow_b.png",
+      "bytes": 1924,
+      "sha256": "f9c79692d012732675dedfb5b86c2d42b39ae7bf099219e1a8d19c820ddfb21e",
+      "mime": "image/png"
+    },
+    "heart": {
+      "group": "legacy",
+      "path": "mockup/assets/heart.png",
+      "bytes": 165,
+      "sha256": "d9953e2a94341acf5ca6edef81112bf6d6874fa86cd7402b275cccbbfb860b6d",
+      "mime": "image/png"
+    },
+    "farm": {
+      "group": "kit",
+      "path": "tools/gratitude-farm/cow-study/media/0a534ec8adccea5a61fd0811.png",
+      "bytes": 1856961,
+      "sha256": "0a534ec8adccea5a61fd081135046888b613f7a1f4dd1f3c9764dc3164825e5d",
+      "mime": "image/png"
+    },
+    "dialogueSkin": {
+      "group": "ui",
+      "path": "gratitude_farm_pack/ui/refs_screens_320/diary_menu/diary_menu_1.png",
+      "bytes": 135445,
+      "sha256": "d1c44968f920d4299d76b11d289af2e7fea0c132662a9a3856ea2872d8ef5554",
+      "mime": "image/png"
+    },
+    "arrowSource": {
+      "group": "ui",
+      "path": "gratitude_farm_pack/ui/refs_screens_320/barn_care/barn_view_a.png",
+      "bytes": 161653,
+      "sha256": "2f97340ca4fa6f6d5717316707874ad1ad15708c6815f1e6473c1c4c303de29c",
+      "mime": "image/png"
+    },
+    "hudSource": {
+      "group": "ui",
+      "path": "gratitude_farm_pack/ui/refs_screens_320/barn_care/barn_1.png",
+      "bytes": 166298,
+      "sha256": "5a8406075400db361814c849ed516251c3909b63f094978575a90a49988f94ef",
+      "mime": "image/png"
+    },
+    "title_119": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_119.png",
+      "bytes": 163463,
+      "sha256": "fb528d9ddd1d1968d5945ea725bdd14cd1910abcfed53db20df8b01436633a44",
+      "mime": "image/png"
+    },
+    "menu_061": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/menu_061.png",
+      "bytes": 161291,
+      "sha256": "ea1383311a4283f69d6ab8fbb6012ba53a1fcc792e3a517589be1c2606ddfe82",
+      "mime": "image/png"
+    },
+    "title_002": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_002.png",
+      "bytes": 426,
+      "sha256": "9678990fc3b2c00f0dda3d549418d62caafee22a7fe0ba6cff19978f8aafe660",
+      "mime": "image/png"
+    },
+    "title_005": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_005.png",
+      "bytes": 426,
+      "sha256": "9678990fc3b2c00f0dda3d549418d62caafee22a7fe0ba6cff19978f8aafe660",
+      "mime": "image/png"
+    },
+    "title_008": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_008.png",
+      "bytes": 120104,
+      "sha256": "0a6484986353f381fc53e317802ae398b7b31396a261e62c6e3435b4e838462f",
+      "mime": "image/png"
+    },
+    "title_011": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_011.png",
+      "bytes": 124505,
+      "sha256": "efe30532ac85fb45f96aa814d4bd41e9b76f4eb2ff5374beff0c60c0fab9f473",
+      "mime": "image/png"
+    },
+    "title_014": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_014.png",
+      "bytes": 126373,
+      "sha256": "3cfced8c0f86d2ee0200eb8ffe59bb9c8a6d06a95d5a868f1bd7389cf469df43",
+      "mime": "image/png"
+    },
+    "title_017": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_017.png",
+      "bytes": 130786,
+      "sha256": "5d0de85e25461bebf1c3364835d44de7785dea955b190ba599f8ca5180f28bfd",
+      "mime": "image/png"
+    },
+    "title_020": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_020.png",
+      "bytes": 134821,
+      "sha256": "021b4d7676948ccdd1bf67f437839b97fad8f6933928237163de3afc7cacc0bf",
+      "mime": "image/png"
+    },
+    "title_023": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_023.png",
+      "bytes": 145804,
+      "sha256": "036eefece6b4f31dcf272411549db7eed3d53443ae566e5b34a138d9ebb03c78",
+      "mime": "image/png"
+    },
+    "title_026": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_026.png",
+      "bytes": 150806,
+      "sha256": "3ca4e66f94782ce590821a5db27a4f1bdda1137ad6e707e43796e6f49e88c7cc",
+      "mime": "image/png"
+    },
+    "title_029": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_029.png",
+      "bytes": 157742,
+      "sha256": "59b92832d1b1481347bda7897f5b3bb48e652a9d035b37f15750dd1fe73c2ec3",
+      "mime": "image/png"
+    },
+    "title_032": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_032.png",
+      "bytes": 156362,
+      "sha256": "16bee8d532b2a46137cc7a923c97ac07e55efadef9250979238c5fd70ef11a51",
+      "mime": "image/png"
+    },
+    "title_035": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_035.png",
+      "bytes": 158676,
+      "sha256": "4434e2bc5e24cc2cdaaf4afe112f2bd99a0e2f61bf112df51fb824ea9ea127cc",
+      "mime": "image/png"
+    },
+    "title_038": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_038.png",
+      "bytes": 163573,
+      "sha256": "04f2498af7139bfe6b7847b18deadb7bf79e4959892ccf022542ff6506820f93",
+      "mime": "image/png"
+    },
+    "title_041": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_041.png",
+      "bytes": 161862,
+      "sha256": "ffc35553a4cdab2fabfdf0bcbd69d579965c5288f16dd95e4dc7acf86a5992ce",
+      "mime": "image/png"
+    },
+    "title_044": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_044.png",
+      "bytes": 161815,
+      "sha256": "5cdb97689083d2dc9f9f2f65ff115bb8a9beaa19b38dc174286062386776c03c",
+      "mime": "image/png"
+    },
+    "title_047": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_047.png",
+      "bytes": 162302,
+      "sha256": "93b7c29fc1bdc4e23fc17021fe8c6acbe94612d6237f4736afd005938464d81c",
+      "mime": "image/png"
+    },
+    "title_050": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_050.png",
+      "bytes": 161108,
+      "sha256": "08dabf7e5bd89910bf9840b40336786b0dd2ba756e45a484d9a7598e05e8a0b2",
+      "mime": "image/png"
+    },
+    "title_053": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_053.png",
+      "bytes": 163319,
+      "sha256": "baac6601b11d53e6281932e0e800eee1e22245087377f76999dd827dd764140a",
+      "mime": "image/png"
+    },
+    "title_056": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_056.png",
+      "bytes": 164406,
+      "sha256": "0bde1bd7901e234cb6e1be5dfa4343bd5e3f5adb048bd820a2a715e7f96f920f",
+      "mime": "image/png"
+    },
+    "title_059": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_059.png",
+      "bytes": 163174,
+      "sha256": "e99837781fe41dcf908e738e129a38c451e1b6c4674f8ed823a67823f48022f2",
+      "mime": "image/png"
+    },
+    "title_062": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_062.png",
+      "bytes": 160039,
+      "sha256": "4b735fc88a869b170a07a4538d343a4080df630c09f0b52ae4c93ed14742bdbb",
+      "mime": "image/png"
+    },
+    "title_065": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_065.png",
+      "bytes": 164939,
+      "sha256": "5b60eece3cda6e3d77919188d1c3687312275e78a37e04b1129edbee60330bce",
+      "mime": "image/png"
+    },
+    "title_068": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_068.png",
+      "bytes": 162439,
+      "sha256": "5b3889a01c5951d49d9f597c27d7a4587fe861ca27cd54f8fb069eb048f06376",
+      "mime": "image/png"
+    },
+    "title_071": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_071.png",
+      "bytes": 159653,
+      "sha256": "5538fdcbc77bb3c3b587ad08f3dfac9102f6715991f39bb3bfe854ad4474a093",
+      "mime": "image/png"
+    },
+    "title_074": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_074.png",
+      "bytes": 164192,
+      "sha256": "6d3109a0ef2fae8b654960d10e57de0d2af85813cfdb3e17a1b3712abbd97faa",
+      "mime": "image/png"
+    },
+    "title_077": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_077.png",
+      "bytes": 166219,
+      "sha256": "d9445cdf958706387ff7be009e6fabde56e02ac65a9894ce7ff21d5f7764a88b",
+      "mime": "image/png"
+    },
+    "title_080": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_080.png",
+      "bytes": 161449,
+      "sha256": "1241c4e4962f07ab5bb7f2a4b8e22b282a4efedd319fdd0ce20b24a852b8ed21",
+      "mime": "image/png"
+    },
+    "title_083": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_083.png",
+      "bytes": 160216,
+      "sha256": "582747c2557b37e3c754a5faf6f1988b3f0ed19a32dc36831d5f61aacda0ec17",
+      "mime": "image/png"
+    },
+    "title_086": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_086.png",
+      "bytes": 160142,
+      "sha256": "a39ebeec6e2f09552e16b7cd1f4637825493055b52f36f423a2fb8744f01b67f",
+      "mime": "image/png"
+    },
+    "title_089": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_089.png",
+      "bytes": 160687,
+      "sha256": "544ab3346a9998aaeb4680d01a6bc7f48b8536ab2eed969430a3258ea074c63b",
+      "mime": "image/png"
+    },
+    "title_092": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_092.png",
+      "bytes": 161990,
+      "sha256": "ba47bed2547fd44dbe98c79bbdd8a0dff62f89a4a81ecb017253e149c05c7eb1",
+      "mime": "image/png"
+    },
+    "title_095": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_095.png",
+      "bytes": 161064,
+      "sha256": "1635e4b3ab9348e025ca9fef23979709a3d2ee1bb4bfcdce806f177581210919",
+      "mime": "image/png"
+    },
+    "title_098": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_098.png",
+      "bytes": 159246,
+      "sha256": "211500fc5827f542f0b975205d4bb3a65f91356f674bbc2024e4d660b600cc31",
+      "mime": "image/png"
+    },
+    "title_101": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_101.png",
+      "bytes": 159046,
+      "sha256": "24cfb13dca7f1de7266eda0e0fc83286b2eef17865b17f9532f82e29071ee384",
+      "mime": "image/png"
+    },
+    "title_104": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_104.png",
+      "bytes": 162021,
+      "sha256": "44f881bae28be57f4e6cda3e81dd17f5c1d5d77a12781562f44cfae040263898",
+      "mime": "image/png"
+    },
+    "title_107": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_107.png",
+      "bytes": 163370,
+      "sha256": "ddf9817fe98383c274f669bdc790dcf4711aa71b0b7fa44a06efc8ba559a5e73",
+      "mime": "image/png"
+    },
+    "title_110": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_110.png",
+      "bytes": 165623,
+      "sha256": "755bdeebf1c303806a58def1fdb3ff505e797851741d9265c78b0cdc8114289e",
+      "mime": "image/png"
+    },
+    "title_113": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_113.png",
+      "bytes": 164201,
+      "sha256": "33f466145f6aa28c67d3f445f90c1b15a317c475f38142c33301c59d8d0309d9",
+      "mime": "image/png"
+    },
+    "title_116": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/title/anim_320/title_116.png",
+      "bytes": 162768,
+      "sha256": "db81dcb80343f4ba2d3848ba724209f301a1748c1c499c13136b89ebc1c03bad",
+      "mime": "image/png"
+    }
+  },
+  "audio": {
+    "brush_stroke": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/brush_stroke.ogg",
+      "bytes": 12788,
+      "sha256": "b0516149842cdb7e23375b31731ae6e7612e4ab0cb7a085c46990cd4826a00a7",
+      "mime": "audio/ogg"
+    },
+    "cow_moo": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/cow_moo.ogg",
+      "bytes": 31545,
+      "sha256": "cd61a67ed0ef1e10186f387f3990e5604129c865e80b24073c706a06bcb16db0",
+      "mime": "audio/ogg"
+    },
+    "menu_select": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/menu_select.ogg",
+      "bytes": 9189,
+      "sha256": "0584f4e816f645d4f3a18ea19b8b2cef217c89159276cc57c5890466d7d9b155",
+      "mime": "audio/ogg"
+    },
+    "menu_cursor": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/menu_cursor.ogg",
+      "bytes": 5802,
+      "sha256": "20d9990ca067a32183b785cbd9aeafb3e907c8ee23d64cf0c8798369149ce62e",
+      "mime": "audio/ogg"
+    },
+    "menu_cancel_close": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/named/menu_cancel_close.ogg",
+      "bytes": 8531,
+      "sha256": "94e8e10f18b2f8433a7d69c3c76e92b2f673470af553307fe4da93cfe15ab843",
+      "mime": "audio/ogg"
+    },
+    "title_theme": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/music/title_theme.ogg",
+      "bytes": 1924751,
+      "sha256": "6fe7eb72382e934e6374f7859c6273898545f7f82fe52e1c02b5bed727055f6c",
+      "mime": "audio/ogg"
+    },
+    "spring_theme": {
+      "group": "sound",
+      "path": "gratitude_farm_pack/sfx/music/spring_theme.ogg",
+      "bytes": 2201993,
+      "sha256": "079406aa7b8ffa03fd9560269255a2b6243e498be03a6d0199bee56b423e6199",
+      "mime": "audio/ogg"
+    }
+  },
+  "boot": {
+    "group": "legacy",
+    "path": "assets/boot/ps1_boot.mp4",
+    "bytes": 483489,
+    "sha256": "51eaa72ca9d26a6ce37d9fc8385b65421928450821d18b72a681cf1f9196fe0b",
+    "mime": "video/mp4"
+  },
+  "main": {
+    "group": "sprites",
+    "path": "gratitude_farm_pack/manifest.json",
+    "bytes": 32139,
+    "sha256": "fa545197866f0cfa57b4fcd26371e088eac4d22b063863f185a5d12c357d24ba"
+  },
+  "font": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/font_page_indexed.png",
+    "bytes": 5828,
+    "sha256": "0738f84885e3226504ac9e2b1be6a8ecadb43a77b348103c3d981ffd01a48436"
+  },
+  "palette": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/palettes.json",
+    "bytes": 2354,
+    "sha256": "7c1d68d1a926cb90bb99d0ac67d80f5d25fc20fa18534086496a8a2a7fc14b22"
+  },
+  "charmap": {
+    "group": "ui",
+    "path": "gratitude_farm_pack/ui/font/charmap.json",
+    "bytes": 26735,
+    "sha256": "99c857f66a3bbaff7dcbaecac67f494e7eaf9eb9efad3a5144ccb68f2e366e07"
+  },
+  "soundManifest": {
+    "group": "sound",
+    "path": "gratitude_farm_pack/sfx/manifest.json",
+    "bytes": 23222,
+    "sha256": "07590ece677637dcd8f083245aef2592a9c3ff961194f0c7d4066c1cab6122bc"
+  },
+  "titleFrames": [
+    {
+      "key": "title_002",
+      "sourceFrame": 2
+    },
+    {
+      "key": "title_005",
+      "sourceFrame": 5
+    },
+    {
+      "key": "title_008",
+      "sourceFrame": 8
+    },
+    {
+      "key": "title_011",
+      "sourceFrame": 11
+    },
+    {
+      "key": "title_014",
+      "sourceFrame": 14
+    },
+    {
+      "key": "title_017",
+      "sourceFrame": 17
+    },
+    {
+      "key": "title_020",
+      "sourceFrame": 20
+    },
+    {
+      "key": "title_023",
+      "sourceFrame": 23
+    },
+    {
+      "key": "title_026",
+      "sourceFrame": 26
+    },
+    {
+      "key": "title_029",
+      "sourceFrame": 29
+    },
+    {
+      "key": "title_032",
+      "sourceFrame": 32
+    },
+    {
+      "key": "title_035",
+      "sourceFrame": 35
+    },
+    {
+      "key": "title_038",
+      "sourceFrame": 38
+    },
+    {
+      "key": "title_041",
+      "sourceFrame": 41
+    },
+    {
+      "key": "title_044",
+      "sourceFrame": 44
+    },
+    {
+      "key": "title_047",
+      "sourceFrame": 47
+    },
+    {
+      "key": "title_050",
+      "sourceFrame": 50
+    },
+    {
+      "key": "title_053",
+      "sourceFrame": 53
+    },
+    {
+      "key": "title_056",
+      "sourceFrame": 56
+    },
+    {
+      "key": "title_059",
+      "sourceFrame": 59
+    },
+    {
+      "key": "title_062",
+      "sourceFrame": 62
+    },
+    {
+      "key": "title_065",
+      "sourceFrame": 65
+    },
+    {
+      "key": "title_068",
+      "sourceFrame": 68
+    },
+    {
+      "key": "title_071",
+      "sourceFrame": 71
+    },
+    {
+      "key": "title_074",
+      "sourceFrame": 74
+    },
+    {
+      "key": "title_077",
+      "sourceFrame": 77
+    },
+    {
+      "key": "title_080",
+      "sourceFrame": 80
+    },
+    {
+      "key": "title_083",
+      "sourceFrame": 83
+    },
+    {
+      "key": "title_086",
+      "sourceFrame": 86
+    },
+    {
+      "key": "title_089",
+      "sourceFrame": 89
+    },
+    {
+      "key": "title_092",
+      "sourceFrame": 92
+    },
+    {
+      "key": "title_095",
+      "sourceFrame": 95
+    },
+    {
+      "key": "title_098",
+      "sourceFrame": 98
+    },
+    {
+      "key": "title_101",
+      "sourceFrame": 101
+    },
+    {
+      "key": "title_104",
+      "sourceFrame": 104
+    },
+    {
+      "key": "title_107",
+      "sourceFrame": 107
+    },
+    {
+      "key": "title_110",
+      "sourceFrame": 110
+    },
+    {
+      "key": "title_113",
+      "sourceFrame": 113
+    },
+    {
+      "key": "title_116",
+      "sourceFrame": 116
+    },
+    {
+      "key": "title_119",
+      "sourceFrame": 119
+    }
+  ],
+  "code": {
+    "app.js": {
+      "bytes": 12771,
+      "sha256": "0140a10437eb42e263775fbcd520d82ea7f377f72c55772af8754f6a17378642"
+    },
+    "template.html": {
+      "bytes": 2711,
+      "sha256": "2dbe14c91f995d61fa8b16fc7e87dc1dca780b450699c828d52df7f3f6782dfd"
+    }
+  }
+}

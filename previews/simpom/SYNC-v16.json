@@ -1,0 +1,19 @@
+{
+  "version": "native-pixel-layout-v16",
+  "baseInstalledCommit": "278504a5901880d0167c2a91c7efd796dac3494f",
+  "newMedia": 2,
+  "media": 2697,
+  "nativeScale": 1,
+  "consoleArtwork": [
+    220,
+    183
+  ],
+  "widgetClosedWidth": 300,
+  "dockSize": [
+    420,
+    100
+  ],
+  "catalogArrows": "left and right, original 9x49",
+  "catalogSearch": "Build",
+  "storageKey": "sims-pomodoro-mockup:v3"
+}

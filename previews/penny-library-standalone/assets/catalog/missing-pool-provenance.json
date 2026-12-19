@@ -1,0 +1,1029 @@
+{
+  "totalDistinctOutsideTitles": 334,
+  "originalEditableTitles": 80,
+  "additionalTitles": 254,
+  "source": "literary-canon-all-editions.csv",
+  "license": "CC0-1.0.txt",
+  "selection": "First distinct titles outside the active 2012 catalog and legacy compatibility titles; original editable missing-book titles retained.",
+  "additionalRecords": [
+    {
+      "title": "Aesop’s Fables",
+      "author": "Aesopus"
+    },
+    {
+      "title": "Metamorphoses",
+      "author": "Ovid"
+    },
+    {
+      "title": "Chaireas and Kallirhoe",
+      "author": "Chariton"
+    },
+    {
+      "title": "An Ethiopian Romance",
+      "author": "Heliodorus"
+    },
+    {
+      "title": "Euphues: The Anatomy of Wit",
+      "author": "Lyly, John"
+    },
+    {
+      "title": "The Pilgrim’s Progress",
+      "author": "Bunyan, John"
+    },
+    {
+      "title": "A Tale of a Tub",
+      "author": "Swift, Jonathan"
+    },
+    {
+      "title": "Roxana",
+      "author": "Defoe, Daniel"
+    },
+    {
+      "title": "Roderick Random",
+      "author": "Smollett, Tobias George"
+    },
+    {
+      "title": "Amelia",
+      "author": "Fielding, Henry"
+    },
+    {
+      "title": "Cecilia",
+      "author": "Burney, Fanny"
+    },
+    {
+      "title": "Justine",
+      "author": "Sade, Marquis de"
+    },
+    {
+      "title": "The Absentee",
+      "author": "Edgeworth, Maria"
+    },
+    {
+      "title": "Ormond",
+      "author": "Edgeworth, Maria"
+    },
+    {
+      "title": "Persuasion",
+      "author": "Austen, Jane"
+    },
+    {
+      "title": "Northanger Abbey",
+      "author": "Austen, Jane"
+    },
+    {
+      "title": "The Monastery",
+      "author": "Scott, Sir Walter"
+    },
+    {
+      "title": "The Albigenses",
+      "author": "Maturin, Charles Robert"
+    },
+    {
+      "title": "The Life and Adventures of Nicholas Nickleby",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "A Christmas Carol",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "Martin Chuzzlewit",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "The Purloined Letter",
+      "author": "Poe, Edgar Allan"
+    },
+    {
+      "title": "Queen Margot",
+      "author": "Dumas, Alexandre"
+    },
+    {
+      "title": "Agnes Grey",
+      "author": "Brontë, Anne"
+    },
+    {
+      "title": "Mary Barton",
+      "author": "Gaskell, Elizabeth"
+    },
+    {
+      "title": "Shirley",
+      "author": "Brontë, Charlotte"
+    },
+    {
+      "title": "The Blithedale Romance",
+      "author": "Hawthorne, Nathaniel"
+    },
+    {
+      "title": "Villette",
+      "author": "Brontë, Charlotte"
+    },
+    {
+      "title": "Hard Times",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "Castle Richmond",
+      "author": "Trollope, Anthony"
+    },
+    {
+      "title": "On the Eve",
+      "author": "Turgenev, Ivan"
+    },
+    {
+      "title": "The Marble Faun",
+      "author": "Hawthorne, Nathaniel"
+    },
+    {
+      "title": "Our Mutual Friend",
+      "author": "Dickens, Charles"
+    },
+    {
+      "title": "He Knew He Was Right",
+      "author": "Trollope, Anthony"
+    },
+    {
+      "title": "The Temptation of Saint Anthony",
+      "author": "Flaubert, Gustave"
+    },
+    {
+      "title": "The Hand of Ethelberta",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "Daniel Deronda",
+      "author": "Eliot, George"
+    },
+    {
+      "title": "Virgin Soil",
+      "author": "Turgenev, Ivan"
+    },
+    {
+      "title": "Return of the Native",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "The Brothers Karamazov",
+      "author": "Dostoevsky, Fyodor"
+    },
+    {
+      "title": "Kidnapped",
+      "author": "Stevenson, Robert Louis"
+    },
+    {
+      "title": "The Mayor of Casterbridge",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "She",
+      "author": "Haggard, H. Rider"
+    },
+    {
+      "title": "The Woodlanders",
+      "author": "Hardy, Thomas"
+    },
+    {
+      "title": "Fortunata y Jacinta",
+      "author": "Pérez Galdós, Benito"
+    },
+    {
+      "title": "The Master of Ballantrae",
+      "author": "Stevenson, Robert Louis"
+    },
+    {
+      "title": "Born in Exile",
+      "author": "Gissing, George"
+    },
+    {
+      "title": "The Yellow Wallpaper",
+      "author": "Gilman, Charlotte Perkins"
+    },
+    {
+      "title": "The Real Charlotte",
+      "author": "Somerville and Ross"
+    },
+    {
+      "title": "The Invisible Man",
+      "author": "Wells, H.G."
+    },
+    {
+      "title": "The Turn of the Screw",
+      "author": "James, Henry"
+    },
+    {
+      "title": "Lord Jim",
+      "author": "Conrad, Joseph"
+    },
+    {
+      "title": "The Golden Bowl",
+      "author": "James, Henry"
+    },
+    {
+      "title": "Where Angels Fear to Tread",
+      "author": "Forster, E.M."
+    },
+    {
+      "title": "The Iron Heel",
+      "author": "London, Jack"
+    },
+    {
+      "title": "Tono-Bungay",
+      "author": "Wells, H.G."
+    },
+    {
+      "title": "Martin Eden",
+      "author": "London, Jack"
+    },
+    {
+      "title": "Three Lives",
+      "author": "Stein, Gertrude"
+    },
+    {
+      "title": "Rosshalde",
+      "author": "Hesse, Hermann"
+    },
+    {
+      "title": "The Voyage Out",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "Bunner Sisters",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "Summer",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "The Shadow Line",
+      "author": "Conrad, Joseph"
+    },
+    {
+      "title": "Night and Day",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "The Fox",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "Aaron’s Rod",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "The Last Days of Humanity",
+      "author": "Kraus, Karl"
+    },
+    {
+      "title": "The Glimpses of the Moon",
+      "author": "Wharton, Edith"
+    },
+    {
+      "title": "Jacob’s Room",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "The Garden Party",
+      "author": "Mansfield, Katherine"
+    },
+    {
+      "title": "Antic Hay",
+      "author": "Huxley, Aldous"
+    },
+    {
+      "title": "Cane",
+      "author": "Toomer, Jean"
+    },
+    {
+      "title": "Billy Budd, Foretopman",
+      "author": "Melville, Herman"
+    },
+    {
+      "title": "The New World",
+      "author": "Heruy Wolde Selassie"
+    },
+    {
+      "title": "Manhattan Transfer",
+      "author": "Dos Passos, John"
+    },
+    {
+      "title": "The Plumed Serpent",
+      "author": "Lawrence, D.H."
+    },
+    {
+      "title": "Quartet",
+      "author": "Rhys, Jean"
+    },
+    {
+      "title": "The Childermass",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "The Sound and the Fury",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "Harriet Hume",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "The Last September",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "The Red Harvest",
+      "author": "Hammett, Dashiell"
+    },
+    {
+      "title": "Hebdomeros",
+      "author": "De Chirico, Giorgio"
+    },
+    {
+      "title": "Vile Bodies",
+      "author": "Waugh, Evelyn"
+    },
+    {
+      "title": "Cakes and Ale",
+      "author": "Maugham, W. Somerset"
+    },
+    {
+      "title": "The Glass Key",
+      "author": "Hammett, Dashiell"
+    },
+    {
+      "title": "Sunset Song",
+      "author": "Gibbon, Lewis Grassic"
+    },
+    {
+      "title": "A Handful of Dust",
+      "author": "Waugh, Evelyn"
+    },
+    {
+      "title": "Novel With Cocaine",
+      "author": "Ageyev, M."
+    },
+    {
+      "title": "Threepenny Novel",
+      "author": "Brecht, Bertolt"
+    },
+    {
+      "title": "Burmese Days",
+      "author": "Orwell, George"
+    },
+    {
+      "title": "England Made Me",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "The House in Paris",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "Wild Harbour",
+      "author": "MacPherson, Ian"
+    },
+    {
+      "title": "To Have and Have Not",
+      "author": "Hemingway, Ernest"
+    },
+    {
+      "title": "The Revenge for Love",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "The Years",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "After the Death of Don Juan",
+      "author": "Warner, Sylvia Townsend"
+    },
+    {
+      "title": "Coming Up for Air",
+      "author": "Orwell, George"
+    },
+    {
+      "title": "Party Going",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Tropic of Capricorn",
+      "author": "Miller, Henry"
+    },
+    {
+      "title": "Farewell My Lovely",
+      "author": "Chandler, Raymond"
+    },
+    {
+      "title": "The Hamlet",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "Between the Acts",
+      "author": "Woolf, Virginia"
+    },
+    {
+      "title": "Hangover Square",
+      "author": "Hamilton, Patrick"
+    },
+    {
+      "title": "The Poor Mouth",
+      "author": "O'Brien, Flann"
+    },
+    {
+      "title": "Go Down, Moses",
+      "author": "Faulkner, William"
+    },
+    {
+      "title": "Caught",
+      "author": "Green, Henry"
+    },
+    {
+      "title": "Ficciones",
+      "author": "Borges, Jorge Luis"
+    },
+    {
+      "title": "The Pursuit of Love",
+      "author": "Mitford, Nancy"
+    },
+    {
+      "title": "Cannery Row",
+      "author": "Steinbeck, John"
+    },
+    {
+      "title": "The Victim",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "The Heart of the Matter",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "The Third Man",
+      "author": "Greene, Graham"
+    },
+    {
+      "title": "The Killer Inside Me",
+      "author": "Thompson, Jim"
+    },
+    {
+      "title": "The Adventures of Augie March",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "Watt",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "The Unnamable",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "Self Condemned",
+      "author": "Lewis, Wyndham"
+    },
+    {
+      "title": "A World of Love",
+      "author": "Bowen, Elizabeth"
+    },
+    {
+      "title": "Seize the Day",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "The Wonderful “O”",
+      "author": "Thurber, James"
+    },
+    {
+      "title": "The End of the Road",
+      "author": "Barth, John"
+    },
+    {
+      "title": "Mrs. ‘Arris Goes to Paris",
+      "author": "Gallico, Paul"
+    },
+    {
+      "title": "Memento Mori",
+      "author": "Spark, Muriel"
+    },
+    {
+      "title": "Henderson the Rain King",
+      "author": "Bellow, Saul"
+    },
+    {
+      "title": "Our Ancestors",
+      "author": "Calvino, Italo"
+    },
+    {
+      "title": "How It Is",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "The Violent Bear it Away",
+      "author": "O'Connor, Flannery"
+    },
+    {
+      "title": "The Drowned World",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "The Collector",
+      "author": "Fowles, John"
+    },
+    {
+      "title": "Albert Angelo",
+      "author": "Johnson, B.S."
+    },
+    {
+      "title": "Come Back, Dr. Caligari",
+      "author": "Barthelme, Donald"
+    },
+    {
+      "title": "God Bless You, Mr. Rosewater",
+      "author": "Vonnegut, Kurt"
+    },
+    {
+      "title": "August is a Wicked Month",
+      "author": "O'Brien, Edna"
+    },
+    {
+      "title": "Trawl",
+      "author": "Johnson, B.S."
+    },
+    {
+      "title": "The Birds Fall Down",
+      "author": "West, Rebecca"
+    },
+    {
+      "title": "A Man Asleep",
+      "author": "Perec, Georges"
+    },
+    {
+      "title": "The Joke",
+      "author": "Kundera, Milan"
+    },
+    {
+      "title": "The Cubs and Other Stories",
+      "author": "Vargas Llosa, Mario"
+    },
+    {
+      "title": "Chocky",
+      "author": "Wyndham, John"
+    },
+    {
+      "title": "Dark as the Grave Wherein My Friend is Laid",
+      "author": "Lowry, Malcolm"
+    },
+    {
+      "title": "The Nice and the Good",
+      "author": "Murdoch, Iris"
+    },
+    {
+      "title": "The Green Man",
+      "author": "Amis, Kingsley"
+    },
+    {
+      "title": "The Atrocity Exhibition",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Troubles",
+      "author": "Farrell, J.G."
+    },
+    {
+      "title": "Mercier and Camier",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "Goalie’s Anxiety at the Penalty Kick",
+      "author": "Handke, Peter"
+    },
+    {
+      "title": "The Ogre",
+      "author": "Tournier, Michael"
+    },
+    {
+      "title": "The Driver’s Seat",
+      "author": "Spark, Muriel"
+    },
+    {
+      "title": "The Wild Boys",
+      "author": "Burroughs, William"
+    },
+    {
+      "title": "The Breast",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Sula",
+      "author": "Morrison, Toni"
+    },
+    {
+      "title": "The Black Prince",
+      "author": "Murdoch, Iris"
+    },
+    {
+      "title": "Breakfast of Champions",
+      "author": "Vonnegut, Kurt"
+    },
+    {
+      "title": "Tinker Tailor Soldier Spy",
+      "author": "Le Carré, John"
+    },
+    {
+      "title": "High Rise",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Grimus",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "Dead Babies",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "Amateurs",
+      "author": "Barthelme, Donald"
+    },
+    {
+      "title": "The Public Burning",
+      "author": "Coover, Robert"
+    },
+    {
+      "title": "Ratner’s Star",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "Petals of Blood",
+      "author": "Ngugi wa Thiong'o"
+    },
+    {
+      "title": "The Passion of New Eve",
+      "author": "Carter, Angela"
+    },
+    {
+      "title": "The World According to Garp",
+      "author": "Irving, John"
+    },
+    {
+      "title": "Yes",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "The Safety Net",
+      "author": "Böll, Heinrich"
+    },
+    {
+      "title": "Shikasta",
+      "author": "Lessing, Doris"
+    },
+    {
+      "title": "City Primeval",
+      "author": "Leonard, Elmore"
+    },
+    {
+      "title": "Rites of Passage",
+      "author": "Golding, William"
+    },
+    {
+      "title": "The Names",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "Concrete",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "The Comfort of Strangers",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "The Newton Letter",
+      "author": "Banville, John"
+    },
+    {
+      "title": "The Diary of Jane Somers",
+      "author": "Lessing, Doris"
+    },
+    {
+      "title": "Fools of Fortune",
+      "author": "Trevor, William"
+    },
+    {
+      "title": "Worstward Ho",
+      "author": "Beckett, Samuel"
+    },
+    {
+      "title": "Old Masters",
+      "author": "Bernhard, Thomas"
+    },
+    {
+      "title": "Queer",
+      "author": "Burroughs, William"
+    },
+    {
+      "title": "Less Than Zero",
+      "author": "Ellis, Bret Easton"
+    },
+    {
+      "title": "A Maggot",
+      "author": "Fowles, John"
+    },
+    {
+      "title": "Oranges Are Not the Only Fruit",
+      "author": "Winterson, Jeanette"
+    },
+    {
+      "title": "Foe",
+      "author": "Coetzee, J.M."
+    },
+    {
+      "title": "Marya",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "The Passion",
+      "author": "Winterson, Jeanette"
+    },
+    {
+      "title": "The Long Dark Teatime of the Soul",
+      "author": "Adams, Douglas"
+    },
+    {
+      "title": "The Child in Time",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "The Player of Games",
+      "author": "Banks, Iain M."
+    },
+    {
+      "title": "Libra",
+      "author": "DeLillo, Don"
+    },
+    {
+      "title": "The Beautiful Room is Empty",
+      "author": "White, Edmund"
+    },
+    {
+      "title": "Cat’s Eye",
+      "author": "Atwood, Margaret"
+    },
+    {
+      "title": "The Book of Evidence",
+      "author": "Banville, John"
+    },
+    {
+      "title": "The Temple of My Familiar",
+      "author": "Walker, Alice"
+    },
+    {
+      "title": "Billy Bathgate",
+      "author": "Doctorow, E.L."
+    },
+    {
+      "title": "A Disaffection",
+      "author": "Kelman, James"
+    },
+    {
+      "title": "A Home at the End of the World",
+      "author": "Cunningham, Michael"
+    },
+    {
+      "title": "Possession",
+      "author": "Byatt, A.S."
+    },
+    {
+      "title": "The Music of Chance",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "Wise Children",
+      "author": "Carter, Angela"
+    },
+    {
+      "title": "Señor Vivo and the Coca Lord",
+      "author": "De Bernières, Louis"
+    },
+    {
+      "title": "Downriver",
+      "author": "Sinclair, Iain"
+    },
+    {
+      "title": "Vineland",
+      "author": "Pynchon, Thomas"
+    },
+    {
+      "title": "Time’s Arrow",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "Black Dogs",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "The Heather Blazing",
+      "author": "Tóibín, Colm"
+    },
+    {
+      "title": "Black Water",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "Jazz",
+      "author": "Morrison, Toni"
+    },
+    {
+      "title": "A Heart So White",
+      "author": "Marias, Javier"
+    },
+    {
+      "title": "The Emigrants",
+      "author": "Sebald, W.G."
+    },
+    {
+      "title": "The Robber Bride",
+      "author": "Atwood, Margaret"
+    },
+    {
+      "title": "The House of Doctor Dee",
+      "author": "Ackroyd, Peter"
+    },
+    {
+      "title": "Complicity",
+      "author": "Banks, Iain"
+    },
+    {
+      "title": "Operation Shylock",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Trainspotting",
+      "author": "Welsh, Irvine"
+    },
+    {
+      "title": "Felicia’s Journey",
+      "author": "Trevor, William"
+    },
+    {
+      "title": "The Master of Petersburg",
+      "author": "Coetzee, J.M."
+    },
+    {
+      "title": "The Folding Star",
+      "author": "Hollinghurst, Alan"
+    },
+    {
+      "title": "Mr. Vertigo",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "The Rings of Saturn",
+      "author": "Sebald, W.G."
+    },
+    {
+      "title": "Sabbath’s Theater",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "The Moor’s Last Sigh",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "The Information",
+      "author": "Amis, Martin"
+    },
+    {
+      "title": "The Ghost Road",
+      "author": "Barker, Pat"
+    },
+    {
+      "title": "Cocaine Nights",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "The Untouchable",
+      "author": "Banville, John"
+    },
+    {
+      "title": "American Pastoral",
+      "author": "Roth, Philip"
+    },
+    {
+      "title": "Mason & Dixon",
+      "author": "Pynchon, Thomas"
+    },
+    {
+      "title": "Money to Burn",
+      "author": "Piglia, Ricardo"
+    },
+    {
+      "title": "Jack Maggs",
+      "author": "Carey, Peter"
+    },
+    {
+      "title": "Enduring Love",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "Great Apes",
+      "author": "Self, Will"
+    },
+    {
+      "title": "Another World",
+      "author": "Barker, Pat"
+    },
+    {
+      "title": "Glamorama",
+      "author": "Ellis, Bret Easton"
+    },
+    {
+      "title": "Tipping the Velvet",
+      "author": "Waters, Sarah"
+    },
+    {
+      "title": "Cloudsplitter",
+      "author": "Banks, Russell"
+    },
+    {
+      "title": "Amsterdam",
+      "author": "McEwan, Ian"
+    },
+    {
+      "title": "Intimacy",
+      "author": "Kureishi, Hanif"
+    },
+    {
+      "title": "Sputnik Sweetheart",
+      "author": "Murakami, Haruki"
+    },
+    {
+      "title": "The Talk of the Town",
+      "author": "O'Hanlon, Ardal"
+    },
+    {
+      "title": "The Ground Beneath Her Feet",
+      "author": "Rushdie, Salman"
+    },
+    {
+      "title": "Cryptonomicon",
+      "author": "Stephenson, Neal"
+    },
+    {
+      "title": "The Romantics",
+      "author": "Mishra, Pankaj"
+    },
+    {
+      "title": "Timbuktu",
+      "author": "Auster, Paul"
+    },
+    {
+      "title": "Everything You Need",
+      "author": "Kennedy, A.L."
+    },
+    {
+      "title": "Pastoralia",
+      "author": "Saunders, George"
+    },
+    {
+      "title": "Blonde",
+      "author": "Oates, Joyce Carol"
+    },
+    {
+      "title": "House of Leaves",
+      "author": "Danielewski, Mark Z."
+    },
+    {
+      "title": "Super-Cannes",
+      "author": "Ballard, J.G."
+    },
+    {
+      "title": "Nineteen Seventy Seven",
+      "author": "Peace, David"
+    },
+    {
+      "title": "Ignorance",
+      "author": "Kundera, Milan"
+    },
+    {
+      "title": "Small Remedies",
+      "author": "Deshpande, Shashi"
+    },
+    {
+      "title": "After the Quake",
+      "author": "Murakami, Haruki"
+    },
+    {
+      "title": "The Blind Assassin",
+      "author": "Atwood, Margaret"
+    }
+  ],
+  "active": false,
+  "scope": "Historical missing list before the familiar-title rebalance",
+  "currentDefinition": "collection-balance.json"
+}

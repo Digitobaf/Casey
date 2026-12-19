@@ -1,0 +1,40 @@
+{
+  "icon": "/assets/images/091c5acc048aaf0994372c5e.png",
+  "coin_sound": "/assets/audio/9dcad5b56c5b692efbe69a3a.mp3",
+  "ball": "/assets/images/13a5db74ed87d109b59b8388.png",
+  "ball_box": {
+    "x": 495,
+    "y": 895,
+    "size": 258
+  },
+  "ball_source": {
+    "x": 65,
+    "y": 65,
+    "width": 1114,
+    "height": 1131
+  },
+  "ball_slot": {
+    "x": 0.509,
+    "y": 0.2
+  },
+  "media": [
+    {
+      "path": "assets/images/091c5acc048aaf0994372c5e.png",
+      "mime": "image/png",
+      "sha256": "091c5acc048aaf0994372c5eda88e535f5346902e777db143f8c91b648e2bc3e",
+      "bytes": 9321
+    },
+    {
+      "path": "assets/audio/9dcad5b56c5b692efbe69a3a.mp3",
+      "mime": "audio/mpeg",
+      "sha256": "9dcad5b56c5b692efbe69a3ac014505264a3f056eab41990f347299d8f751d18",
+      "bytes": 32876
+    },
+    {
+      "path": "assets/images/13a5db74ed87d109b59b8388.png",
+      "mime": "image/png",
+      "sha256": "13a5db74ed87d109b59b8388693f242b7cc671144a616c61e262f31b8003f1f2",
+      "bytes": 1569394
+    }
+  ]
+}

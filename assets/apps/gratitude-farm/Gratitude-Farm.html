@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'">
+<title>Gratitude Farm — Outdoor Mockup</title>
+<link rel="stylesheet" href="farm.css"></head>
+<body style="visibility:hidden"><main><h1>GRATITUDE FARM / Outdoor mockup</h1>
+<div class="display"><canvas id="screen" width="384" height="288" tabindex="0" aria-label="Gratitude Farm" role="img"></canvas><video id="title-video" playsinline preload="auto" hidden aria-label="Original Harvest Moon title recording"></video><textarea id="joy" hidden aria-label="Today's joy" maxlength="120" spellcheck="true"></textarea></div>
+<nav aria-label="Mockup controls"><button id="start" class="primary" disabled>Loading…</button><button id="title">Title screen</button><button id="sound" aria-pressed="false">Sound on</button><button id="full">Fullscreen</button><label class="file">Load original title video<input id="recording" type="file" accept="video/mp4,video/webm"></label></nav>
+<p id="help" role="status" aria-live="polite">Loading local artwork.</p><p id="asset-status"></p>
+</main><script src="farm.js" defer></script>
+</body></html>

@@ -1,0 +1,25 @@
+{
+  "sourceArchive": "WINDOW VIEWS.zip",
+  "files": [
+    {
+      "file": "assets/art/outside-labeled/EARLY MORNING.png",
+      "sha256": "214ead8ebe74363013d71d78eb242a180417457896de407e229028a50c06d3b7",
+      "bytes": 3042862
+    },
+    {
+      "file": "assets/art/outside-labeled/NOON.png",
+      "sha256": "9edbcdb47c774b2580461fb4d138f146d8a0a16150b60f17ab58a6dca4580086",
+      "bytes": 3182240
+    },
+    {
+      "file": "assets/art/outside-labeled/AFTERNOON.png",
+      "sha256": "6ac8a8e2ce358fa197c6e9d5467d56ebd4a3a01dc4ce5a9d13f03a695fb402a0",
+      "bytes": 3087205
+    },
+    {
+      "file": "assets/art/outside-labeled/EVENING.png",
+      "sha256": "116fdde8b93dff413a43415e10f9bec668419c0957ef1fbfb71ca6c323f6486a",
+      "bytes": 2697943
+    }
+  ]
+}

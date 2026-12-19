@@ -1,0 +1,483 @@
+{
+  "files": [
+    {
+      "path": "assets/apps/corkboard.js",
+      "sha256": "5550b27ca99a5e58cd6731036dc93ddb80f03b53929b23486ddfb829e07f3195",
+      "bytes": 36619,
+      "allowed": [
+        "a180238ad12760d5f35769b783f371f7fa4f089e49060ee02c0f5cee39383ea0",
+        "435fd03f204908b9159bfc2ef866adcbfa0515adb50a81029ee158f3664cd85a",
+        "879e8d11c8628736e5440ddf0fcecfc5ebb35f2a7f26a8698909d7e16f8b8249",
+        "00cf1511ac3ec26fcc017f93b0226205990c203445ae6f90017e8dd5e3c85884",
+        "807c9e63bd62e63a6d1ee88e60b6325f9fe8664dbb1cea89638c5ae1240115bd",
+        "9640eff9262fc1a0aeb4ec6d86514cb981cd48dd0db30fc981834fac8e0d031c",
+        "86b1a35d3a5adb1ae5930ea38b3abc2c800ee483a06f6e197ce2001af5c871bf",
+        "9e40d813a56d0da215a22c8ae37081b98e1c6da7d3483da70a3f25391b77be4d"
+      ]
+    },
+    {
+      "path": "assets/apps/corkboard.css",
+      "sha256": "c07430d3242d7703d58804e97e0eb471629abaa14e4f2e60247462d990b10cc0",
+      "bytes": 10105,
+      "allowed": [
+        "0aad39993ec2c593e8eba433eeff44d686515c410d8d5e8d84b5d199d8bf55f7",
+        "c535f617d940456465fb84ef2b3bed2c465b4c06afe124d959359bddccb6184e",
+        "4e3cdc78ee476d08ac6616b785bfcfc9c3105a1528ab151a6b1c3d1ee9dc8e50",
+        "ab76f704599232dd7bdf8410bab7e54a27043e28a990f29d4ce7b4bdb7a2eeb2"
+      ]
+    }
+  ],
+  "configPatch": {
+    "decorations": [
+      {
+        "id": "black-olive-pizza",
+        "name": "Black olive pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          36,
+          39,
+          452,
+          453
+        ],
+        "size": 68
+      },
+      {
+        "id": "cheese-pizza",
+        "name": "Cheese pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          522,
+          38,
+          455,
+          455
+        ],
+        "size": 68
+      },
+      {
+        "id": "ham-and-pineapple-pizza",
+        "name": "Ham and pineapple pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          1024,
+          42,
+          463,
+          452
+        ],
+        "size": 68
+      },
+      {
+        "id": "mushroom-pizza",
+        "name": "Mushroom pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          33,
+          521,
+          470,
+          474
+        ],
+        "size": 68
+      },
+      {
+        "id": "pepperoni-pizza",
+        "name": "Pepperoni pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          515,
+          521,
+          472,
+          472
+        ],
+        "size": 68
+      },
+      {
+        "id": "margherita-pizza",
+        "name": "Margherita pizza",
+        "group": "Pizzas",
+        "src": "/assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+        "rect": [
+          1022,
+          520,
+          474,
+          478
+        ],
+        "size": 68
+      },
+      {
+        "id": "tomato-charm",
+        "name": "Tomato charm",
+        "group": "Food charms",
+        "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+        "rect": [
+          95,
+          100,
+          423,
+          427
+        ],
+        "size": 68
+      },
+      {
+        "id": "bow-tie-pasta-charm",
+        "name": "Bow-tie pasta charm",
+        "group": "Food charms",
+        "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+        "rect": [
+          606,
+          51,
+          588,
+          476
+        ],
+        "size": 68
+      },
+      {
+        "id": "green-oval-charm",
+        "name": "Green oval charm",
+        "group": "Food charms",
+        "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+        "rect": [
+          133,
+          679,
+          402,
+          335
+        ],
+        "size": 68
+      },
+      {
+        "id": "spaghetti-bowl-charm",
+        "name": "Spaghetti bowl charm",
+        "group": "Food charms",
+        "src": "/assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+        "rect": [
+          654,
+          561,
+          543,
+          559
+        ],
+        "size": 68
+      },
+      {
+        "id": "pecan-pie",
+        "name": "Pecan pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          27,
+          30,
+          374,
+          372
+        ],
+        "size": 68
+      },
+      {
+        "id": "banana-cream-pie",
+        "name": "Banana cream pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          444,
+          29,
+          382,
+          373
+        ],
+        "size": 68
+      },
+      {
+        "id": "pumpkin-cream-pie",
+        "name": "Pumpkin cream pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          866,
+          31,
+          374,
+          367
+        ],
+        "size": 68
+      },
+      {
+        "id": "covered-pie",
+        "name": "Covered pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          25,
+          419,
+          371,
+          374
+        ],
+        "size": 68
+      },
+      {
+        "id": "cherry-pie",
+        "name": "Cherry pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          429,
+          419,
+          385,
+          383
+        ],
+        "size": 68
+      },
+      {
+        "id": "lemon-meringue-pie",
+        "name": "Lemon meringue pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          853,
+          417,
+          391,
+          387
+        ],
+        "size": 68
+      },
+      {
+        "id": "lattice-berry-pie",
+        "name": "Lattice berry pie",
+        "group": "Pies",
+        "src": "/assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+        "rect": [
+          22,
+          808,
+          397,
+          393
+        ],
+        "size": 68
+      },
+      {
+        "id": "royal-blue-candy",
+        "name": "Royal blue candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          73,
+          74,
+          295,
+          299
+        ],
+        "size": 68
+      },
+      {
+        "id": "turquoise-candy",
+        "name": "Turquoise candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          403,
+          73,
+          295,
+          300
+        ],
+        "size": 68
+      },
+      {
+        "id": "apple-green-candy",
+        "name": "Apple green candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          742,
+          74,
+          299,
+          301
+        ],
+        "size": 68
+      },
+      {
+        "id": "lime-green-candy",
+        "name": "Lime green candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          1078,
+          73,
+          299,
+          302
+        ],
+        "size": 68
+      },
+      {
+        "id": "forest-green-candy",
+        "name": "Forest green candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          72,
+          403,
+          298,
+          300
+        ],
+        "size": 68
+      },
+      {
+        "id": "teal-candy",
+        "name": "Teal candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          402,
+          403,
+          300,
+          301
+        ],
+        "size": 68
+      },
+      {
+        "id": "chocolate-brown-candy",
+        "name": "Chocolate brown candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          734,
+          402,
+          302,
+          301
+        ],
+        "size": 68
+      },
+      {
+        "id": "red-candy",
+        "name": "Red candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          1074,
+          403,
+          302,
+          301
+        ],
+        "size": 68
+      },
+      {
+        "id": "orange-candy",
+        "name": "Orange candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          68,
+          726,
+          302,
+          306
+        ],
+        "size": 68
+      },
+      {
+        "id": "deep-purple-candy",
+        "name": "Deep purple candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          398,
+          726,
+          305,
+          307
+        ],
+        "size": 68
+      },
+      {
+        "id": "lavender-candy",
+        "name": "Lavender candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          733,
+          726,
+          306,
+          308
+        ],
+        "size": 68
+      },
+      {
+        "id": "pink-candy",
+        "name": "Pink candy",
+        "group": "Whole candies",
+        "src": "/assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+        "rect": [
+          1070,
+          726,
+          306,
+          308
+        ],
+        "size": 68
+      },
+      {
+        "id": "wonton-soup",
+        "name": "Wonton soup",
+        "group": "Meals",
+        "src": "/assets/corkboard/images/89f33a3c545c47d906dc36b7.png",
+        "rect": [
+          61,
+          64,
+          738,
+          757
+        ],
+        "size": 85
+      },
+      {
+        "id": "peking-duck-platter",
+        "name": "Peking duck platter",
+        "group": "Meals",
+        "src": "/assets/corkboard/images/89f33a3c545c47d906dc36b7.png",
+        "rect": [
+          902,
+          39,
+          806,
+          817
+        ],
+        "size": 85
+      }
+    ],
+    "pinPickerArt": "/assets/corkboard/images/3b9d5dff1349f5b31d9aa2d8.png",
+    "discardSound": "/assets/corkboard/audio/9883d8adada316114aed12d3.mp3"
+  },
+  "media": [
+    {
+      "path": "assets/corkboard/images/a3f62bf8c585af76bb9e3dcf.png",
+      "sha256": "a3f62bf8c585af76bb9e3dcf1bf8c2452a283b2a3caccf062ea116ffd52812a8",
+      "bytes": 2828670,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/564fe9ee3c77d1660c9576eb.png",
+      "sha256": "564fe9ee3c77d1660c9576eb99ef1da4d8c9ee9aa9c5d45c66ac03736cccb23c",
+      "bytes": 1272465,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/8a3c1d52008b7a08a6687fd9.png",
+      "sha256": "8a3c1d52008b7a08a6687fd9a8522ca3201d4b40ac557478a6b1b13141cea59b",
+      "bytes": 1851513,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/adf0f02d2eb0c6601fda6af7.png",
+      "sha256": "adf0f02d2eb0c6601fda6af7bb91cd05564c0468302bdc64a2a895a87a809171",
+      "bytes": 1528796,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/89f33a3c545c47d906dc36b7.png",
+      "sha256": "89f33a3c545c47d906dc36b73b9fa64d8fc11f6f515a2377d7d83969ae4c6ad4",
+      "bytes": 2115523,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/images/3b9d5dff1349f5b31d9aa2d8.png",
+      "sha256": "3b9d5dff1349f5b31d9aa2d8edad1bc1e2d475ed8ed0d54bb5a418cb371ff34f",
+      "bytes": 1931831,
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/corkboard/audio/9883d8adada316114aed12d3.mp3",
+      "sha256": "9883d8adada316114aed12d34a21f4882c33260cbea73c0ab924da4049042b81",
+      "bytes": 11564,
+      "mime": "audio/mpeg"
+    }
+  ]
+}

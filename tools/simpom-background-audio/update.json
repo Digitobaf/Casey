@@ -1,0 +1,22 @@
+{
+  "id": "384c487b",
+  "event": "wall_bubbles_loop",
+  "sound": {
+    "loop": true,
+    "clips": [
+      {
+        "file": "assets/audio/1831fdd07c139969a801cbe9.mp3",
+        "durationSec": 16.752,
+        "title": "Bubbles \u2014 freesound_community"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "assets/apps/simpom/assets/audio/1831fdd07c139969a801cbe9.mp3",
+      "sha256": "1831fdd07c139969a801cbe9a37c65beaf3279b1dd307a3b6181016fd4c94305",
+      "bytes": 335040,
+      "mime": "audio/mpeg"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "ball_base": "/assets/images/5eec85fbc8e57804d65802a7.png",
+  "base_box": {
+    "x": 528,
+    "y": 1120,
+    "width": 192,
+    "height": 72
+  },
+  "base_source": {
+    "x": 383,
+    "y": 117,
+    "width": 1405,
+    "height": 527
+  },
+  "media": [
+    {
+      "path": "assets/images/5eec85fbc8e57804d65802a7.png",
+      "mime": "image/png",
+      "sha256": "5eec85fbc8e57804d65802a71ff4fec72454f60023b87bc7e0d11119655e6ef0",
+      "bytes": 1067524
+    }
+  ]
+}

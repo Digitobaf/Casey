@@ -1,0 +1,13 @@
+{
+  "actualCombinedZipInstalled": true,
+  "originalSceneAndSlipAndThudBytesVerified": true,
+  "allFourHostAndWindowControllersByteIdentical": true,
+  "mainHtmlAndSharedLoaderAndOtherSuppliedCodePreserved": true,
+  "onlySixLiteralGameHooksChanged": true,
+  "originalAndEarlierAddonAndBomCRLFSupported": true,
+  "repeatInstallNoWrites": true,
+  "unknownGameRejectedWithoutWrites": true,
+  "rollbackRestoresAllOriginalBytes": true,
+  "manifestMetadataAndUnrelatedRecordsRetained": true,
+  "servedNewAudioVerifiedAndMissingOrWrongFolderRejected": true
+}

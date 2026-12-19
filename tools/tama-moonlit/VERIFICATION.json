@@ -1,0 +1,131 @@
+{
+  "preparation": {
+    "sourceArchiveSha256": "e33d66880b10292db1d5aca822a97645917bb44391b99d065c70e93f7ea49067",
+    "screenSourceRect": [
+      247,
+      543,
+      545,
+      532
+    ],
+    "screenTargetRect": [
+      512,
+      660,
+      512,
+      512
+    ],
+    "cleanedShellSize": [
+      1100,
+      1430
+    ],
+    "shellPixelsAfterLosslessConversionUnchanged": true,
+    "scenePixelsAfterLosslessConversionUnchanged": true,
+    "existingRendererByteIdentical": true,
+    "newSkin": {
+      "id": "teal-glitter",
+      "name": "Teal glitter",
+      "file": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+      "runtimeFile": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+      "buttons": [
+        {
+          "x": 602.187,
+          "y": 1331.759,
+          "rx": 40.396,
+          "ry": 41.383
+        },
+        {
+          "x": 769.409,
+          "y": 1373.143,
+          "rx": 40.396,
+          "ry": 41.383
+        },
+        {
+          "x": 938.51,
+          "y": 1327.91,
+          "rx": 40.396,
+          "ry": 41.383
+        }
+      ],
+      "image": "/assets/tamascape/images/1d6944af22148d4273d93abd.svg"
+    },
+    "newScene": {
+      "id": "moonlit-bedroom",
+      "name": "Moonlit bedroom",
+      "image": "/assets/tamascape/images/45f75565802ab57600726597.webp",
+      "audio": null,
+      "loop": true,
+      "animation": null
+    },
+    "newMedia": [
+      {
+        "path": "assets/tamascape/images/1d6944af22148d4273d93abd.svg",
+        "bytes": 1651897,
+        "sha256": "1d6944af22148d4273d93abd8d32aa739cf712e16afd8b262c9fb18d4d643cae",
+        "mime": "image/svg+xml"
+      },
+      {
+        "path": "assets/tamascape/images/45f75565802ab57600726597.webp",
+        "bytes": 2185104,
+        "sha256": "45f75565802ab5760072659732c6c40a5f8a0913bcb60779dbecb4d9b3b7cbd4",
+        "mime": "image/webp"
+      }
+    ]
+  },
+  "browser": {
+    "existingPreferencesPreserved": true,
+    "skinCount": 7,
+    "sceneCount": 5,
+    "newSkinAndSceneSelectable": true,
+    "screenHoleTransparent": {
+      "opaqueScreen": 0,
+      "removedChainAlpha": 0,
+      "retainedRingAlpha": 253,
+      "size": [
+        1536,
+        1710
+      ]
+    },
+    "threeClickTargetsWork": true,
+    "keyboardVolumeWorks": true,
+    "newSceneStaticAndSilent": true,
+    "closeReopenPreservesSelections": true,
+    "oldAnimationStillRuns": true,
+    "pageErrors": []
+  },
+  "installedBrowser": {
+    "existingPreferencesPreserved": true,
+    "skinCount": 7,
+    "sceneCount": 5,
+    "newSkinAndSceneSelectable": true,
+    "screenHoleTransparent": {
+      "opaqueScreen": 0,
+      "removedChainAlpha": 0,
+      "retainedRingAlpha": 253,
+      "size": [
+        1536,
+        1710
+      ]
+    },
+    "threeClickTargetsWork": true,
+    "keyboardVolumeWorks": true,
+    "newSceneStaticAndSilent": true,
+    "closeReopenPreservesSelections": true,
+    "oldAnimationStillRuns": true,
+    "pageErrors": []
+  },
+  "installer": {
+    "corruptPayloadRefused": true,
+    "unknownSceneDisplayRefused": true,
+    "newerAnimationCodeRetained": true,
+    "oldConfigEntriesUnchanged": true,
+    "mainHtmlAndSimPomUnchanged": true,
+    "all3031MediaVerified": true,
+    "codeBackedUp": true,
+    "repeatIsIdempotent": true,
+    "laterPolluxAnimationAndAudioRetainedOnRepeat": true
+  },
+  "caseyPackager": {
+    "allMediaVerified": 3031,
+    "mainHtmlUnchanged": true,
+    "simpomUnchanged": true
+  }
+}

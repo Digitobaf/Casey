@@ -1,0 +1,42 @@
+{
+  "player.js": [
+    [
+      "function activateSelectedObject(){if(needsActivation&&state.running&&!isNonLiveMode()&&renderer.ready&&!selectionPending&&!isBackground())",
+      "function activateSelectedObject(){if(needsActivation&&state.running&&!isNonLiveMode()&&renderer.ready&&!selectionPending)"
+    ],
+    [
+      "stopChannel(name);if(!state.sound||isBackground()||isNonLiveMode())return;",
+      "stopChannel(name);if(!state.sound||isNonLiveMode())return;"
+    ],
+    [
+      "if(!state.sound||isBackground()||isNonLiveMode()||a.dataset.object!==object().id)",
+      "if(!state.sound||isNonLiveMode()||a.dataset.object!==object().id)"
+    ],
+    [
+      "create({root,getState:()=>state,isVisible:()=>!isBackground(),announce:say})",
+      "create({root,getState:()=>state,announce:say})"
+    ],
+    [
+      "const playTransitions=!isBackground()&&gap<1000;",
+      "const playTransitions=gap<1500;"
+    ],
+    [
+      "function draw(){\n if(hostSuspended)return;\n const s=frame(),activity=",
+      "function draw(){\n const s=frame();if(isBackground())return;\n const activity="
+    ],
+    [
+      "function syncHostVisibility(){\n if(isBackground()){silence();catalogMusic?.pause();hideObjectPreview();return;}\n if(state.running){if(remaining()<=0)finish();else{const activated=activateSelectedObject();frame();if(run&&!activated){sound(run.sequence.sound,'ambient');const current=run.sequence.steps[run.index];if(!run.sequence.sound)sound(current.sound);}}}render();\n}",
+      "function syncHostVisibility(){\n // Visibility controls drawing only; playing audio keeps its current position.\n if(state.running&&remaining()<=0)finish();\n if(isBackground()){hideObjectPreview();return;}\n render();\n}"
+    ]
+  ],
+  "catalog-music.js": [
+    [
+      "function create({root,getState,isVisible=()=>!document.hidden,announce=()=>{}})",
+      "function create({root,getState,announce=()=>{}})"
+    ],
+    [
+      "getState().sound&&isVisible()&&!disposed",
+      "getState().sound&&!disposed"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+/* The approved native UI, hosted as a transparent Casey desktop widget. */
+html,body{background:transparent!important;min-height:0;overflow:hidden}
+body>main{margin:0!important;padding:0;width:300px}
+#sims-pomodoro-preview{background:transparent}
+.sp-object,.sp-sprite-button,.sp-canvas{background:transparent}
+
+/* SimPom edge placement v1: keep the object right of the flush console. */
+.sp-object{margin-left:40px}
+.sp-panel{margin-left:0}
+.sp-catalog,.sp-settings{left:221px}
+
+/* Next track uses the existing native fast-forward sprite. */
+.sp-native-next-track{position:absolute;left:146px;top:134px;width:32px;height:15px;z-index:3;margin:0;padding:0;border:0;border-radius:0;background:url(assets/images/5da08ce1b823ca8d28ec4ebd.png) 0 0/400% 100% no-repeat;box-shadow:none;opacity:1;image-rendering:pixelated;pointer-events:auto;cursor:pointer}
+.sp-native-next-track:hover{background-position:66.666667% 0}.sp-native-next-track:active{background-position:33.333333% 0}.sp-native-next-track:disabled{background-position:100% 0;cursor:default}
+
+/* SimPom native reset v1: retain the original smaller fast-forward artwork. */
+.sp-native-reset{position:absolute;left:123px;top:134px;width:20px;height:15px;z-index:3;margin:0;padding:0;border:0;border-radius:0;background:url(assets/images/b1fb279fa73c96ddcc9133bd.png) 0 0/400% 100% no-repeat;box-shadow:none;opacity:1;image-rendering:pixelated;pointer-events:auto;cursor:pointer}
+.sp-native-reset:hover{background-position:66.666667% 0}.sp-native-reset:active{background-position:33.333333% 0}
+
+/* SimPom live trim fix v1: Live Mode keeps the clean UniversalBack teal edge. */
+#sims-pomodoro-preview[data-mode="live"] .sp-panel::after{display:none}

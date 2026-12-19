@@ -1,0 +1,13 @@
+{
+  "brickArtworkControlsWork": true,
+  "taskbarMinimizeStopsActiveAudio": true,
+  "hiddenGameCannotStartAudio": true,
+  "restoreDoesNotReplayAudio": true,
+  "soundPreferencePreserved": true,
+  "minimizeCloseRestoreRetainDraftAndSingleIframe": true,
+  "roofDragMovesWindow": true,
+  "responsiveFrameFitsDesktopAndMobile": true,
+  "messagesFromWrongFrameIgnored": true,
+  "caseyFilesUntouched": true,
+  "pageErrors": []
+}

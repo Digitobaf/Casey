@@ -1,0 +1,13 @@
+{
+  "actualCaseyDesktopAndPublicAssetHandler": true,
+  "desktopStartAndTaskbarOpenSameInstance": true,
+  "gameFillsBrickOpening": true,
+  "footerHidden": true,
+  "catalogRequestPool": 1335,
+  "patrons": 50,
+  "approvalAndBellFlowWork": true,
+  "partialTitleAndPennySurviveMinimizeCloseReopenAndDesktopReload": true,
+  "unrelatedStorageRetained": true,
+  "pennyAsset404s": [],
+  "pageErrors": []
+}

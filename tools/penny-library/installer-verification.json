@@ -1,0 +1,13 @@
+{
+  "allRuntimeFilesVerified": 128,
+  "pinnedRemoteMediaDownloadedAndVerified": true,
+  "matchingLocalMediaReused": true,
+  "repeatInstallHasNoWritesOrDownloads": true,
+  "localHtmlAndPrivateFileUntouched": true,
+  "unrelatedManifestRecordsAndMetadataRetained": true,
+  "loaderIsAppendOnly": true,
+  "writeFailureRollsBackSharedFilesAndNewApp": true,
+  "noBackupFilesCreated": true,
+  "offlineAndCorruptPayloadFailBeforeAnyWrites": true,
+  "newerLocalAppRefusedWithoutOverwrite": true
+}

@@ -1,0 +1,57 @@
+{
+  "path": "assets/apps/gratitude-farm/farm.js",
+  "changes": [
+    {
+      "before": "Pete is watering the tomatoes. Press Enter or click to start writing.",
+      "after": "Pete is watering the tomatoes. Start typing a joy whenever you are ready."
+    },
+    {
+      "before": " function beginJoy(){stage='joy';hooks.petePose=null;input.value=joys[joyIndex];input.hidden=false;setHelp('Joy '+(joyIndex+1)+' of 3. Write a joy, then press Enter to visit '+labels[joyIndex].toLowerCase()+'.');updateControls();}",
+      "after": " function focusJoy(){\n  if(stage!=='joy'||phase!=='farm'||!document.hasFocus()||document.querySelector('main').hidden)return;\n  route=[];keys.clear();farmer.moving=false;input.focus({preventScroll:true});\n }\n function beginJoy(){stage='joy';hooks.petePose=null;input.value=joys[joyIndex];input.hidden=false;setHelp('Joy '+(joyIndex+1)+' of 3. Write a joy, then press Enter to visit '+labels[joyIndex].toLowerCase()+'.');updateControls();focusJoy();}"
+    },
+    {
+      "before": "stage=returnStage;input.hidden=stage!=='joy';updateControls();canvas.focus();",
+      "after": "stage=returnStage;input.hidden=stage!=='joy';updateControls();if(stage==='joy')focusJoy();else canvas.focus();"
+    },
+    {
+      "before": "  if(stage==='diaryMenu'){if(e.key",
+      "after": "  if((stage==='watering'||stage==='joy')&&(e.target===canvas||e.target===document.body)&&!e.isComposing){\n   const typing=!e.ctrlKey&&!e.metaKey&&!e.altKey&&(e.key.length===1||e.key==='Dead');\n   const pasting=!e.altKey&&((e.key.toLowerCase()==='v'&&(e.ctrlKey||e.metaKey))||(e.key==='Insert'&&e.shiftKey));\n   if(typing||pasting){if(stage==='watering')beginJoy();focusJoy();e.stopImmediatePropagation();return;}\n  }\n  if(stage==='diaryMenu'){if(e.key"
+    },
+    {
+      "before": "FarmActors.resetTrail();beginJoy();}",
+      "after": "FarmActors.resetTrail();afterDogVisit();}"
+    },
+    {
+      "before": " function goSpring(entry,resume=false){",
+      "after": " // Saved-day visits change only the scene; they never create or re-log a day.\n const farmhouse=[[26,57],[118,0],[142,16],[174,51],[172,105],[79,123],[35,103]];\n function hitBuilding(points,x,y){let hit=false;for(let i=0,j=points.length-1;i<points.length;j=i++){const a=points[i],b=points[j];if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])hit=!hit;}return hit;}\n function savedDay(){return savedEntry&&book.entries.find(e=>e.id===savedEntry.id);}\n function farmVisit(){stage='spring';hooks.petePose=null;input.hidden=true;setHelp('Day saved. Click the farmhouse to return to the hot spring.');updateControls();}\n function afterDogVisit(){if(scene==='farm'&&savedDay())farmVisit();else beginJoy();}\n function visitFarm(){\n  if(scene!=='spring'||stage!=='spring'||!savedDay())return;\n  FarmActors.reset();farmer.x=158;farmer.y=137;if(!allowed(farmer.x,farmer.y)){farmer.x=187;farmer.y=164;}farmer.facing='SW';farmer.flip=false;FarmActors.placeDog(farmer.x+18,farmer.y+10);FarmActors.resetTrail();\n  scene='farm';care=null;pendingJoy=null;reaction=null;animals.forEach(a=>{a.carried=false;});farmVisit();syncSceneAudio();canvas.focus();\n }\n function returnToSpring(){\n  const entry=savedDay();if(scene!=='farm'||stage!=='spring'||!entry)return;\n  animals.forEach(a=>{a.carried=false;});FarmSpring.captureArrival();goSpring(entry);canvas.focus();\n }\n function goSpring(entry,resume=false){"
+    },
+    {
+      "before": "setHelp(resume?'Day saved. Rest in the hot spring as long as you like.':",
+      "after": "setHelp(resume?'Day saved. Click the hut to visit the farm, or rest here as long as you like.':"
+    },
+    {
+      "before": "else if(scene==='spring'){FarmSpring.settle();stage='spring';updateControls();}else beginJoy();",
+      "after": "else if(scene==='spring'){FarmSpring.settle();stage='spring';updateControls();}else if(savedDay())farmVisit();else beginJoy();"
+    },
+    {
+      "before": "if(stage==='dogApproach'&&!route.length&&!pendingAnimal&&!care)beginJoy();\n  if(stage==='dogLoved'&&tick-afterCareAt>1.2)beginJoy();",
+      "after": "if(stage==='dogApproach'&&!route.length&&!pendingAnimal&&!care)afterDogVisit();\n  if(stage==='dogLoved'&&tick-afterCareAt>1.2)afterDogVisit();"
+    },
+    {
+      "before": "setHelp('Day saved. Rest in the hot spring as long as you like.');updateControls();}",
+      "after": "setHelp('Day saved. Click the hut to visit the farm, or rest here as long as you like.');updateControls();}"
+    },
+    {
+      "before": "if(scene==='spring')return;\n  const dog=",
+      "after": "if(scene==='spring'){if(hitBuilding(DATA.springScene.hutOccluder,x,y))visitFarm();return;}\n  if(stage==='spring'&&savedDay()&&hitBuilding(farmhouse,x,y)){returnToSpring();return;}\n  const dog="
+    },
+    {
+      "before": "if(['watering','joy'].includes(stage)){interrupt();stage='dogApproach';",
+      "after": "if(['watering','joy','spring'].includes(stage)){interrupt();stage='dogApproach';"
+    },
+    {
+      "before": "if(scene==='spring'){if(e.key==='Enter'){openDiary();",
+      "after": "if(scene==='spring'||stage==='spring'){if(e.key==='Enter'){openDiary();"
+    }
+  ]
+}

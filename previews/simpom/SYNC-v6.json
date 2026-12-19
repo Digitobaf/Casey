@@ -1,0 +1,11 @@
+{
+  "version": "live-mode-v6",
+  "baseUserInstallCommit": "748641390eb16d500764775613dd094dcf74dee8",
+  "previousUICommit": "c16f7022c578065d140d090f242d01076d02e8bd",
+  "objects": 95,
+  "liveModeBinding": "data-action=start",
+  "separateStartButtonRemoved": true,
+  "pressingActiveLiveDoesNotRestart": true,
+  "itemRecipesAndSpriteAssetsUnchanged": true,
+  "storageKey": "sims-pomodoro-mockup:v3"
+}

@@ -1,0 +1,88 @@
+{
+  "packSha256": "3106c461e2a34a1a3e0a52377d3ff700c2002688a3b015036575f011b9e575a5",
+  "assets": {
+    "panel": {
+      "source": "cpanel/Backgrounds/PanelBack.png",
+      "file": "assets/images/c99a18ff47f77470df0b9c24.png",
+      "sourceSha256": "c99a18ff47f77470df0b9c240bfd303eca66275c49329dfaf3d0b52a9972b374",
+      "crop": null
+    },
+    "popup": {
+      "source": "cpanel/Backgrounds/PopupInfo.png",
+      "file": "assets/images/0043ddb9e8dec3919c0a58d0.png",
+      "sourceSha256": "0043ddb9e8dec3919c0a58d0e35eea477637931b072432ed103828d843965927",
+      "crop": null
+    },
+    "thumbs": {
+      "source": "cpanel/Catalog/ThumbTemplate.png",
+      "file": "assets/images/b375d3b45cf994b36bc9af75.png",
+      "sourceSha256": "b375d3b45cf994b36bc9af7538600050782337bcf73b95b059211530e476ede7",
+      "crop": null
+    },
+    "button": {
+      "source": "Shared/Sys/WinBtn.png",
+      "file": "assets/images/f32f5805ad142b60ef82ca80.png",
+      "sourceSha256": "f32f5805ad142b60ef82ca8032a78d924f3e16061cc5e9dade1df01616b17f9a",
+      "crop": null
+    },
+    "close": {
+      "source": "Shared/Sys/CloseBox.png",
+      "file": "assets/images/155c186d893c9ee4f09f086c.png",
+      "sourceSha256": "155c186d893c9ee4f09f086c3e96ff6c16f2ceb9840dcaab774d7937528b99da",
+      "crop": null
+    },
+    "check": {
+      "source": "cpanel/Buttons/optcheckbox.png",
+      "file": "assets/images/a21683505d1e2bf8d6788759.png",
+      "sourceSha256": "a21683505d1e2bf8d6788759fbb2a1316dd41fcd461f5c395d10a41f11f89960",
+      "crop": null
+    },
+    "spin": {
+      "source": "Shared/Sys/SPINBTNS.png",
+      "file": "assets/images/045e362153b38f7b2afa0fab.png",
+      "sourceSha256": "045e362153b38f7b2afa0fabceaf8dd9f8523965bff04cf20a1dfddb5ca0f480",
+      "crop": null
+    },
+    "prev": {
+      "source": "cpanel/Buttons/ScrollLeftBuy.png",
+      "file": "assets/images/c1a95e6eeea354228a679da3.png",
+      "sourceSha256": "c1a95e6eeea354228a679da39817be798e937761ba5e3e02da7b5071c0f36055",
+      "crop": null
+    },
+    "next": {
+      "source": "cpanel/Buttons/ScrollRight.png",
+      "file": "assets/images/c53dbefc98cab5832331f14a.png",
+      "sourceSha256": "c53dbefc98cab5832331f14ae5a6e5dda21967bfbbf16e35f1b94ea2a0c08c2a",
+      "crop": null
+    },
+    "track": {
+      "source": "Shared/Sys/WINSLH.png",
+      "file": "assets/images/e409c2a660d77562cd38acdc.png",
+      "sourceSha256": "8b06c3a26dfc505e5f61f19002245e114d6101b7cd8a06433d83025d0659b15e",
+      "crop": [
+        0,
+        0,
+        35,
+        12
+      ]
+    },
+    "grip": {
+      "source": "Shared/Sys/WINSLH.png",
+      "file": "assets/images/ef01dde540be8811fb8f3df9.png",
+      "sourceSha256": "8b06c3a26dfc505e5f61f19002245e114d6101b7cd8a06433d83025d0659b15e",
+      "crop": [
+        35,
+        0,
+        48,
+        12
+      ]
+    }
+  },
+  "thumbnailStates": [
+    "normal",
+    "selected",
+    "hover",
+    "selected-hover"
+  ],
+  "note": "Source PNGs copied unchanged except two rectangular slider crops. No generated panel art."
+}

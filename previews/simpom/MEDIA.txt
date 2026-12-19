@@ -1,0 +1,1 @@
+v5 UI update requires the existing v4 SimPom media set. Only one new purchase MP3 is included. Images are reused, descriptions/prices are text from the original game export, and existing hash-named media stays unchanged.

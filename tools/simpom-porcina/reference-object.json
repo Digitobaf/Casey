@@ -1,0 +1,522 @@
+{
+  "id": "42c078b3",
+  "name": "Porcina Refrigerator Model P1g-S",
+  "label": "Porcina Refrigerator Model P1g-S",
+  "pack": "Base Game",
+  "defaultState": 0,
+  "canvas": {
+    "NE": {
+      "width": 118,
+      "height": 217,
+      "anchorX": 58,
+      "anchorY": 190
+    },
+    "SE": {
+      "width": 117,
+      "height": 213,
+      "anchorX": 57,
+      "anchorY": 190
+    },
+    "SW": {
+      "width": 117,
+      "height": 213,
+      "anchorX": 60,
+      "anchorY": 190
+    },
+    "NW": {
+      "width": 118,
+      "height": 217,
+      "anchorX": 60,
+      "anchorY": 190
+    }
+  },
+  "pivots": {
+    "NE": {
+      "x": 45,
+      "y": 115
+    },
+    "SE": {
+      "x": 44.5,
+      "y": 101.5
+    },
+    "SW": {
+      "x": 72.5,
+      "y": 101.5
+    },
+    "NW": {
+      "x": 73,
+      "y": 115
+    }
+  },
+  "bounds": {
+    "NE": {
+      "x": 0,
+      "y": 13,
+      "width": 90,
+      "height": 204
+    },
+    "SE": {
+      "x": 0,
+      "y": 0,
+      "width": 89,
+      "height": 203
+    },
+    "SW": {
+      "x": 28,
+      "y": 0,
+      "width": 89,
+      "height": 203
+    },
+    "NW": {
+      "x": 28,
+      "y": 13,
+      "width": 90,
+      "height": 204
+    }
+  },
+  "sprites": {
+    "0": {
+      "NE": "assets/images/bee171bda37581a4d207220c.png",
+      "SE": "assets/images/52c3c07395703f6e16b6a64b.png",
+      "SW": "assets/images/7b3c166e2c980b249847a006.png",
+      "NW": "assets/images/df1c5f79ad2d6022d06989d8.png"
+    },
+    "1": {
+      "NE": "assets/images/ad9c601dc72f7afe033859d8.png",
+      "SE": "assets/images/0a0a14760cf2732e184226af.png",
+      "SW": "assets/images/7041903535554e15e388320b.png",
+      "NW": "assets/images/54d9d63a691039b87b13c55f.png"
+    },
+    "2": {
+      "NE": "assets/images/11a7a73ca09e85156d356268.png",
+      "SE": "assets/images/9bd171c456a7c11ff69c1a4d.png",
+      "SW": "assets/images/f68221b9ce071960c7e525b8.png",
+      "NW": "assets/images/21565e533307a1eb8e7eae56.png"
+    },
+    "3": {
+      "NE": "assets/images/37b0f41777bd3e96fef6d456.png",
+      "SE": "assets/images/a068194ec86209cbad319aaa.png",
+      "SW": "assets/images/e047961abb0658e1ac580f9e.png",
+      "NW": "assets/images/51171e5c96ae6f7823be5c3b.png"
+    },
+    "4": {
+      "NE": "assets/images/0d112c571f73769560e90799.png",
+      "SE": "assets/images/4a5f076b6f13534327da9cdb.png",
+      "SW": "assets/images/f67e38cc60213a810aa6caaf.png",
+      "NW": "assets/images/996dd70e5bfbf698a90501da.png"
+    },
+    "5": {
+      "NE": "assets/images/7b29a076f0bf3ecb2916f2d4.png",
+      "SE": "assets/images/f151c4f6e1e126e0d402b6e8.png",
+      "SW": "assets/images/5a901b8a8bd765d3511fc0bd.png",
+      "NW": "assets/images/6d0157a6aa42b3da595085d6.png"
+    }
+  },
+  "bboxes": {
+    "0": {
+      "NE": {
+        "x": 0,
+        "y": 13,
+        "width": 90,
+        "height": 204
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 89,
+        "height": 203
+      },
+      "SW": {
+        "x": 28,
+        "y": 0,
+        "width": 89,
+        "height": 203
+      },
+      "NW": {
+        "x": 28,
+        "y": 13,
+        "width": 90,
+        "height": 204
+      }
+    },
+    "1": {
+      "NE": {
+        "x": 0,
+        "y": 13,
+        "width": 90,
+        "height": 204
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 89,
+        "height": 203
+      },
+      "SW": {
+        "x": 28,
+        "y": 0,
+        "width": 89,
+        "height": 203
+      },
+      "NW": {
+        "x": 28,
+        "y": 13,
+        "width": 90,
+        "height": 204
+      }
+    },
+    "2": {
+      "NE": {
+        "x": 0,
+        "y": 13,
+        "width": 91,
+        "height": 204
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 203
+      },
+      "SW": {
+        "x": 27,
+        "y": 0,
+        "width": 90,
+        "height": 203
+      },
+      "NW": {
+        "x": 27,
+        "y": 13,
+        "width": 91,
+        "height": 204
+      }
+    },
+    "3": {
+      "NE": {
+        "x": 0,
+        "y": 10,
+        "width": 101,
+        "height": 207
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 203
+      },
+      "SW": {
+        "x": 18,
+        "y": 0,
+        "width": 99,
+        "height": 203
+      },
+      "NW": {
+        "x": 17,
+        "y": 10,
+        "width": 101,
+        "height": 207
+      }
+    },
+    "4": {
+      "NE": {
+        "x": 0,
+        "y": 4,
+        "width": 110,
+        "height": 213
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 108,
+        "height": 208
+      },
+      "SW": {
+        "x": 9,
+        "y": 0,
+        "width": 108,
+        "height": 208
+      },
+      "NW": {
+        "x": 8,
+        "y": 4,
+        "width": 110,
+        "height": 213
+      }
+    },
+    "5": {
+      "NE": {
+        "x": 0,
+        "y": 0,
+        "width": 118,
+        "height": 217
+      },
+      "SE": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 213
+      },
+      "SW": {
+        "x": 0,
+        "y": 0,
+        "width": 117,
+        "height": 213
+      },
+      "NW": {
+        "x": 0,
+        "y": 0,
+        "width": 118,
+        "height": 217
+      }
+    }
+  },
+  "layers": {
+    "0": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/b80fb503a2fd327d9fd58937.png",
+        "SE": "assets/images/60adef61b4c4381852f18b3c.png",
+        "SW": "assets/images/850918b8975ac36cc134428e.png",
+        "NW": "assets/images/b80fb503a2fd327d9fd58937.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 30,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "SW": {
+          "x": 39,
+          "y": 60,
+          "width": 48,
+          "height": 98
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "1": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/4c00ef0082dc960e23bb09b0.png",
+        "SW": "assets/images/9b3b6aa671a84197c547db23.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 39,
+          "y": 112,
+          "width": 30,
+          "height": 39
+        },
+        "SW": {
+          "x": 48,
+          "y": 112,
+          "width": 30,
+          "height": 39
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "2": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/417705bd98ca954898955e19.png",
+        "SW": "assets/images/6313b407f1112e3188bf0f94.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 74,
+          "y": 51,
+          "width": 6,
+          "height": 104
+        },
+        "SW": {
+          "x": 37,
+          "y": 51,
+          "width": 6,
+          "height": 104
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "3": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/c3a8aa82aca56487500f90dd.png",
+        "SE": "assets/images/43521b5a43c5a3f836b3cd62.png",
+        "SW": "assets/images/4f7016b4a298cce2587136d6.png",
+        "NW": "assets/images/c3a8aa82aca56487500f90dd.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "SE": {
+          "x": 80,
+          "y": 51,
+          "width": 10,
+          "height": 105
+        },
+        "SW": {
+          "x": 27,
+          "y": 51,
+          "width": 10,
+          "height": 105
+        },
+        "NW": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "4": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/9773d0fd5a02a15f13362179.png",
+        "SE": "assets/images/230ba5964a871a11c750a166.png",
+        "SW": "assets/images/ddba4c5e99550b359adecf7f.png",
+        "NW": "assets/images/aa578052d560272b08341119.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 86,
+          "y": 70,
+          "width": 2,
+          "height": 85
+        },
+        "SE": {
+          "x": 84,
+          "y": 51,
+          "width": 17,
+          "height": 104
+        },
+        "SW": {
+          "x": 16,
+          "y": 51,
+          "width": 17,
+          "height": 104
+        },
+        "NW": {
+          "x": 30,
+          "y": 70,
+          "width": 2,
+          "height": 85
+        }
+      }
+    },
+    "5": {
+      "default": false,
+      "views": {
+        "NE": "assets/images/642d6985930769b9bfa11a68.png",
+        "SE": "assets/images/4a63ef98235e1a17b8a2c214.png",
+        "SW": "assets/images/f2f594ef01225e86f30f300c.png",
+        "NW": "assets/images/e846ad882e816f273e6687a4.png"
+      },
+      "bbox": {
+        "NE": {
+          "x": 86,
+          "y": 102,
+          "width": 2,
+          "height": 58
+        },
+        "SE": {
+          "x": 61,
+          "y": 51,
+          "width": 48,
+          "height": 103
+        },
+        "SW": {
+          "x": 8,
+          "y": 51,
+          "width": 48,
+          "height": 103
+        },
+        "NW": {
+          "x": 30,
+          "y": 102,
+          "width": 2,
+          "height": 58
+        }
+      }
+    }
+  },
+  "sounds": {
+    "fridge_c_close": {
+      "loop": false,
+      "clips": [
+        {
+          "file": "assets/audio/aa272c2942addc7bcc38f1bd.wav",
+          "durationSec": 0.54
+        }
+      ]
+    },
+    "fridge_c_open": {
+      "loop": false,
+      "clips": [
+        {
+          "file": "assets/audio/4035ec27e2683c50ba599db7.wav",
+          "durationSec": 1.06
+        }
+      ]
+    },
+    "fridge_c_running": {
+      "loop": false,
+      "clips": [
+        {
+          "file": "assets/audio/5307ae5ae497e94cd2c90a0b.wav",
+          "durationSec": 3.79
+        }
+      ]
+    }
+  },
+  "stateNames": {
+    "0": "Fridge Closed",
+    "1": "Fridge One-fifth Open",
+    "2": "Fridge Two-fifths Open",
+    "3": "Fridge Three-fifths Open",
+    "4": "Fridge Four-fifths Open",
+    "5": "Fridge Open"
+  }
+}

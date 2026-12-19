@@ -1,0 +1,73 @@
+{
+  "baseCommit": "08ee1f6a56c653f268ac7d34e8dcb539fb6498b5",
+  "browser": {
+    "fullOpeningBackedByOpaqueCloth": {
+      "minimumInteriorAlpha": 255,
+      "corners": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sharedBallAndOverlayBounds": {
+      "globe": {
+        "x": 205.25,
+        "y": 371.125,
+        "width": 106.984375,
+        "height": 106.984375
+      },
+      "hit": {
+        "x": 205.25,
+        "y": 371.125,
+        "width": 106.984375,
+        "height": 106.984375
+      },
+      "rootWidth": 520
+    },
+    "actualRenderedCircleAlignment": {
+      "imageCenter": [
+        259,
+        425
+      ],
+      "overlayCenter": [
+        258.7421875,
+        424.6171875
+      ],
+      "imageSize": [
+        106,
+        106
+      ],
+      "overlaySize": 106.984375
+    },
+    "dottedFocusRingRemoved": {
+      "style": "none",
+      "width": "0px"
+    },
+    "aiBallImage": "/assets/images/13a5db74ed87d109b59b8388.png",
+    "goldBaseLoaded": true,
+    "approvedGlassUnchanged": true,
+    "coinAndSoundRetained": true,
+    "pageErrors": []
+  },
+  "visualInspection": "Gold pedestal is centered beneath the glass and covers the old pedestal; separate gold layer painted before the approved sphere.",
+  "unchanged": [
+    "Main HTML",
+    "Automaton CSS",
+    "Approved AI glass bytes and ball geometry",
+    "Original Crystal Ball",
+    "Other programs and private data"
+  ],
+  "installer": {
+    "packagedInstallPassed": true,
+    "newerLocalEditsPreserved": true,
+    "allExistingManifestRecordsPreserved": true,
+    "corruptionRefused": true,
+    "failedWritesRolledBack": true,
+    "idempotent": true
+  },
+  "assetAndPackageVerification": "python tools/build-caseys-room.py --base 08ee1f6a56c653f268ac7d34e8dcb539fb6498b5 passed; generic ZIPs restored, not delivered.",
+  "delivery": {
+    "bytes": 964795,
+    "sha256": "251421831276d877f67cc86975be1da30e550b1eca1d803203285cf283f5963b"
+  }
+}
